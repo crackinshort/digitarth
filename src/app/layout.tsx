@@ -10,6 +10,7 @@ const geistSans = Geist({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://digitarth.in"),
   title: "Digitarth Foundation — Digital & AI literacy for every Bhartiya.",
   description:
     "Digitarth Foundation is a Section 8 non-profit delivering digital and AI literacy for every Bhartiya, aligned with Digital India, NEP 2020 and the IndiaAI Mission.",

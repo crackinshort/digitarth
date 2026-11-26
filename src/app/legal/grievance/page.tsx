@@ -19,7 +19,7 @@ export default function GrievancePage() {
         <strong>Grievance Officer:</strong> [Name]
         <br />
         <strong>Email:</strong>{" "}
-        <a href="mailto:grievance@digitarth.org">grievance@digitarth.org</a>
+        <a href="mailto:grievance@digitarth.in">grievance@digitarth.in</a>
         <br />
         <strong>Postal:</strong> [Street, City, State, PIN]
         <br />

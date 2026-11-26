@@ -56,13 +56,13 @@ export default function PrivacyPage() {
         Under the DPDP Act you may access, correct, update or erase your data,
         withdraw consent and nominate a person to exercise these rights after
         you. Write to our Data Protection Officer at{" "}
-        <a href="mailto:dpo@digitarth.org">dpo@digitarth.org</a>.
+        <a href="mailto:dpo@digitarth.in">dpo@digitarth.in</a>.
       </p>
 
       <h2>6. Grievance redressal</h2>
       <p>
         Complaints may be sent to our Grievance Officer at{" "}
-        <a href="mailto:grievance@digitarth.org">grievance@digitarth.org</a>. If
+        <a href="mailto:grievance@digitarth.in">grievance@digitarth.in</a>. If
         unresolved, you may approach the Data Protection Board of India.
       </p>
 
