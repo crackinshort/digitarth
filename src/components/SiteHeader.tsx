@@ -3,10 +3,11 @@ import Logo from "@/components/Logo";
 
 const nav = [
   { href: "/", label: "Home" },
+  { href: "/learn", label: "Learn" },
+  { href: "/resources", label: "Resources" },
   { href: "/about", label: "About" },
-  { href: "/mission-vision", label: "Mission & Vision" },
+  { href: "/mission-vision", label: "Mission" },
   { href: "/volunteer", label: "Volunteer" },
-  { href: "/blog", label: "Blog" },
   { href: "/contact", label: "Contact" },
 ];
 

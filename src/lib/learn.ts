@@ -1,0 +1,204 @@
+export type Track = "digital-basics" | "ai-literacy" | "educators";
+
+export type Article = {
+  slug: string;
+  track: Track;
+  title: { en: string; hi: string; roman: string };
+  summary: { en: string; hi: string };
+  readingMinutes: number;
+  tags: string[];
+  publishedISO: string;
+  updatedISO: string;
+  sources: { label: string; url: string }[];
+  reviewedBy?: string;
+  status: "published" | "coming-soon";
+};
+
+export const tracks: {
+  key: Track;
+  name: { en: string; hi: string };
+  tagline: { en: string; hi: string };
+  color: "coral" | "teal" | "mustard";
+  icon: string;
+  audience: string;
+}[] = [
+  {
+    key: "digital-basics",
+    name: { en: "Digital Basics", hi: "डिजिटल बुनियाद" },
+    tagline: {
+      en: "Phone, internet, UPI — the everyday digital life, safely.",
+      hi: "फोन, इंटरनेट, UPI — रोज़मर्रा की डिजिटल ज़िन्दगी, सुरक्षित।",
+    },
+    color: "teal",
+    icon: "📱",
+    audience: "First-time users · Seniors · Rural learners",
+  },
+  {
+    key: "ai-literacy",
+    name: { en: "AI Literacy", hi: "AI साक्षरता" },
+    tagline: {
+      en: "What AI really is, how it works, and how to use it well.",
+      hi: "AI वाक़ई क्या है, कैसे काम करता है, और इसका सही उपयोग कैसे करें।",
+    },
+    color: "coral",
+    icon: "🧠",
+    audience: "Students · Working adults · Teachers",
+  },
+  {
+    key: "educators",
+    name: { en: "For Educators", hi: "शिक्षकों के लिए" },
+    tagline: {
+      en: "Classroom-ready lessons, worksheets and parent handouts.",
+      hi: "कक्षा के लिए तैयार पाठ, वर्कशीट और अभिभावक हैंडआउट।",
+    },
+    color: "mustard",
+    icon: "📚",
+    audience: "K-12 teachers · Anganwadi · NGO trainers",
+  },
+];
+
+export const articles: Article[] = [
+  {
+    slug: "what-is-ai",
+    track: "ai-literacy",
+    title: {
+      en: "What is AI?",
+      hi: "AI क्या है?",
+      roman: "AI kya hai?",
+    },
+    summary: {
+      en: "A plain-language introduction to Artificial Intelligence — no jargon, real examples from your phone.",
+      hi: "आर्टिफिशियल इंटेलिजेंस का सरल परिचय — बिना शब्दजाल, आपके फ़ोन से उदाहरण।",
+    },
+    readingMinutes: 5,
+    tags: ["basics", "AI", "beginners"],
+    publishedISO: "2026-11-30",
+    updatedISO: "2026-11-30",
+    sources: [
+      { label: "MeitY — IndiaAI Mission", url: "https://indiaai.gov.in/" },
+      { label: "UNESCO — AI and education", url: "https://www.unesco.org/en/digital-education/artificial-intelligence" },
+    ],
+    status: "coming-soon",
+  },
+  {
+    slug: "safe-upi-7-rules",
+    track: "digital-basics",
+    title: {
+      en: "Safe UPI — 7 rules",
+      hi: "सुरक्षित UPI — 7 नियम",
+      roman: "Surakshit UPI — 7 niyam",
+    },
+    summary: {
+      en: "Seven simple rules that stop 95% of UPI frauds — screenshot-able and shareable on WhatsApp.",
+      hi: "सात सरल नियम जो 95% UPI फ्रॉड रोकते हैं — WhatsApp पर शेयर करने योग्य।",
+    },
+    readingMinutes: 4,
+    tags: ["UPI", "safety", "scams"],
+    publishedISO: "2026-11-30",
+    updatedISO: "2026-11-30",
+    sources: [
+      { label: "NPCI — Safe UPI practices", url: "https://www.npci.org.in/what-we-do/upi/product-overview" },
+      { label: "RBI — Digital payments awareness", url: "https://rbi.org.in/" },
+    ],
+    status: "coming-soon",
+  },
+  {
+    slug: "spotting-deepfakes",
+    track: "ai-literacy",
+    title: {
+      en: "Spotting deepfakes",
+      hi: "डीपफेक कैसे पहचानें",
+      roman: "Deepfake kaise pehchanein",
+    },
+    summary: {
+      en: "AI-made fake videos look real. Here are the five tell-tale signs anyone can check.",
+      hi: "AI से बने नकली वीडियो असली लगते हैं। यहाँ पाँच पहचान हैं जो कोई भी देख सकता है।",
+    },
+    readingMinutes: 6,
+    tags: ["deepfake", "AI", "misinformation"],
+    publishedISO: "2026-11-30",
+    updatedISO: "2026-11-30",
+    sources: [
+      { label: "MeitY — IT Rules 2021 (deepfake advisory)", url: "https://www.meity.gov.in/" },
+      { label: "PIB — Deepfake awareness", url: "https://pib.gov.in/" },
+    ],
+    status: "coming-soon",
+  },
+  {
+    slug: "first-chatgpt-prompt",
+    track: "ai-literacy",
+    title: {
+      en: "Your first ChatGPT prompt",
+      hi: "आपका पहला ChatGPT प्रॉम्प्ट",
+      roman: "Aapka pehla ChatGPT prompt",
+    },
+    summary: {
+      en: "Ten minutes, three examples, one skill — start using AI chatbots for real tasks today.",
+      hi: "दस मिनट, तीन उदाहरण, एक कौशल — आज से असली कामों के लिए AI चैटबॉट का उपयोग शुरू करें।",
+    },
+    readingMinutes: 10,
+    tags: ["ChatGPT", "prompting", "hands-on"],
+    publishedISO: "2026-11-30",
+    updatedISO: "2026-11-30",
+    sources: [
+      { label: "IndiaAI — AI for citizens", url: "https://indiaai.gov.in/" },
+    ],
+    status: "coming-soon",
+  },
+  {
+    slug: "ai-for-teachers",
+    track: "educators",
+    title: {
+      en: "AI for teachers — a starter kit",
+      hi: "शिक्षकों के लिए AI — शुरुआती किट",
+      roman: "Shikshakon ke liye AI — shuruaati kit",
+    },
+    summary: {
+      en: "Three classroom activities, one lesson plan, zero prior AI knowledge required.",
+      hi: "तीन कक्षा गतिविधियाँ, एक पाठ योजना, शून्य पूर्व AI ज्ञान आवश्यक।",
+    },
+    readingMinutes: 12,
+    tags: ["teachers", "NEP 2020", "classroom"],
+    publishedISO: "2026-11-30",
+    updatedISO: "2026-11-30",
+    sources: [
+      { label: "NCERT — AI curriculum", url: "https://ncert.nic.in/" },
+      { label: "NEP 2020", url: "https://www.education.gov.in/nep/about-nep" },
+    ],
+    status: "coming-soon",
+  },
+  {
+    slug: "top-scams-2026",
+    track: "digital-basics",
+    title: {
+      en: "2026 top 5 digital scams in India",
+      hi: "2026 के शीर्ष 5 डिजिटल घोटाले",
+      roman: "2026 ke top 5 digital scams",
+    },
+    summary: {
+      en: "Digital arrest, OTP, fake customer care, QR scams, job frauds — how each one works and how to stop it.",
+      hi: "डिजिटल अरेस्ट, OTP, नकली कस्टमर केयर, QR, जॉब फ्रॉड — हर एक कैसे काम करता है और कैसे रोकें।",
+    },
+    readingMinutes: 8,
+    tags: ["scams", "safety", "fraud"],
+    publishedISO: "2026-11-30",
+    updatedISO: "2026-11-30",
+    sources: [
+      { label: "I4C — Cyber Crime Portal", url: "https://cybercrime.gov.in/" },
+      { label: "Helpline — 1930", url: "https://cybercrime.gov.in/" },
+    ],
+    status: "coming-soon",
+  },
+];
+
+export function articlesByTrack(track: Track) {
+  return articles.filter((a) => a.track === track);
+}
+
+export function getArticle(slug: string) {
+  return articles.find((a) => a.slug === slug);
+}
+
+export function trackMeta(key: Track) {
+  return tracks.find((t) => t.key === key)!;
+}

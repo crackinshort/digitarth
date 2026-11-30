@@ -1,0 +1,178 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { articles, getArticle, trackMeta } from "@/lib/learn";
+
+export function generateStaticParams() {
+  return articles.map((a) => ({ slug: a.slug }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const { slug } = await params;
+  const a = getArticle(slug);
+  if (!a) return { title: "Lesson not found — Digitarth" };
+  return {
+    title: `${a.title.en} · ${a.title.hi} — Digitarth`,
+    description: a.summary.en,
+  };
+}
+
+export default async function LessonPage({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
+  const { slug } = await params;
+  const article = getArticle(slug);
+  if (!article) notFound();
+
+  const t = trackMeta(article.track);
+  const isComingSoon = article.status === "coming-soon";
+
+  return (
+    <article className="mx-auto max-w-3xl px-4 py-12">
+      <Link
+        href="/learn"
+        className="text-sm"
+        style={{ color: "var(--teal-700)" }}
+      >
+        ← Back to Learn
+      </Link>
+
+      <div className="mt-6">
+        <div
+          className="inline-flex items-center gap-2 rounded-full border px-3 py-1 text-xs font-semibold"
+          style={{
+            borderColor: "rgba(26,34,56,0.15)",
+            color: "var(--ink)",
+          }}
+        >
+          <span>{t.icon}</span> {t.name.en} · {t.name.hi}
+        </div>
+
+        <h1
+          className="mt-4 text-3xl md:text-5xl font-bold tracking-tight"
+          style={{ color: "var(--ink)" }}
+        >
+          {article.title.en}
+        </h1>
+        <h2
+          className="mt-2 text-2xl md:text-3xl font-semibold"
+          style={{ color: "var(--teal-700)" }}
+        >
+          {article.title.hi}
+          <span
+            className="block text-base font-normal mt-1"
+            style={{ color: "rgba(26,34,56,0.55)" }}
+          >
+            {article.title.roman}
+          </span>
+        </h2>
+
+        <div className="mt-4 flex flex-wrap items-center gap-3 text-xs"
+          style={{ color: "rgba(26,34,56,0.6)" }}
+        >
+          <span>⏱ {article.readingMinutes} min read</span>
+          <span>·</span>
+          <span>Updated {article.updatedISO}</span>
+          {article.reviewedBy && (
+            <>
+              <span>·</span>
+              <span>Reviewed by {article.reviewedBy}</span>
+            </>
+          )}
+        </div>
+      </div>
+
+      <p className="mt-6 text-lg leading-relaxed" style={{ color: "rgba(26,34,56,0.85)" }}>
+        {article.summary.en}
+      </p>
+      <p className="mt-2 text-lg leading-relaxed" style={{ color: "rgba(26,34,56,0.65)" }}>
+        {article.summary.hi}
+      </p>
+
+      {isComingSoon ? (
+        <div
+          className="mt-10 rounded-3xl border-2 p-8 text-center"
+          style={{
+            borderColor: "rgba(244,201,93,0.5)",
+            background: "rgba(244,201,93,0.12)",
+          }}
+        >
+          <div className="text-4xl">✍️</div>
+          <div className="mt-3 text-xl font-bold" style={{ color: "var(--ink)" }}>
+            Lesson in writing
+          </div>
+          <div className="mt-1 text-sm" style={{ color: "rgba(26,34,56,0.7)" }}>
+            पाठ लिखा जा रहा है — जल्द ही उपलब्ध
+          </div>
+          <p className="mt-4 text-sm max-w-md mx-auto" style={{ color: "rgba(26,34,56,0.7)" }}>
+            This lesson is being written by the Digitarth team. Check back soon, or{" "}
+            <Link href="/volunteer" style={{ color: "var(--coral)", textDecoration: "underline" }}>
+              volunteer
+            </Link>{" "}
+            to help review it.
+          </p>
+        </div>
+      ) : (
+        <div className="mt-10">
+          {/* Lesson body goes here when written */}
+        </div>
+      )}
+
+      {/* Sources */}
+      {article.sources.length > 0 && (
+        <div className="mt-12 pt-6 border-t" style={{ borderColor: "rgba(26,34,56,0.1)" }}>
+          <h3 className="text-sm font-bold uppercase tracking-wider"
+            style={{ color: "rgba(26,34,56,0.6)" }}
+          >
+            Sources · स्रोत
+          </h3>
+          <ul className="mt-3 space-y-1 text-sm">
+            {article.sources.map((s) => (
+              <li key={s.url}>
+                <a
+                  href={s.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{ color: "var(--teal-700)", textDecoration: "underline" }}
+                >
+                  {s.label} ↗
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+
+      {/* Share */}
+      <div className="mt-8 flex flex-wrap items-center gap-3">
+        <span className="text-sm" style={{ color: "rgba(26,34,56,0.6)" }}>
+          Share this lesson:
+        </span>
+        <a
+          href={`https://wa.me/?text=${encodeURIComponent(
+            `${article.title.en} · ${article.title.hi} — https://digitarth.in/learn/${article.slug}`
+          )}`}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center gap-1.5 rounded-full px-4 py-1.5 text-sm font-medium text-white"
+          style={{ background: "#25D366" }}
+        >
+          WhatsApp
+        </a>
+        <Link
+          href="/learn"
+          className="inline-flex items-center gap-1.5 rounded-full border px-4 py-1.5 text-sm"
+          style={{ borderColor: "rgba(26,34,56,0.2)", color: "var(--ink)" }}
+        >
+          More lessons
+        </Link>
+      </div>
+    </article>
+  );
+}
