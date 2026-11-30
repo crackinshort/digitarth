@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { articles, getArticle, trackMeta } from "@/lib/learn";
+import { getLessonBody } from "@/content/lessons";
 
 export function generateStaticParams() {
   return articles.map((a) => ({ slug: a.slug }));
@@ -31,7 +32,8 @@ export default async function LessonPage({
   if (!article) notFound();
 
   const t = trackMeta(article.track);
-  const isComingSoon = article.status === "coming-soon";
+  const Body = getLessonBody(article.slug);
+  const isComingSoon = article.status === "coming-soon" || !Body;
 
   return (
     <article className="mx-auto max-w-3xl px-4 py-12">
@@ -119,9 +121,7 @@ export default async function LessonPage({
           </p>
         </div>
       ) : (
-        <div className="mt-10">
-          {/* Lesson body goes here when written */}
-        </div>
+        <div className="mt-2">{Body && <Body />}</div>
       )}
 
       {/* Sources */}

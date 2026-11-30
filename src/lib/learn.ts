@@ -99,8 +99,10 @@ export const articles: Article[] = [
     sources: [
       { label: "NPCI — Safe UPI practices", url: "https://www.npci.org.in/what-we-do/upi/product-overview" },
       { label: "RBI — Digital payments awareness", url: "https://rbi.org.in/" },
+      { label: "I4C — National Cyber Crime Portal", url: "https://cybercrime.gov.in/" },
+      { label: "MeitY — Cyber Jaagrookta", url: "https://www.csk.gov.in/" },
     ],
-    status: "coming-soon",
+    status: "published",
   },
   {
     slug: "spotting-deepfakes",
