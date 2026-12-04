@@ -20,11 +20,11 @@ export default function ContactPage() {
           </div>
           <div>
             <div className="text-sm text-slate-500">General</div>
-            <a className="text-sky-700" href="mailto:hello@digitarth.in">hello@digitarth.in</a>
+            <a className="text-sky-700" href="mailto:info@digitarth.in">info@digitarth.in</a>
           </div>
           <div>
             <div className="text-sm text-slate-500">Partnerships &amp; CSR</div>
-            <a className="text-sky-700" href="mailto:partners@digitarth.in">partners@digitarth.in</a>
+            <a className="text-sky-700" href="mailto:info@digitarth.in">info@digitarth.in</a>
           </div>
           <div>
             <div className="text-sm text-slate-500">Grievance Officer (DPDP Act, 2023)</div>
@@ -38,7 +38,7 @@ export default function ContactPage() {
       </div>
       <form
         className="rounded-2xl border border-slate-200 p-6 bg-white"
-        action="mailto:hello@digitarth.in"
+        action="mailto:info@digitarth.in"
         method="post"
         encType="text/plain"
       >

@@ -16,7 +16,7 @@ export default function RefundPage() {
       </p>
       <p>
         If a donation has been made in error, please write to{" "}
-        <a href="mailto:donate@digitarth.in">donate@digitarth.in</a> within 7 days
+        <a href="mailto:info@digitarth.in">info@digitarth.in</a> within 7 days
         with the transaction reference. Verified erroneous donations will be
         refunded within 10 working days to the original payment method, net of
         unrecoverable payment-gateway charges.

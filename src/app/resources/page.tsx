@@ -345,7 +345,7 @@ export default function ResourcesPage() {
         }}
       >
         <strong style={{ color: "var(--ink)" }}>Found a broken link or know a resource we should add?</strong>{" "}
-        Tell us at hello@digitarth.in — we update this page monthly.
+        Tell us at info@digitarth.in — we update this page monthly.
       </div>
     </div>
   );

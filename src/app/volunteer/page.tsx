@@ -36,8 +36,8 @@ export default function VolunteerPage() {
         <h2 className="text-2xl font-semibold">Ready to start?</h2>
         <p className="mt-2 text-slate-700">
           Write to us at{" "}
-          <a className="text-sky-700 underline" href="mailto:volunteer@digitarth.in">
-            volunteer@digitarth.in
+          <a className="text-sky-700 underline" href="mailto:info@digitarth.in">
+            info@digitarth.in
           </a>{" "}
           with your interests and availability — or use our{" "}
           <Link href="/contact" className="text-sky-700 underline">contact form</Link>.
