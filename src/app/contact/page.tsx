@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import ContactForm from "./ContactForm";
 
 export const metadata: Metadata = {
   title: "Contact — Digitarth Foundation",
@@ -7,97 +8,70 @@ export const metadata: Metadata = {
 
 export default function ContactPage() {
   return (
-    <div className="mx-auto max-w-4xl px-4 py-16 grid md:grid-cols-2 gap-10">
+    <div className="mx-auto max-w-5xl px-4 py-16 grid md:grid-cols-2 gap-10">
       <div>
-        <h1 className="text-4xl font-bold tracking-tight">Contact us</h1>
-        <p className="mt-4 text-slate-700">
+        <h1 className="text-4xl font-bold tracking-tight" style={{ color: "var(--ink)" }}>
+          Contact us
+        </h1>
+        <p className="mt-2 text-lg" style={{ color: "rgba(26,34,56,0.65)" }}>
+          संपर्क करें
+        </p>
+        <p className="mt-6" style={{ color: "rgba(26,34,56,0.8)" }}>
           We respond to most enquiries within two working days.
         </p>
-        <div className="mt-8 space-y-4 text-slate-800">
+
+        <div className="mt-8 space-y-5">
+          <ContactRow
+            label="General · सामान्य"
+            email="info@digitarth.in"
+          />
+          <ContactRow
+            label="Partnerships & CSR · साझेदारी एवं CSR"
+            email="info@digitarth.in"
+          />
+          <ContactRow
+            label="Grievance Officer (IT Rules 2021)"
+            email="grievance@digitarth.in"
+          />
+          <ContactRow
+            label="Data Protection Officer (DPDP Act 2023)"
+            email="dpo@digitarth.in"
+          />
           <div>
-            <div className="text-sm text-slate-500">Registered office</div>
-            <div>[Street address, City, State, PIN]</div>
-          </div>
-          <div>
-            <div className="text-sm text-slate-500">General</div>
-            <a className="text-sky-700" href="mailto:info@digitarth.in">info@digitarth.in</a>
-          </div>
-          <div>
-            <div className="text-sm text-slate-500">Partnerships &amp; CSR</div>
-            <a className="text-sky-700" href="mailto:info@digitarth.in">info@digitarth.in</a>
-          </div>
-          <div>
-            <div className="text-sm text-slate-500">Grievance Officer (DPDP Act, 2023)</div>
-            <a className="text-sky-700" href="mailto:grievance@digitarth.in">grievance@digitarth.in</a>
-          </div>
-          <div>
-            <div className="text-sm text-slate-500">Phone</div>
-            <div>+91-XXXXX-XXXXX (Mon–Fri, 10:00–18:00 IST)</div>
+            <div
+              className="text-xs font-semibold uppercase tracking-wider"
+              style={{ color: "rgba(26,34,56,0.55)" }}
+            >
+              Registered office
+            </div>
+            <div className="mt-1 text-sm" style={{ color: "rgba(26,34,56,0.85)" }}>
+              [Street address, City, State, PIN]
+            </div>
           </div>
         </div>
       </div>
-      <form
-        className="rounded-2xl border border-slate-200 p-6 bg-white"
-        action="mailto:info@digitarth.in"
-        method="post"
-        encType="text/plain"
+
+      <ContactForm />
+    </div>
+  );
+}
+
+function ContactRow({ label, email }: { label: string; email: string }) {
+  return (
+    <div>
+      <div
+        className="text-xs font-semibold uppercase tracking-wider"
+        style={{ color: "rgba(26,34,56,0.55)" }}
       >
-        <div className="grid gap-4">
-          <label className="text-sm">
-            <span className="text-slate-700">Your name</span>
-            <input
-              required
-              name="name"
-              type="text"
-              className="mt-1 w-full rounded-md border border-slate-300 px-3 py-2"
-            />
-          </label>
-          <label className="text-sm">
-            <span className="text-slate-700">Email</span>
-            <input
-              required
-              name="email"
-              type="email"
-              className="mt-1 w-full rounded-md border border-slate-300 px-3 py-2"
-            />
-          </label>
-          <label className="text-sm">
-            <span className="text-slate-700">I am a</span>
-            <select
-              name="role"
-              className="mt-1 w-full rounded-md border border-slate-300 px-3 py-2"
-            >
-              <option>Individual supporter</option>
-              <option>School / College</option>
-              <option>Government body</option>
-              <option>CSR / Foundation</option>
-              <option>Media</option>
-            </select>
-          </label>
-          <label className="text-sm">
-            <span className="text-slate-700">Message</span>
-            <textarea
-              required
-              name="message"
-              rows={4}
-              className="mt-1 w-full rounded-md border border-slate-300 px-3 py-2"
-            />
-          </label>
-          <label className="flex items-start gap-2 text-xs text-slate-600">
-            <input type="checkbox" required className="mt-1" />
-            <span>
-              I consent to Digitarth Foundation processing my data for this enquiry under
-              the Digital Personal Data Protection Act, 2023.
-            </span>
-          </label>
-          <button
-            type="submit"
-            className="rounded-md bg-sky-700 text-white px-4 py-2 font-medium hover:bg-sky-800"
-          >
-            Send message
-          </button>
-        </div>
-      </form>
+        {label}
+      </div>
+      <a
+        href={`mailto:${email}`}
+        className="mt-1 inline-block"
+        style={{ color: "var(--teal-700)", textDecoration: "underline" }}
+      >
+        {email}
+      </a>
     </div>
   );
 }
