@@ -10,7 +10,7 @@ export default function PrivacyPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-16 prose prose-slate">
       <h1>Privacy Policy</h1>
-      <p><em>Last updated: [DATE]</em></p>
+      <p><em>Last updated: 15 December 2026</em></p>
       <p>
         Digitarth Foundation (&quot;we&quot;, &quot;us&quot;) is a Section 8 non-profit
         company registered in India. This policy explains how we process

@@ -45,15 +45,15 @@ export default function AboutPage() {
         statutory registrations:
       </p>
       <ul className="mt-3 list-disc list-inside text-slate-700 space-y-1">
-        <li>Incorporation under Section 8, Companies Act, 2013 — CIN [placeholder]</li>
-        <li>PAN & TAN (Income Tax Act, 1961)</li>
-        <li>Registration u/s 12A &amp; 80G (Income Tax Act) for tax exemption</li>
-        <li>CSR-1 registration with MCA for receiving CSR funds</li>
-        <li>NITI Aayog Darpan ID for grant eligibility</li>
+        <li>Incorporated under Section 8, Companies Act, 2013 — <strong>CIN U85499DC2026NPL477202</strong> (8 December 2026, ROC Delhi)</li>
+        <li>PAN: <strong>AANCD3206H</strong> · TAN: <strong>DELD35725E</strong></li>
+        <li>Registration u/s 12A &amp; 80G (Income Tax Act) — applying</li>
+        <li>CSR-1 registration with MCA for receiving CSR funds — to apply after 12A/80G</li>
+        <li>NITI Aayog Darpan ID for grant eligibility — to apply</li>
         <li>FCRA registration (to be obtained after 3 years, if foreign contributions are sought)</li>
         <li>GST registration (where applicable)</li>
-        <li>POSH Act, 2013 — Internal Complaints Committee constituted</li>
-        <li>DPDP Act, 2023 — Data Protection Officer designated</li>
+        <li>POSH Act, 2013 — Internal Complaints Committee to be constituted on team induction</li>
+        <li>DPDP Act, 2023 — Data Protection Officer designated (dpo@digitarth.in)</li>
       </ul>
 
       <h2 className="mt-12 text-2xl font-semibold">Leadership</h2>

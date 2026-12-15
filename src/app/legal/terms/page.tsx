@@ -15,7 +15,7 @@ export default function TermsPage() {
       </p>
       <p>
         Any disputes shall be governed by the laws of India and subject to the
-        jurisdiction of courts at [CITY].
+        exclusive jurisdiction of courts at Delhi.
       </p>
     </div>
   );

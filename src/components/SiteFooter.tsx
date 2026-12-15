@@ -11,17 +11,19 @@ export default function SiteFooter() {
             and AI literacy for every Indian.
           </p>
           <p className="mt-3 text-xs text-white/50">
-            CIN: [U00000XX0000NPL000000]
+            CIN: U85499DC2026NPL477202
             <br />
-            PAN: [AAAAA0000A]
+            PAN: AANCD3206H
             <br />
-            80G Reg. No.: [AAAAA0000A20231] (pending/apply)
+            TAN: DELD35725E
             <br />
-            12A Reg. No.: [AAAAA0000A20231]
+            80G Reg. No.: applying
             <br />
-            CSR-1 Reg. No.: [CSR00000000] (apply)
+            12A Reg. No.: applying
             <br />
-            NITI Aayog Darpan ID: [XX/20XX/0000000]
+            CSR-1 Reg. No.: applying
+            <br />
+            NITI Aayog Darpan ID: applying
           </p>
         </div>
         <div>
@@ -57,7 +59,7 @@ export default function SiteFooter() {
         <div className="mx-auto max-w-6xl px-4 py-4 text-xs text-white/50 flex flex-col md:flex-row gap-2 justify-between">
           <div>© 2026 Digitarth Foundation. All rights reserved.</div>
           <div>
-            Registered office: [Street, City, State, PIN] · [email@example.org] · [+91-XXXXX-XXXXX]
+            Registered office: Shahdara, Delhi · info@digitarth.in
           </div>
         </div>
       </div>
