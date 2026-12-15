@@ -16,12 +16,12 @@ export default function GrievancePage() {
         Officer.
       </p>
       <p>
-        <strong>Grievance Officer:</strong> [Name]
+        <strong>Grievance Officer:</strong> Ms. Charu Goel, Director
         <br />
         <strong>Email:</strong>{" "}
         <a href="mailto:grievance@digitarth.in">grievance@digitarth.in</a>
         <br />
-        <strong>Postal:</strong> [Street, City, State, PIN]
+        <strong>Postal:</strong> Digitarth Foundation, Shahdara, Delhi – 110032
         <br />
         <strong>Working hours:</strong> Mon–Fri, 10:00–18:00 IST
       </p>

@@ -18,9 +18,15 @@ export default function AboutPage() {
 
       <h2 className="mt-12 text-2xl font-semibold">Our story</h2>
       <p className="mt-3 text-slate-700">
-        [Placeholder — share the founding story: where the idea began, the gap
-        the founders saw, and the first community served. Keep it 3–5
-        sentences.]
+        Digitarth Foundation was incorporated on 8 December 2026 as a Section 8
+        non-profit company. We came together around a shared worry: as AI
+        reshapes work, money, learning and even the scams at our doorstep, the
+        gap between people who understand these tools and people who don&apos;t
+        is becoming one of India&apos;s defining divides. We&apos;re starting
+        with what is immediately useful — safe UPI habits, spotting AI-driven
+        scams, understanding what AI actually is — in plain Hindi and English,
+        free for anyone, with a bias for the villages, seniors and schools that
+        are usually last in line for new technology.
       </p>
 
       <h2 className="mt-12 text-2xl font-semibold">Values</h2>
@@ -58,7 +64,17 @@ export default function AboutPage() {
 
       <h2 className="mt-12 text-2xl font-semibold">Leadership</h2>
       <p className="mt-3 text-slate-700">
-        [List directors / founders / advisors with one-line credentials.]
+        Digitarth Foundation is governed by its founding Board of Directors:
+      </p>
+      <ul className="mt-3 list-disc list-inside text-slate-700 space-y-1">
+        <li><strong>Ms. Charu Goel</strong> — Founding Director &amp; Grievance Officer</li>
+        <li><strong>Mr. Mohit Thakur</strong> — Founding Director</li>
+        <li><strong>Ms. Pushpa</strong> — Founding Director</li>
+      </ul>
+      <p className="mt-3 text-sm text-slate-500">
+        We welcome subject-matter advisors in education, AI safety, cyber-crime
+        and community mobilisation. Write to{" "}
+        <a href="mailto:info@digitarth.in" className="underline" style={{ color: "var(--teal-700)" }}>info@digitarth.in</a>.
       </p>
     </div>
   );

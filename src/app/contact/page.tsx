@@ -45,7 +45,7 @@ export default function ContactPage() {
               Registered office
             </div>
             <div className="mt-1 text-sm" style={{ color: "rgba(26,34,56,0.85)" }}>
-              [Street address, City, State, PIN]
+              Shahdara, Delhi – 110032
             </div>
           </div>
         </div>

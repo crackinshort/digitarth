@@ -31,18 +31,17 @@ export default function SiteFooter() {
           <ul className="mt-2 space-y-1 text-white/70">
             <li><Link href="/about" className="hover:text-[color:var(--coral)]">About us</Link></li>
             <li><Link href="/mission-vision" className="hover:text-[color:var(--coral)]">Mission & Vision</Link></li>
+            <li><Link href="/learn" className="hover:text-[color:var(--coral)]">Learn</Link></li>
+            <li><Link href="/resources" className="hover:text-[color:var(--coral)]">Resources</Link></li>
             <li><Link href="/volunteer" className="hover:text-[color:var(--coral)]">Volunteer</Link></li>
-            <li><Link href="/blog" className="hover:text-[color:var(--coral)]">Blog</Link></li>
             <li><Link href="/contact" className="hover:text-[color:var(--coral)]">Contact</Link></li>
           </ul>
         </div>
         <div>
           <div className="font-semibold">Governance</div>
           <ul className="mt-2 space-y-1 text-white/70">
-            <li><Link href="/governance/annual-reports" className="hover:text-[color:var(--coral)]">Annual reports</Link></li>
-            <li><Link href="/governance/financials" className="hover:text-[color:var(--coral)]">Audited financials</Link></li>
-            <li><Link href="/governance/policies" className="hover:text-[color:var(--coral)]">Policies (POSH, Child protection)</Link></li>
-            <li><Link href="/governance/board" className="hover:text-[color:var(--coral)]">Board & trustees</Link></li>
+            <li><Link href="/governance" className="hover:text-[color:var(--coral)]">Governance overview</Link></li>
+            <li><Link href="/about" className="hover:text-[color:var(--coral)]">Board of directors</Link></li>
           </ul>
         </div>
         <div>
