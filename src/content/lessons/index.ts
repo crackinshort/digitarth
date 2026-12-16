@@ -1,8 +1,18 @@
 import type { ComponentType } from "react";
 import SafeUpiLesson from "./safe-upi-7-rules";
+import WhatIsAiLesson from "./what-is-ai";
+import SpottingDeepfakesLesson from "./spotting-deepfakes";
+import FirstChatGptPromptLesson from "./first-chatgpt-prompt";
+import AiForTeachersLesson from "./ai-for-teachers";
+import TopScams2026Lesson from "./top-scams-2026";
 
 export const lessonBodies: Record<string, ComponentType> = {
   "safe-upi-7-rules": SafeUpiLesson,
+  "what-is-ai": WhatIsAiLesson,
+  "spotting-deepfakes": SpottingDeepfakesLesson,
+  "first-chatgpt-prompt": FirstChatGptPromptLesson,
+  "ai-for-teachers": AiForTeachersLesson,
+  "top-scams-2026": TopScams2026Lesson,
 };
 
 export function getLessonBody(slug: string): ComponentType | null {
