@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About — Digitarth Foundation",
+  title: "About",
   description: "Who we are, what we stand for, and how we are governed.",
 };
 

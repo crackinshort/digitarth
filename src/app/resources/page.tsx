@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Resources — Digitarth Foundation",
+  title: "Resources",
   description:
     "Curated free digital and AI literacy resources from Government of India (MeitY, NCERT, IndiaAI, NPCI, I4C) and trusted global bodies.",
 };

@@ -4,7 +4,7 @@ import { tracks, articlesByTrack } from "@/lib/learn";
 import { worksheets } from "@/content/worksheets";
 
 export const metadata: Metadata = {
-  title: "Learn — Digitarth Foundation",
+  title: "Learn",
   description:
     "Free, bilingual (Hindi + English) lessons on digital literacy, AI, and safe online life — for every Bhartiya.",
 };

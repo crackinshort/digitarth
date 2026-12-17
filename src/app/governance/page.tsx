@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Governance — Digitarth Foundation",
+  title: "Governance",
   description:
     "Governance, statutory registrations and transparency commitments of Digitarth Foundation.",
 };

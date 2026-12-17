@@ -16,9 +16,9 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const w = getWorksheet(slug);
-  if (!w) return { title: "Worksheet not found — Digitarth" };
+  if (!w) return { title: "Worksheet not found" };
   return {
-    title: `${w.title.en} — Digitarth`,
+    title: w.title.en,
     description: `Classroom worksheet (${w.classLevel}, ${w.duration}) with answer key. Print-ready, free, bilingual.`,
   };
 }

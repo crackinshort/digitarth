@@ -4,7 +4,7 @@ import PrintButton from "@/components/PrintButton";
 import PrintDocHeader from "@/components/PrintDocHeader";
 
 export const metadata: Metadata = {
-  title: "Myth vs Fact cards — print at home | Digitarth Foundation",
+  title: "Myth vs Fact cards — print at home",
   description:
     "Print-ready Myth-vs-Fact cards on AI for classrooms, anganwadi and community sessions. Bilingual Hindi + English, A4.",
 };

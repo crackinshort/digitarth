@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Volunteer — Digitarth Foundation",
+  title: "Volunteer",
   description: "Lend your time and skills to India's digital and AI literacy movement.",
 };
 

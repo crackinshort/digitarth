@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Grievance Redressal — Digitarth Foundation",
+  title: "Grievance Redressal",
   description: "Grievance redressal mechanism as required under Indian law.",
 };
 

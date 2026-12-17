@@ -3,7 +3,7 @@ import Link from "next/link";
 import CopyButton from "@/components/CopyButton";
 
 export const metadata: Metadata = {
-  title: "Share — WhatsApp-ready safety messages | Digitarth Foundation",
+  title: "Share — WhatsApp-ready safety messages",
   description:
     "Ready-to-forward WhatsApp messages (Hindi + English) on UPI safety, AI literacy, deepfakes and 2026 digital scams. Copy, paste, protect one family.",
 };

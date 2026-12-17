@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Mission & Vision — Digitarth Foundation",
+  title: "Mission & Vision",
   description:
     "Our mission, vision and guiding principles — aligned with the Constitution of India, Digital India, NEP 2020 and the IndiaAI Mission.",
 };

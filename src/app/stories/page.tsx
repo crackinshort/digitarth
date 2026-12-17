@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Stories — real people, real digital & AI literacy wins | Digitarth Foundation",
+  title: "Stories — real people, real wins",
   description:
     "Share a true story of a digital safety save, a first AI use, or a classroom success. Submissions help us learn what works across Bharat.",
 };

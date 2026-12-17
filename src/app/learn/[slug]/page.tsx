@@ -18,9 +18,9 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const a = getArticle(slug);
-  if (!a) return { title: "Lesson not found — Digitarth" };
+  if (!a) return { title: "Lesson not found" };
   return {
-    title: `${a.title.en} · ${a.title.hi} — Digitarth`,
+    title: `${a.title.en} · ${a.title.hi}`,
     description: a.summary.en,
   };
 }

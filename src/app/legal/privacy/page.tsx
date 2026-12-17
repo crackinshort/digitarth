@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy — Digitarth Foundation",
+  title: "Privacy Policy",
   description:
     "How Digitarth Foundation collects, uses and protects personal data under the Digital Personal Data Protection Act, 2023.",
 };

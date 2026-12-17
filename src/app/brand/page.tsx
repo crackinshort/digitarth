@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { WordmarkOnly, DevanagariLockup, DiyaMark } from "@/components/Logo";
 
 export const metadata: Metadata = {
-  title: "Brand variants — Digitarth Foundation",
+  title: "Brand variants",
 };
 
 const variants = [
