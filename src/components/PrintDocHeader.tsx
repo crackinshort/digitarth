@@ -1,12 +1,16 @@
 /**
- * Print-only masthead that appears at the top of lessons, worksheets
- * and printable cards when the user triggers Print / Save as PDF.
+ * Print-only institutional masthead that appears at the top of
+ * lessons, worksheets and printable cards when the user triggers
+ * Print / Save as PDF.
+ *
  * Hidden on screen (via .print-only CSS in globals.css).
  *
- * Renders a small branded block with:
- *   • Digitarth Foundation (brand)
- *   • The page's canonical URL and the last-updated date
- * so a reader of the PDF always knows where it came from and when.
+ * Renders a centered, double-outlined institutional block (CBSE /
+ * NCERT board-paper style) with:
+ *   - Digitarth Foundation (brand, uppercase)
+ *   - Section 8 line + CIN (institutional subtitle)
+ *   - Canonical URL and last-updated date on a bottom-ruled strip
+ *   - Short tag on the right of the subtitle (e.g. "Teacher worksheet")
  */
 export default function PrintDocHeader({
   path,
@@ -15,18 +19,18 @@ export default function PrintDocHeader({
 }: {
   /** The canonical path for this page, e.g. "/learn/ai-for-teachers" */
   path: string;
-  /** ISO date string, e.g. "2026-12-16" */
+  /** ISO date string, e.g. "2026-12-17" */
   updated: string;
-  /** Short category label shown on the right of the brand row */
+  /** Short category label shown as an institutional subtitle suffix */
   tag?: string;
 }) {
   const url = `https://digitarth.in${path}`;
   return (
     <div className="print-only print-doc-header">
-      <div className="brand">
-        Digitarth Foundation&nbsp;·&nbsp;Digital &amp; AI literacy for every Bhartiya
-        <span style={{ float: "right", fontWeight: 400, letterSpacing: 0 }}>{tag}</span>
-      </div>
+      <span className="brand">Digitarth Foundation</span>
+      <span className="inst-sub">
+        Section 8 non-profit &middot; CIN U85499DC2026NPL477202 &middot; digitarth.in &middot; {tag}
+      </span>
       <div className="meta">
         <span>{url}</span>
         <span>Updated {updated}</span>

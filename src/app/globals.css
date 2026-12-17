@@ -31,24 +31,24 @@
 }
 
 /* ============================================================
- * PRINT & "Save as PDF" STYLES
+ * PRINT & "Save as PDF" STYLES — CBSE/NCERT exam-paper design
  * ============================================================
- * These rules transform the screen UI into a clean, document-style
- * PDF when the user triggers Print (or window.print() via the
+ * Transforms the screen UI into a formal exam-paper style PDF
+ * when the user triggers Print (or window.print() via the
  * PrintButton). Applies to lessons, worksheets, and printable
  * cards.
  *
- * Design goals:
- *  - Readable like a Government of India handout or an NCERT PDF.
- *  - Monochrome with selective greyscale — no decorative fills that
- *    waste toner or distract from text.
- *  - Serif body, proper line-height, hierarchy preserved.
- *  - A4 page with generous margins, running footer with page number.
- *  - No site chrome, no buttons, no WhatsApp link bars.
+ * Design: inspired by CBSE/NCERT board papers.
+ *  - Times New Roman 11pt with Devanagari fallback.
+ *  - Double-bordered institutional masthead at top of page.
+ *  - Black bars for section headers with inverted text.
+ *  - OMR-style empty circles before each MCQ option.
+ *  - Right-aligned marks shown in the section bar.
+ *  - A4 page with disciplined margins, running footer with page
+ *    number, "digitarth.in" on the right.
+ *  - No site chrome, no buttons, no WhatsApp bars.
  *  - All inline rgba() colors overridden to black so lesson
  *    components (with inline styles) print as text, not web UI.
- *  - Bilingual Devanagari text falls back to system serif that has
- *    full Hindi coverage (Mangal / Noto Serif Devanagari).
  * ============================================================ */
 
 /* Print-only elements are hidden on screen by default. */
@@ -60,20 +60,18 @@
   /* -- Page geometry --------------------------------------- */
   @page {
     size: A4;
-    margin: 18mm 15mm 20mm 15mm;
-    /* Running footer with page number. Chromium + modern Firefox
-       honour @page content properties; Safari ignores (graceful). */
+    margin: 16mm 16mm 18mm 20mm;
     @bottom-center {
       content: "Page " counter(page) " of " counter(pages);
-      font-family: Georgia, "Noto Serif", serif;
-      font-size: 9pt;
-      color: #555;
+      font-family: "Times New Roman", "Liberation Serif", serif;
+      font-size: 9.5pt;
+      color: #333;
     }
     @bottom-right {
       content: "digitarth.in";
-      font-family: Georgia, "Noto Serif", serif;
-      font-size: 9pt;
-      color: #555;
+      font-family: "Times New Roman", "Liberation Serif", serif;
+      font-size: 9.5pt;
+      color: #333;
     }
   }
 
@@ -87,14 +85,16 @@
   body {
     background: #fff !important;
     color: #000 !important;
-    font-family: Georgia, "Noto Serif", "Noto Serif Devanagari",
-      "Mangal", "Sakkal Majalla", serif !important;
-    font-size: 10.5pt !important;
-    line-height: 1.5 !important;
+    font-family: "Times New Roman", "Liberation Serif",
+      "Noto Serif Devanagari", "Mangal", serif !important;
+    font-size: 11pt !important;
+    line-height: 1.4 !important;
   }
 
-  /* Nuke every inline rgba / colour / background set by React
-     components in favour of monochrome print layout. */
+  /* Reset inline rgba / colour / background set by React
+     components so the page prints monochrome. Exceptions
+     (section bars, bubbles, borders) win by selector
+     specificity below. */
   * {
     color: #000 !important;
     background: transparent !important;
@@ -114,7 +114,7 @@
     display: none !important;
   }
 
-  /* -- Show print-only masthead ---------------------------- */
+  /* -- Show print-only elements ---------------------------- */
   .print-only {
     display: block !important;
   }
@@ -131,37 +131,141 @@
     max-width: 100% !important;
   }
 
-  /* -- Headings -------------------------------------------- */
+  /* -- Institutional double-border masthead ---------------- *
+   * .print-doc-header becomes a centered, double-outlined
+   * institutional block at the very top of the first page.
+   * See PrintDocHeader.tsx for its markup. */
+  .print-doc-header {
+    display: block !important;
+    border: 1.5pt double #000 !important;
+    padding: 3.5mm 4mm 3mm !important;
+    margin: 0 0 5mm 0 !important;
+    text-align: center !important;
+  }
+  .print-doc-header .brand {
+    font-weight: 700 !important;
+    letter-spacing: 1pt !important;
+    text-transform: uppercase !important;
+    font-size: 14pt !important;
+    display: block !important;
+  }
+  .print-doc-header .inst-sub {
+    font-size: 9.5pt !important;
+    font-style: italic !important;
+    margin-top: 1mm !important;
+    display: block !important;
+  }
+  .print-doc-header .meta {
+    display: flex !important;
+    justify-content: space-between !important;
+    gap: 6mm !important;
+    margin-top: 2mm !important;
+    font-size: 9pt !important;
+    color: #333 !important;
+    border-top: 0.5pt solid #000 !important;
+    padding-top: 1.5mm !important;
+  }
+
+  /* -- Paper title (lesson/worksheet h1 + h2 Hindi) -------- *
+   * h1 renders centered as the paper title; the immediately
+   * following h2 (Hindi subtitle) stays close under it. */
   h1 {
-    font-size: 22pt !important;
+    font-size: 17pt !important;
     font-weight: 700 !important;
     line-height: 1.2 !important;
-    margin: 2mm 0 3mm 0 !important;
+    letter-spacing: 0.4pt !important;
+    text-transform: uppercase !important;
+    text-align: center !important;
+    margin: 0 0 1mm 0 !important;
     page-break-after: avoid;
     break-after: avoid;
   }
-  h2 {
-    font-size: 15pt !important;
+  h1 + h2 {
+    font-size: 12pt !important;
+    font-weight: 500 !important;
+    font-style: italic !important;
+    text-align: center !important;
+    margin: 0 0 4mm 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+
+  /* -- Section-level headings (body H2 inside lessons) ----- *
+   * In lessons the Lede is <p> and major section titles are
+   * <h2>; here they render as underlined serif headings. */
+  article h2,
+  section h2:not(h1 + h2) {
+    font-size: 14pt !important;
     font-weight: 700 !important;
     line-height: 1.25 !important;
-    margin: 8mm 0 3mm 0 !important;
+    margin: 7mm 0 3mm 0 !important;
     padding-bottom: 1.5mm !important;
     border-bottom: 1pt solid #000 !important;
+    text-align: left !important;
+    text-transform: none !important;
+    letter-spacing: 0 !important;
     page-break-after: avoid;
     break-after: avoid;
   }
-  h2 span {
+  article h2 span,
+  section h2:not(h1 + h2) span {
     font-size: 11pt !important;
     font-weight: 400 !important;
     display: block !important;
-    margin-top: 1mm !important;
+    margin-top: 0.5mm !important;
+    font-style: italic !important;
   }
+
   h3 {
     font-size: 12pt !important;
     font-weight: 700 !important;
     margin: 4mm 0 1.5mm 0 !important;
     page-break-after: avoid;
     break-after: avoid;
+  }
+
+  /* -- Black section bar (worksheet .ws-section headings) -- *
+   * Inverted black fill with inline marks on the right.
+   * Specificity beats the universal * {background:transparent}. */
+  h3.ws-section,
+  h4.ws-section,
+  .ws-section {
+    background: #000 !important;
+    color: #fff !important;
+    padding: 1.8mm 3mm !important;
+    margin: 6mm 0 3mm 0 !important;
+    font-weight: 700 !important;
+    font-size: 11pt !important;
+    letter-spacing: 1pt !important;
+    text-transform: uppercase !important;
+    border: none !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: baseline !important;
+    gap: 4mm !important;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+  h3.ws-section *,
+  h4.ws-section *,
+  .ws-section * {
+    color: #fff !important;
+  }
+  .ws-section .marks {
+    font-weight: 400 !important;
+    font-size: 10pt !important;
+    letter-spacing: 0.5pt !important;
+    text-transform: none !important;
+    white-space: nowrap !important;
+  }
+  .ws-section-hi {
+    font-size: 9.5pt !important;
+    font-style: italic !important;
+    display: block !important;
+    margin: 1mm 0 2mm 0 !important;
+    color: #333 !important;
   }
 
   /* -- Body text ------------------------------------------- */
@@ -178,7 +282,7 @@
     padding-left: 7mm !important;
   }
   li {
-    margin-bottom: 1.2mm !important;
+    margin-bottom: 1.5mm !important;
   }
 
   /* -- Links ----------------------------------------------- */
@@ -214,7 +318,6 @@
     border-radius: 0 !important;
   }
 
-  /* Boxed/card containers → black outline */
   [class*="rounded-xl"],
   [class*="rounded-2xl"],
   [class*="rounded-3xl"] {
@@ -225,7 +328,6 @@
     break-inside: avoid;
   }
 
-  /* Left-accent callouts stay distinct with a thick left bar */
   [class*="border-l-4"] {
     border: none !important;
     border-left: 2.5pt solid #000 !important;
@@ -235,12 +337,26 @@
     break-inside: avoid;
   }
 
+  /* -- OMR-style empty bubble for MCQ options -------------- *
+   * .print-bubble is a <span> emitted before each MCQ option
+   * (hidden on screen, shown in print as a hollow circle). */
+  .print-bubble {
+    display: inline-block !important;
+    width: 3.5mm !important;
+    height: 3.5mm !important;
+    border: 0.5pt solid #000 !important;
+    border-radius: 50% !important;
+    background: #fff !important;
+    margin-right: 2mm !important;
+    vertical-align: -1pt !important;
+  }
+
   /* -- Prompt / code / monospace blocks --------------------- */
   pre,
   code,
   [class*="font-mono"] {
     font-family: "Courier New", "Noto Sans Mono", "Consolas", monospace !important;
-    font-size: 9pt !important;
+    font-size: 9.5pt !important;
     line-height: 1.4 !important;
     border: 0.5pt solid #000 !important;
     background: #fff !important;
@@ -266,9 +382,34 @@
     margin-top: 2mm !important;
   }
 
-  /* -- Numbered circles (Rule / Scam / Sign cards) ----------
-   * Keep the number visible but as a simple black-outlined circle,
-   * not a coral fill. */
+  /* Student particulars (4 fields across the top of a
+     worksheet) keep their grid but render as bordered cells. */
+  .print-particulars {
+    display: grid !important;
+    grid-template-columns: 2fr 1.5fr 1.5fr 1fr !important;
+    gap: 3mm !important;
+    margin: 3mm 0 5mm 0 !important;
+    font-size: 10pt !important;
+  }
+  .print-particulars > * {
+    display: block !important;
+    width: auto !important;
+    margin-top: 0 !important;
+    border: none !important;
+    border-bottom: 0.75pt solid #000 !important;
+    padding: 0 1mm 1mm 0 !important;
+    min-height: 7mm !important;
+    border-radius: 0 !important;
+  }
+  .print-particulars label,
+  .print-particulars .lbl {
+    display: inline-block !important;
+    font-weight: 700 !important;
+    margin-right: 1.5mm !important;
+    font-size: 9.5pt !important;
+  }
+
+  /* -- Numbered circles (Rule / Scam / Sign cards) ---------- */
   [class*="rounded-full"][class*="h-10"][class*="w-10"],
   [class*="rounded-full"][class*="h-8"][class*="w-8"],
   [class*="rounded-full"][class*="h-12"][class*="w-12"] {
@@ -285,22 +426,16 @@
     margin-right: 2mm !important;
   }
 
-  /* -- Hide decorative "pill" badges (● Learn, ● Share, …) --
-   * The lesson masthead chips look odd on paper. */
+  /* Decorative "pill" badges (● Learn, ● Share, …) hidden. */
   [class*="rounded-full"][class*="px-3"][class*="py-1"],
   [class*="rounded-full"][class*="px-2"][class*="py-0.5"] {
     display: none !important;
   }
 
-  /* -- Hide the share/footer action rows on lesson pages ---- */
-  [class*="wa.me"],
   a[href*="wa.me"] {
     display: none !important;
   }
 
-  /* -- Sources section stays, formatted cleanly ------------- */
-
-  /* -- Images ----------------------------------------------- */
   img,
   svg {
     max-width: 100% !important;
@@ -309,7 +444,6 @@
     break-inside: avoid;
   }
 
-  /* -- Helpers for printable-page templates ----------------- */
   .print-keep,
   .print-card {
     page-break-inside: avoid;
@@ -335,28 +469,43 @@
     break-inside: avoid;
   }
 
-  /* -- Print-only document header -------------------------- *
-   * Top-of-document brand block that only shows on paper. */
-  .print-doc-header {
+  /* -- Instructions block (shown above worksheet sections) - */
+  .print-instructions {
     display: block !important;
-    border-bottom: 0.5pt solid #000 !important;
-    padding-bottom: 2.5mm !important;
-    margin-bottom: 5mm !important;
-    font-size: 9pt !important;
-    color: #000 !important;
+    border: 0.5pt solid #000 !important;
+    padding: 3mm 4mm !important;
+    margin: 3mm 0 4mm 0 !important;
+    font-size: 10pt !important;
+    page-break-inside: avoid;
+    break-inside: avoid;
   }
-  .print-doc-header .brand {
+  .print-instructions .lbl {
+    display: block !important;
     font-weight: 700 !important;
-    letter-spacing: 0.4pt !important;
+    letter-spacing: 0.6pt !important;
     text-transform: uppercase !important;
-    font-size: 8pt !important;
+    font-size: 9.5pt !important;
+    margin-bottom: 1mm !important;
   }
-  .print-doc-header .meta {
-    display: flex;
-    justify-content: space-between;
-    gap: 6mm;
-    margin-top: 1mm;
-    font-size: 8.5pt;
-    color: #444 !important;
+
+  /* -- Exam-info strip (meta row under h1/h2 on worksheets) - */
+  .print-examinfo {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 3mm !important;
+    margin: 0 0 4mm 0 !important;
+    font-size: 10pt !important;
+    font-weight: 700 !important;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+  .print-examinfo > * {
+    display: block !important;
+    width: auto !important;
+    margin-top: 0 !important;
+    border: 0.75pt solid #000 !important;
+    padding: 2mm 3mm !important;
+    border-radius: 0 !important;
+    text-align: left !important;
   }
 }

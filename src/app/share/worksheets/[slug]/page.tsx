@@ -32,6 +32,9 @@ export default async function WorksheetPage({
   const w = getWorksheet(slug);
   if (!w) notFound();
 
+  // Derive total marks: blanks 1 mark each + mcq 1 mark each + short 2 marks each + discussion 6 marks
+  const totalMarks = w.blanks.length + w.mcq.length + w.short.length * 2 + 6;
+
   return (
     <div className="mx-auto max-w-3xl px-4 py-12">
       <PrintDocHeader
@@ -72,7 +75,7 @@ export default async function WorksheetPage({
       </h2>
 
       <div
-        className="mt-3 text-sm flex flex-wrap gap-x-4 gap-y-1"
+        className="mt-3 text-sm flex flex-wrap gap-x-4 gap-y-1 print-examinfo"
         style={{ color: "rgba(26,34,56,0.65)" }}
       >
         <span>🎓 {w.classLevel}</span>
@@ -93,50 +96,58 @@ export default async function WorksheetPage({
         <PrintButton />
       </div>
 
-      {/* Instructions for the teacher */}
-      <section className="mt-10 print-keep">
-        <h3 className="text-lg font-bold" style={{ color: "var(--ink)" }}>
-          Materials needed
+      {/* Instructions (styled as formal exam-paper instruction block on print) */}
+      <section className="mt-10 print-keep print-instructions">
+        <h3 className="text-lg font-bold lbl" style={{ color: "var(--ink)" }}>
+          General instructions &middot; सामान्य निर्देश
         </h3>
-        <ul
-          className="mt-2 list-disc ml-5 text-sm space-y-1"
+        <ol
+          className="mt-2 list-decimal ml-5 text-sm space-y-1"
           style={{ color: "rgba(26,34,56,0.85)" }}
         >
-          {w.materials.map((m, i) => (
-            <li key={i}>{m}</li>
-          ))}
-        </ul>
+          <li>All four sections are compulsory. Marks allotted appear in each section header.</li>
+          <li>Materials permitted: {w.materials.join(" ")}</li>
+          <li>For MCQs, darken the bubble next to the single best answer. For short answers, write 2–3 lines each in the space provided.</li>
+          <li>
+            Based on lesson:{" "}
+            <Link href={`/learn/${w.lessonSlug}`} className="underline">
+              digitarth.in/learn/{w.lessonSlug}
+            </Link>
+            .
+          </li>
+          <li>Maximum marks: <strong>{totalMarks}</strong>. Duration: <strong>{w.duration}</strong>.</li>
+        </ol>
       </section>
 
-      {/* Student fields */}
+      {/* Student particulars (bordered cells across the top) */}
       <section
-        className="mt-10 print-keep rounded-xl border-2 p-5"
+        className="mt-6 print-keep rounded-xl border-2 p-5 print-particulars"
         style={{ borderColor: "rgba(26,34,56,0.15)" }}
       >
         <div className="grid grid-cols-2 gap-4 text-sm" style={{ color: "rgba(26,34,56,0.85)" }}>
           <div>
-            <div className="font-semibold">Name / नाम</div>
+            <div className="font-semibold lbl">Name / नाम</div>
             <div
               className="mt-2 border-b"
               style={{ borderColor: "rgba(26,34,56,0.4)", minHeight: "1.5rem" }}
             />
           </div>
           <div>
-            <div className="font-semibold">Class / कक्षा</div>
+            <div className="font-semibold lbl">Class / कक्षा</div>
             <div
               className="mt-2 border-b"
               style={{ borderColor: "rgba(26,34,56,0.4)", minHeight: "1.5rem" }}
             />
           </div>
           <div>
-            <div className="font-semibold">Section / Section</div>
+            <div className="font-semibold lbl">School / स्कूल</div>
             <div
               className="mt-2 border-b"
               style={{ borderColor: "rgba(26,34,56,0.4)", minHeight: "1.5rem" }}
             />
           </div>
           <div>
-            <div className="font-semibold">Date / तारीख़</div>
+            <div className="font-semibold lbl">Date / तारीख़</div>
             <div
               className="mt-2 border-b"
               style={{ borderColor: "rgba(26,34,56,0.4)", minHeight: "1.5rem" }}
@@ -147,10 +158,11 @@ export default async function WorksheetPage({
 
       {/* Section 1: Fill in the blanks */}
       <section className="mt-10 print-keep">
-        <h3 className="text-xl font-bold" style={{ color: "var(--ink)" }}>
-          Section 1 — Fill in the blanks (1 mark each)
+        <h3 className="ws-section text-xl font-bold" style={{ color: "var(--ink)" }}>
+          <span>Section A — Fill in the blanks</span>
+          <span className="marks">{w.blanks.length} × 1 = {w.blanks.length} marks</span>
         </h3>
-        <p className="text-sm" style={{ color: "rgba(26,34,56,0.65)" }}>
+        <p className="ws-section-hi text-sm" style={{ color: "rgba(26,34,56,0.65)" }}>
           खाली जगह भरें (हर एक का 1 अंक)
         </p>
         <ol className="mt-3 list-decimal ml-6 space-y-3 text-base" style={{ color: "rgba(26,34,56,0.9)" }}>
@@ -160,12 +172,13 @@ export default async function WorksheetPage({
         </ol>
       </section>
 
-      {/* Section 2: MCQ */}
+      {/* Section 2: MCQ (with OMR-style bubbles on print) */}
       <section className="mt-10 print-keep">
-        <h3 className="text-xl font-bold" style={{ color: "var(--ink)" }}>
-          Section 2 — Choose the correct answer (1 mark each)
+        <h3 className="ws-section text-xl font-bold" style={{ color: "var(--ink)" }}>
+          <span>Section B — Choose the correct answer</span>
+          <span className="marks">{w.mcq.length} × 1 = {w.mcq.length} marks</span>
         </h3>
-        <p className="text-sm" style={{ color: "rgba(26,34,56,0.65)" }}>
+        <p className="ws-section-hi text-sm" style={{ color: "rgba(26,34,56,0.65)" }}>
           सही उत्तर चुनें (हर एक का 1 अंक)
         </p>
         <ol
@@ -178,6 +191,7 @@ export default async function WorksheetPage({
               <ul className="mt-2 ml-2 space-y-1">
                 {m.options.map((opt, j) => (
                   <li key={j}>
+                    <span className="print-bubble" aria-hidden />
                     <span
                       className="inline-block w-5 text-center"
                       style={{ color: "rgba(26,34,56,0.5)" }}
@@ -195,11 +209,12 @@ export default async function WorksheetPage({
 
       {/* Section 3: Short answer */}
       <section className="mt-10 print-keep">
-        <h3 className="text-xl font-bold" style={{ color: "var(--ink)" }}>
-          Section 3 — Short answer (2–3 marks each)
+        <h3 className="ws-section text-xl font-bold" style={{ color: "var(--ink)" }}>
+          <span>Section C — Short answer</span>
+          <span className="marks">{w.short.length} × 2 = {w.short.length * 2} marks</span>
         </h3>
-        <p className="text-sm" style={{ color: "rgba(26,34,56,0.65)" }}>
-          संक्षिप्त उत्तर (हर एक के 2–3 अंक)
+        <p className="ws-section-hi text-sm" style={{ color: "rgba(26,34,56,0.65)" }}>
+          संक्षिप्त उत्तर (हर एक के 2 अंक)
         </p>
         <ol
           className="mt-3 list-decimal ml-6 space-y-6 text-base"
@@ -227,11 +242,12 @@ export default async function WorksheetPage({
 
       {/* Section 4: Discussion */}
       <section className="mt-10 print-keep">
-        <h3 className="text-xl font-bold" style={{ color: "var(--ink)" }}>
-          Section 4 — Pair discussion (5 marks)
+        <h3 className="ws-section text-xl font-bold" style={{ color: "var(--ink)" }}>
+          <span>Section D — Pair discussion</span>
+          <span className="marks">1 × 6 = 6 marks</span>
         </h3>
-        <p className="text-sm" style={{ color: "rgba(26,34,56,0.65)" }}>
-          जोड़ी में चर्चा (5 अंक)
+        <p className="ws-section-hi text-sm" style={{ color: "rgba(26,34,56,0.65)" }}>
+          जोड़ी में चर्चा (6 अंक)
         </p>
         <p className="mt-3 text-base" style={{ color: "rgba(26,34,56,0.9)" }}>
           {w.discussion.prompt}
@@ -255,8 +271,9 @@ export default async function WorksheetPage({
 
       {/* Answer key */}
       <section className="mt-6 print-keep">
-        <h3 className="text-lg font-bold" style={{ color: "var(--ink)" }}>
-          Section 1 answers
+        <h3 className="ws-section text-lg font-bold" style={{ color: "var(--ink)" }}>
+          <span>Section A — Answer key</span>
+          <span className="marks">{w.blanks.length} marks</span>
         </h3>
         <ol
           className="mt-2 list-decimal ml-6 text-sm space-y-1"
@@ -269,8 +286,9 @@ export default async function WorksheetPage({
           ))}
         </ol>
 
-        <h3 className="mt-6 text-lg font-bold" style={{ color: "var(--ink)" }}>
-          Section 2 answers
+        <h3 className="ws-section mt-6 text-lg font-bold" style={{ color: "var(--ink)" }}>
+          <span>Section B — Answer key</span>
+          <span className="marks">{w.mcq.length} marks</span>
         </h3>
         <ol
           className="mt-2 list-decimal ml-6 text-sm space-y-1"
@@ -285,8 +303,9 @@ export default async function WorksheetPage({
           ))}
         </ol>
 
-        <h3 className="mt-6 text-lg font-bold" style={{ color: "var(--ink)" }}>
-          Section 3 — model answers
+        <h3 className="ws-section mt-6 text-lg font-bold" style={{ color: "var(--ink)" }}>
+          <span>Section C — Model answers</span>
+          <span className="marks">{w.short.length * 2} marks</span>
         </h3>
         <ol
           className="mt-2 list-decimal ml-6 text-sm space-y-3"
@@ -302,8 +321,9 @@ export default async function WorksheetPage({
           ))}
         </ol>
 
-        <h3 className="mt-6 text-lg font-bold" style={{ color: "var(--ink)" }}>
-          Section 4 — scoring tip
+        <h3 className="ws-section mt-6 text-lg font-bold" style={{ color: "var(--ink)" }}>
+          <span>Section D — Scoring rubric</span>
+          <span className="marks">6 marks</span>
         </h3>
         <p className="mt-2 text-sm" style={{ color: "rgba(26,34,56,0.85)" }}>
           Award full marks for honest engagement: a specific example, a reflection on limits,
@@ -315,7 +335,8 @@ export default async function WorksheetPage({
         className="mt-10 pt-4 text-xs text-center"
         style={{ color: "rgba(26,34,56,0.5)", borderTop: "1px solid rgba(26,34,56,0.1)" }}
       >
-        Digitarth Foundation · digitarth.in · Free for classroom use · CC-BY recommended
+        &copy; Digitarth Foundation &middot; CIN U85499DC2026NPL477202 &middot; info@digitarth.in
+        &middot; Free for personal, classroom and community use. Please attribute when sharing.
       </div>
     </div>
   );

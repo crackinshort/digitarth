@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { articles, getArticle, trackMeta } from "@/lib/learn";
 import { getLessonBody } from "@/content/lessons";
+import { getWorksheet } from "@/content/worksheets";
 import PrintButton from "@/components/PrintButton";
 import PrintDocHeader from "@/components/PrintDocHeader";
 
@@ -36,6 +37,7 @@ export default async function LessonPage({
   const t = trackMeta(article.track);
   const Body = getLessonBody(article.slug);
   const isComingSoon = article.status === "coming-soon" || !Body;
+  const worksheet = getWorksheet(article.slug);
 
   return (
     <article className="mx-auto max-w-3xl px-4 py-12">
@@ -136,6 +138,59 @@ export default async function LessonPage({
         </div>
       ) : (
         <div className="mt-2">{Body && <Body />}</div>
+      )}
+
+      {/* Matching teacher worksheet callout (screen only) */}
+      {worksheet && !isComingSoon && (
+        <div
+          className="no-print mt-12 rounded-2xl border-2 p-6"
+          style={{
+            borderColor: "rgba(244,201,93,0.5)",
+            background: "rgba(244,201,93,0.08)",
+          }}
+        >
+          <div className="flex items-start gap-4 flex-wrap">
+            <div className="text-3xl">📝</div>
+            <div className="flex-1 min-w-0">
+              <div
+                className="text-xs font-bold uppercase tracking-wider"
+                style={{ color: "#8a6a10" }}
+              >
+                For Educators · शिक्षकों के लिए
+              </div>
+              <h3
+                className="mt-1 text-xl font-bold"
+                style={{ color: "var(--ink)" }}
+              >
+                {worksheet.title.en}
+              </h3>
+              <p
+                className="mt-1 text-sm"
+                style={{ color: "rgba(26,34,56,0.7)" }}
+              >
+                Print-ready classroom worksheet &middot; {worksheet.classLevel} &middot; {worksheet.duration}
+                &middot; {worksheet.blanks.length} fill-in-the-blanks + {worksheet.mcq.length} MCQs
+                + {worksheet.short.length} short-answer + teacher&apos;s answer key.
+              </p>
+              <div className="mt-3 flex flex-wrap gap-2">
+                <Link
+                  href={`/share/worksheets/${worksheet.slug}`}
+                  className="inline-flex items-center gap-1.5 rounded-full px-4 py-1.5 text-sm font-medium text-white"
+                  style={{ background: "var(--teal)" }}
+                >
+                  Download the teacher worksheet →
+                </Link>
+                <Link
+                  href="/learn#educators"
+                  className="inline-flex items-center gap-1.5 rounded-full border px-4 py-1.5 text-sm"
+                  style={{ borderColor: "rgba(26,34,56,0.2)", color: "var(--ink)" }}
+                >
+                  All classroom downloads
+                </Link>
+              </div>
+            </div>
+          </div>
+        </div>
       )}
 
       {/* Sources */}

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { tracks, articlesByTrack } from "@/lib/learn";
+import { worksheets } from "@/content/worksheets";
 
 export const metadata: Metadata = {
   title: "Learn — Digitarth Foundation",
@@ -102,6 +103,7 @@ export default function LearnPage() {
       {tracks.map((t) => {
         const c = colorMap[t.color];
         const list = articlesByTrack(t.key);
+        const isEducators = t.key === "educators";
         return (
           <section key={t.key} id={t.key} className="mt-20 scroll-mt-20">
             <div className="flex items-end justify-between flex-wrap gap-3 border-b-2 pb-4"
@@ -157,6 +159,11 @@ export default function LearnPage() {
                 </Link>
               ))}
             </div>
+
+            {/* Teacher-only enrichment block, shown inside the Educators section */}
+            {isEducators && (
+              <EducatorsResources />
+            )}
           </section>
         );
       })}
@@ -180,6 +187,148 @@ export default function LearnPage() {
             Volunteer to review →
           </Link>
         </p>
+      </div>
+    </div>
+  );
+}
+
+/**
+ * Teacher-facing resources listed under the Educators section.
+ * Pulls every worksheet registered in src/content/worksheets and
+ * surfaces the Myth-vs-Fact cards + Share templates for classroom use.
+ */
+function EducatorsResources() {
+  const worksheetList = Object.values(worksheets);
+  return (
+    <div className="mt-10">
+      <div className="flex items-end justify-between flex-wrap gap-2">
+        <div>
+          <div
+            className="text-xs font-bold uppercase tracking-wider"
+            style={{ color: "var(--mustard)" }}
+          >
+            📝 Classroom downloads
+          </div>
+          <h3 className="text-2xl font-bold mt-1" style={{ color: "var(--ink)" }}>
+            Teacher worksheets &amp; printables
+          </h3>
+          <p className="text-sm mt-1" style={{ color: "rgba(26,34,56,0.65)" }}>
+            Print-ready (A4, Save as PDF) · fill-in-the-blanks, MCQs, discussion prompts · with answer keys.
+          </p>
+        </div>
+        <div className="text-xs" style={{ color: "rgba(26,34,56,0.5)" }}>
+          Updated 2026-12-17
+        </div>
+      </div>
+
+      <div className="mt-5 grid gap-4 md:grid-cols-2">
+        {worksheetList.map((w) => (
+          <Link
+            key={w.slug}
+            href={`/share/worksheets/${w.slug}`}
+            className="group rounded-2xl border-2 p-5 transition hover:shadow-sm bg-white flex flex-col"
+            style={{
+              borderColor: "rgba(244,201,93,0.5)",
+              background: "rgba(244,201,93,0.06)",
+            }}
+          >
+            <div className="flex items-start justify-between gap-3">
+              <h4 className="font-semibold text-lg leading-snug" style={{ color: "var(--ink)" }}>
+                {w.title.en}
+                <span
+                  className="block text-sm font-normal mt-0.5"
+                  style={{ color: "rgba(26,34,56,0.65)" }}
+                >
+                  {w.title.hi}
+                </span>
+              </h4>
+              <span
+                className="shrink-0 text-xs px-2 py-0.5 rounded-full font-semibold"
+                style={{ background: "rgba(13,148,136,0.1)", color: "var(--teal-700)" }}
+              >
+                🖨 PDF
+              </span>
+            </div>
+            <div
+              className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs"
+              style={{ color: "rgba(26,34,56,0.6)" }}
+            >
+              <span>🎓 {w.classLevel}</span>
+              <span>·</span>
+              <span>⏱ {w.duration}</span>
+              <span>·</span>
+              <span>
+                {w.blanks.length} blanks · {w.mcq.length} MCQ · {w.short.length} short-answer
+              </span>
+            </div>
+            <div
+              className="mt-3 text-sm font-semibold inline-flex items-center gap-1"
+              style={{ color: "var(--teal-700)" }}
+            >
+              Open worksheet →
+            </div>
+          </Link>
+        ))}
+      </div>
+
+      <div className="mt-6 grid gap-4 md:grid-cols-2">
+        <Link
+          href="/share/myth-cards"
+          className="group rounded-2xl border p-5 bg-white"
+          style={{ borderColor: "rgba(26,34,56,0.1)" }}
+        >
+          <h4 className="font-semibold text-base" style={{ color: "var(--ink)" }}>
+            Myth-vs-Fact cards (A4, 2-up)
+          </h4>
+          <p className="mt-1 text-sm" style={{ color: "rgba(26,34,56,0.7)" }}>
+            Five classroom cards to debunk common AI myths. Print, cut, and hand out.
+          </p>
+          <div
+            className="mt-2 text-sm font-semibold"
+            style={{ color: "var(--teal-700)" }}
+          >
+            Open printable →
+          </div>
+        </Link>
+        <Link
+          href="/share"
+          className="group rounded-2xl border p-5 bg-white"
+          style={{ borderColor: "rgba(26,34,56,0.1)" }}
+        >
+          <h4 className="font-semibold text-base" style={{ color: "var(--ink)" }}>
+            WhatsApp-ready safety messages
+          </h4>
+          <p className="mt-1 text-sm" style={{ color: "rgba(26,34,56,0.7)" }}>
+            Five bilingual messages (UPI, digital arrest, deepfakes, AI basics, prompts) — copy &amp; forward.
+          </p>
+          <div
+            className="mt-2 text-sm font-semibold"
+            style={{ color: "var(--teal-700)" }}
+          >
+            Open templates →
+          </div>
+        </Link>
+      </div>
+
+      <div
+        className="mt-6 rounded-xl border p-4 text-sm"
+        style={{
+          borderColor: "rgba(26,34,56,0.1)",
+          background: "rgba(13,148,136,0.04)",
+          color: "rgba(26,34,56,0.8)",
+        }}
+      >
+        <strong>Using these in school?</strong> Everything on this page is free for classroom and
+        community use — attribution to Digitarth Foundation appreciated. If you&apos;d like a workshop,
+        write to{" "}
+        <a
+          href="mailto:info@digitarth.in"
+          className="underline"
+          style={{ color: "var(--teal-700)" }}
+        >
+          info@digitarth.in
+        </a>
+        .
       </div>
     </div>
   );
