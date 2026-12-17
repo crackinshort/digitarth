@@ -284,10 +284,105 @@ const firstChatgptPrompt: Worksheet = {
   },
 };
 
+const aiForTeachers: Worksheet = {
+  slug: "ai-for-teachers",
+  lessonSlug: "ai-for-teachers",
+  title: {
+    en: "AI for teachers — professional development worksheet",
+    hi: "शिक्षकों के लिए AI — पेशेवर विकास worksheet",
+  },
+  classLevel: "Teacher PD / in-service workshop",
+  duration: "60 minutes",
+  materials: [
+    "One smartphone or laptop with any free AI chatbot (ChatGPT, Claude, Gemini, Meta AI in WhatsApp).",
+    "This printed worksheet, one per participant.",
+    "A recent chapter from your current textbook, to use in the practice task.",
+    "Chart paper for the group share-back (optional).",
+  ],
+  blanks: [
+    {
+      q: "The teacher's golden rule in this lesson: AI is a _________ — never the teacher.",
+      a: "teaching assistant",
+    },
+    {
+      q: "Both NEP 2020 and _________'s AI curriculum encourage classroom AI use.",
+      a: "NCERT (also accept CBSE Code 417)",
+    },
+    {
+      q: "Adding the sentence '_________' to a workflow prompt stops the AI from inventing facts the teacher did not supply.",
+      a: "Do not invent (any fact / date / score / name I did not give you)",
+    },
+    {
+      q: "Under the classroom AI policy in this lesson, students must always _________ AI assistance (e.g. by writing 'AI-assisted — ChatGPT, Jan 2026').",
+      a: "declare (or 'disclose' / 'cite')",
+    },
+    {
+      q: "Face-recognition attendance requires _________ before use in a school.",
+      a: "written parental consent",
+    },
+  ],
+  mcq: [
+    {
+      q: "You want to produce a differentiated worksheet from one textbook chapter in three difficulty levels. The BEST next step is to:",
+      options: [
+        "Write three worksheets by hand on Saturday.",
+        "Ask AI with a vague prompt like 'make me three worksheets'.",
+        "Use the Workflow 1 prompt from the lesson: paste the chapter, specify three CBSE levels, formats and the 'do not invent' rule.",
+        "Copy a worksheet from a WhatsApp forward.",
+      ],
+      correct: 2,
+    },
+    {
+      q: "A Class 10 student submits a term essay that is clearly AI-written and undeclared. Under the classroom policy in the lesson, the FIRST step is to:",
+      options: [
+        "Mark it as zero and inform the principal.",
+        "Call the student privately and ask them to explain two sentences in their own words.",
+        "Publicly accuse the student in front of the class.",
+        "Ignore it this once.",
+      ],
+      correct: 1,
+    },
+    {
+      q: "Which of the following is on the NON-NEGOTIABLE list of things AI must NEVER do in school?",
+      options: [
+        "Help a teacher brainstorm questions.",
+        "Draft a parent letter the teacher reviews.",
+        "Grade high-stakes exam work or act as a student counsellor.",
+        "Summarise a textbook chapter.",
+      ],
+      correct: 2,
+    },
+  ],
+  short: [
+    {
+      q: "Name any three teacher workflows covered in the lesson that save time each week.",
+      model:
+        "(1) Differentiated worksheet from one textbook chapter (three difficulty levels in one prompt). (2) Bilingual Hindi-English parent letter for absence, progress, PTM or discipline notes. (3) Grading rubric plus three bands of feedback with ready comment stems.",
+    },
+    {
+      q: "Draft a 2-line classroom AI policy you would read out to your students on day one.",
+      model:
+        "Line 1 — 'You may use AI to brainstorm, explain and summarise, like a textbook or an elder.' Line 2 — 'For homework, essays, projects and exams, you must declare any AI help in writing, and be ready to explain every sentence in your own words.'",
+    },
+    {
+      q: "List three non-negotiable boundaries for AI use in your school.",
+      model:
+        "AI must NEVER grade high-stakes exam work; NEVER act as a counsellor or mental-health helper; NEVER handle a child's Aadhaar / address / phone / medical info; NEVER be used for face-recognition attendance without written parental consent; NEVER replace a teacher's one-on-one feedback for struggling students. (Any three.)",
+    },
+  ],
+  discussion: {
+    prompt:
+      "In pairs: design ONE 20-minute classroom activity that uses AI with one of your actual chapters this term. Write it up as (1) Objective, (2) Teacher prompt to AI, (3) What the student does, (4) How you check academic integrity, (5) One risk and how you mitigate it. Share the strongest one with the group.",
+    promptHi:
+      "जोड़ी में: इस सत्र के अपने किसी असली chapter पर एक 20-मिनट की कक्षा गतिविधि बनाएँ जो AI use करे। लिखें: (1) उद्देश्य, (2) शिक्षक का AI prompt, (3) छात्र क्या करेगा, (4) शैक्षणिक सत्यनिष्ठा कैसे जाँचेंगे, (5) एक जोख़िम और उसे कैसे टालेंगे। समूह के सामने सबसे अच्छा share करें।",
+  },
+};
+
 export const worksheets: Record<string, Worksheet> = {
   "what-is-ai": whatIsAi,
   "spotting-deepfakes": spottingDeepfakes,
   "first-chatgpt-prompt": firstChatgptPrompt,
+  "ai-for-teachers": aiForTeachers,
 };
 
 export function getWorksheet(slug: string): Worksheet | null {
