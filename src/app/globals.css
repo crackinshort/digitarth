@@ -85,6 +85,27 @@ html[data-lang="hi"] p.lang-hi {
   color: rgba(26, 34, 56, 0.9) !important;
 }
 
+/* Both mode: when two inline .lang-* spans sit side-by-side (nav
+   labels, buttons, chip pills, inline chrome), insert a visible
+   separator so the English and Hindi text do not collide. We
+   scope this to `span` elements only, so block-level pairs
+   (<p class="lang-en"> + <p class="lang-hi">, <h1> + <h1>, <div> +
+   <div>) stay untouched and keep their own stacking. */
+html[data-lang="both"] span.lang-en + span.lang-hi::before,
+html[data-lang="both"] span.lang-hi + span.lang-en::before {
+  content: " · ";
+  color: rgba(26, 34, 56, 0.4);
+  font-weight: normal;
+  margin: 0 0.15em;
+}
+
+/* Both mode: give inline Hindi a touch of breathing room when it
+   sits right after inline English with no separator-worthy
+   context (e.g. inside a <strong> or inside an icon label). */
+html[data-lang="both"] span.lang-hi {
+  margin-left: 0.1em;
+}
+
 /* ============================================================
  * PRINT & "Save as PDF" STYLES — CBSE/NCERT exam-paper design
  * ============================================================
