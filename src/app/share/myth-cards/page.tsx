@@ -85,7 +85,8 @@ export default function MythCardsPage() {
       {/* Screen header — hidden on print via .no-print rules on our chrome */}
       <div className="no-print">
         <Link href="/share" className="text-sm" style={{ color: "var(--teal-700)" }}>
-          ← Back to Share
+          <span className="lang-en">← Back to Share</span>
+          <span className="lang-hi">← Share पर वापस</span>
         </Link>
 
         <div
@@ -96,21 +97,23 @@ export default function MythCardsPage() {
             color: "#8a6a10",
           }}
         >
-          <span>●</span> Printable · प्रिंट करने योग्य
+          <span>●</span>{" "}
+          <span className="lang-en">Printable</span>
+          <span className="lang-hi">प्रिंट करने योग्य</span>
         </div>
 
         <h1
           className="mt-4 text-4xl md:text-5xl font-bold tracking-tight"
           style={{ color: "var(--ink)" }}
         >
-          Myth vs Fact — AI cards
+          <span className="lang-en">Myth vs Fact — AI cards</span>
+          <span className="lang-hi">Myth vs Fact — AI cards</span>
         </h1>
-        <p className="mt-2 text-lg" style={{ color: "rgba(26,34,56,0.75)" }}>
+        <p className="lang-en mt-2 text-lg" style={{ color: "rgba(26,34,56,0.75)" }}>
           For classrooms, anganwadi sessions, youth clubs, SHG meetings.
-          <br />
-          <span style={{ color: "rgba(26,34,56,0.6)" }}>
-            कक्षा, आँगनवाड़ी, युवा क्लब, SHG बैठक के लिए।
-          </span>
+        </p>
+        <p className="lang-hi mt-2 text-lg" style={{ color: "rgba(26,34,56,0.75)" }}>
+          कक्षा, आँगनवाड़ी, युवा क्लब, SHG बैठक के लिए।
         </p>
 
         <div
@@ -121,16 +124,18 @@ export default function MythCardsPage() {
             color: "rgba(26,34,56,0.85)",
           }}
         >
-          <strong style={{ color: "var(--ink)" }}>How to print:</strong>{" "}
-          Click <em>Print / Save as PDF</em> below. Each card prints on half an
-          A4 page. Fold or cut along the dashed lines to make two cards per
-          sheet.
-          <br />
-          <span style={{ color: "rgba(26,34,56,0.65)" }}>
-            <strong>प्रिंट कैसे करें:</strong> नीचे <em>Print / Save as PDF</em>{" "}
-            दबाएँ। हर card A4 के आधे पर प्रिंट होगा। डॉट वाली लकीर पर मोड़ें
-            या काटें — एक sheet पर दो cards।
-          </span>
+          <div className="lang-en">
+            <strong style={{ color: "var(--ink)" }}>How to print:</strong>{" "}
+            Click <em>Print / Save as PDF</em> below. Each card prints on half an
+            A4 page. Fold or cut along the dashed lines to make two cards per
+            sheet. Printed cards stay bilingual on purpose.
+          </div>
+          <div className="lang-hi">
+            <strong style={{ color: "var(--ink)" }}>प्रिंट कैसे करें:</strong>{" "}
+            नीचे <em>Print / Save as PDF</em> दबाएँ। हर card A4 के आधे पर
+            प्रिंट होगा। डॉट वाली लकीर पर मोड़ें या काटें — एक sheet पर दो
+            cards। प्रिंट होने वाले cards जान-बूझकर दो-भाषी रहते हैं।
+          </div>
         </div>
 
         <div className="mt-5">
@@ -158,12 +163,13 @@ export default function MythCardsPage() {
                 className="text-xs font-bold uppercase tracking-wider"
                 style={{ color: "var(--coral)" }}
               >
-                Myth · मिथक
+                <span className="lang-en">Myth</span>
+                <span className="lang-hi">मिथक</span>
               </div>
-              <p className="mt-1 font-semibold" style={{ color: "var(--ink)" }}>
+              <p className="lang-en mt-1 font-semibold" style={{ color: "var(--ink)" }}>
                 {c.myth.en}
               </p>
-              <p className="mt-1 text-sm" style={{ color: "rgba(26,34,56,0.65)" }}>
+              <p className="lang-hi mt-1 font-semibold" style={{ color: "var(--ink)" }}>
                 {c.myth.hi}
               </p>
             </div>
@@ -173,12 +179,13 @@ export default function MythCardsPage() {
                 className="text-xs font-bold uppercase tracking-wider"
                 style={{ color: "var(--teal-700)" }}
               >
-                Fact · सच्चाई
+                <span className="lang-en">Fact</span>
+                <span className="lang-hi">सच्चाई</span>
               </div>
-              <p className="mt-1" style={{ color: "rgba(26,34,56,0.9)" }}>
+              <p className="lang-en mt-1" style={{ color: "rgba(26,34,56,0.9)" }}>
                 {c.fact.en}
               </p>
-              <p className="mt-1 text-sm" style={{ color: "rgba(26,34,56,0.65)" }}>
+              <p className="lang-hi mt-1" style={{ color: "rgba(26,34,56,0.9)" }}>
                 {c.fact.hi}
               </p>
             </div>

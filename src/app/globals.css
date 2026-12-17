@@ -112,6 +112,15 @@ html[data-lang="hi"] p.lang-hi {
 }
 
 @media print {
+  /* -- Language: force bilingual on paper ------------------
+     Printed handouts always carry both languages, even if
+     the on-screen toggle is set to EN-only or HI-only. This
+     overrides the display:none rules above for print only. */
+  html[data-lang="en"] .lang-hi,
+  html[data-lang="hi"] .lang-en {
+    display: initial !important;
+  }
+
   /* -- Page geometry --------------------------------------- */
   @page {
     size: A4;

@@ -241,15 +241,16 @@ export default function ResourcesPage() {
         className="mt-4 text-4xl md:text-5xl font-bold tracking-tight"
         style={{ color: "var(--ink)" }}
       >
-        Everything we trust, in one place.
+        <span className="lang-en">Everything we trust, in one place.</span>
+        <span className="lang-hi">हम जिन पर भरोसा करते हैं — एक जगह।</span>
       </h1>
-      <p className="mt-3 max-w-2xl" style={{ color: "rgba(26,34,56,0.75)" }}>
+      <p className="lang-en mt-3 max-w-2xl" style={{ color: "rgba(26,34,56,0.75)" }}>
         Curated, free, from Government of India, UGC-trusted institutions and global bodies.
         Every link below is free to use.
-        <br />
-        <span style={{ color: "rgba(26,34,56,0.6)" }}>
-          भारत सरकार और विश्वसनीय संस्थानों से मुफ़्त संसाधन — एक जगह।
-        </span>
+      </p>
+      <p className="lang-hi mt-3 max-w-2xl" style={{ color: "rgba(26,34,56,0.75)" }}>
+        भारत सरकार, UGC-trusted संस्थानों और वैश्विक निकायों से चुनी गई, मुफ़्त
+        संसाधन-सूची। नीचे दिए सभी links मुफ़्त हैं।
       </p>
 
       {/* TOC */}
@@ -265,7 +266,8 @@ export default function ResourcesPage() {
               background: "#fff",
             }}
           >
-            {s.name.en}
+            <span className="lang-en">{s.name.en}</span>
+            <span className="lang-hi">{s.name.hi}</span>
           </a>
         ))}
       </nav>
@@ -277,13 +279,8 @@ export default function ResourcesPage() {
             style={{ borderColor: "var(--teal)" }}
           >
             <h2 className="text-2xl md:text-3xl font-bold" style={{ color: "var(--ink)" }}>
-              {s.name.en}
-              <span
-                className="block text-base font-normal mt-0.5"
-                style={{ color: "rgba(26,34,56,0.6)" }}
-              >
-                {s.name.hi}
-              </span>
+              <span className="lang-en">{s.name.en}</span>
+              <span className="lang-hi">{s.name.hi}</span>
             </h2>
             <p className="mt-2 text-sm" style={{ color: "rgba(26,34,56,0.7)" }}>
               {s.intro}
@@ -344,8 +341,14 @@ export default function ResourcesPage() {
           color: "rgba(26,34,56,0.8)",
         }}
       >
-        <strong style={{ color: "var(--ink)" }}>Found a broken link or know a resource we should add?</strong>{" "}
-        Tell us at info@digitarth.in — we update this page monthly.
+        <div className="lang-en">
+          <strong style={{ color: "var(--ink)" }}>Found a broken link or know a resource we should add?</strong>{" "}
+          Tell us at info@digitarth.in — we update this page monthly.
+        </div>
+        <div className="lang-hi">
+          <strong style={{ color: "var(--ink)" }}>कोई link काम नहीं कर रहा, या कोई resource जोड़ना चाहिए?</strong>{" "}
+          हमें info@digitarth.in पर बताइए — यह पृष्ठ हर महीने update होता है।
+        </div>
       </div>
     </div>
   );

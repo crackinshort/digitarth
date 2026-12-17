@@ -2,17 +2,28 @@ import Link from "next/link";
 import Logo from "@/components/Logo";
 import LanguageToggle from "@/components/LanguageToggle";
 
-const nav = [
-  { href: "/", label: "Home" },
-  { href: "/learn", label: "Learn" },
-  { href: "/learn#educators", label: "Educators" },
-  { href: "/share", label: "Share" },
-  { href: "/resources", label: "Resources" },
-  { href: "/stories", label: "Stories" },
-  { href: "/about", label: "About" },
-  { href: "/volunteer", label: "Volunteer" },
-  { href: "/contact", label: "Contact" },
+type NavItem = { href: string; en: string; hi: string };
+
+const nav: NavItem[] = [
+  { href: "/", en: "Home", hi: "होम" },
+  { href: "/learn", en: "Learn", hi: "सीखें" },
+  { href: "/learn#educators", en: "Educators", hi: "शिक्षक" },
+  { href: "/share", en: "Share", hi: "साझा" },
+  { href: "/resources", en: "Resources", hi: "संसाधन" },
+  { href: "/stories", en: "Stories", hi: "कहानियाँ" },
+  { href: "/about", en: "About", hi: "हमारे बारे में" },
+  { href: "/volunteer", en: "Volunteer", hi: "स्वयंसेवक" },
+  { href: "/contact", en: "Contact", hi: "संपर्क" },
 ];
+
+function NavLabel({ en, hi }: { en: string; hi: string }) {
+  return (
+    <>
+      <span className="lang-en">{en}</span>
+      <span className="lang-hi">{hi}</span>
+    </>
+  );
+}
 
 export default function SiteHeader() {
   return (
@@ -36,7 +47,7 @@ export default function SiteHeader() {
               className="hover:opacity-70 transition"
               style={{ color: "var(--ink)" }}
             >
-              {n.label}
+              <NavLabel en={n.en} hi={n.hi} />
             </Link>
           ))}
           <LanguageToggle />
@@ -45,7 +56,8 @@ export default function SiteHeader() {
             className="ml-1 inline-flex items-center rounded-full px-4 py-1.5 text-white font-medium hover:opacity-90 transition"
             style={{ background: "var(--coral)" }}
           >
-            Get Involved
+            <span className="lang-en">Get Involved</span>
+            <span className="lang-hi">जुड़ें</span>
           </Link>
         </nav>
       </div>
@@ -54,7 +66,7 @@ export default function SiteHeader() {
           <nav className="flex flex-wrap gap-x-4 gap-y-2 text-sm">
             {nav.map((n) => (
               <Link key={n.href} href={n.href} style={{ color: "var(--ink)" }}>
-                {n.label}
+                <NavLabel en={n.en} hi={n.hi} />
               </Link>
             ))}
           </nav>

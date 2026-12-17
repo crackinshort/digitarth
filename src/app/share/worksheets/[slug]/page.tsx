@@ -46,7 +46,8 @@ export default async function WorksheetPage({
       {/* Screen-only chrome */}
       <div className="no-print">
         <Link href="/share" className="text-sm" style={{ color: "var(--teal-700)" }}>
-          ← Back to Share
+          <span className="lang-en">← Back to Share</span>
+          <span className="lang-hi">← Share पर वापस</span>
         </Link>
 
         <div
@@ -57,7 +58,9 @@ export default async function WorksheetPage({
             color: "#8a6a10",
           }}
         >
-          <span>●</span> Teacher worksheet · शिक्षक worksheet
+          <span>●</span>{" "}
+          <span className="lang-en">Teacher worksheet</span>
+          <span className="lang-hi">शिक्षक worksheet</span>
         </div>
       </div>
 
@@ -65,10 +68,11 @@ export default async function WorksheetPage({
         className="mt-4 text-3xl md:text-4xl font-bold tracking-tight"
         style={{ color: "var(--ink)" }}
       >
-        {w.title.en}
+        <span className="lang-en">{w.title.en}</span>
+        <span className="lang-hi">{w.title.hi}</span>
       </h1>
       <h2
-        className="mt-1 text-xl md:text-2xl font-semibold"
+        className="lang-en no-print mt-1 text-xl md:text-2xl font-semibold"
         style={{ color: "var(--teal-700)" }}
       >
         {w.title.hi}
@@ -81,13 +85,16 @@ export default async function WorksheetPage({
         <span>🎓 {w.classLevel}</span>
         <span>⏱ {w.duration}</span>
         <span>
-          📖 Based on{" "}
+          📖{" "}
+          <span className="lang-en">Based on</span>
+          <span className="lang-hi">आधारित पाठ:</span>{" "}
           <Link
             href={`/learn/${w.lessonSlug}`}
             className="underline"
             style={{ color: "var(--teal-700)" }}
           >
-            this lesson
+            <span className="lang-en">this lesson</span>
+            <span className="lang-hi">यह पाठ</span>
           </Link>
         </span>
       </div>

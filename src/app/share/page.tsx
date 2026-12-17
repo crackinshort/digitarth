@@ -250,14 +250,14 @@ export default function SharePage() {
       </div>
 
       <h1 className="mt-4 text-4xl md:text-5xl font-bold tracking-tight" style={{ color: "var(--ink)" }}>
-        WhatsApp-ready safety messages.
+        <span className="lang-en">WhatsApp-ready safety messages.</span>
+        <span className="lang-hi">WhatsApp के लिए तैयार सुरक्षा संदेश।</span>
       </h1>
-      <p className="mt-3 max-w-2xl text-lg" style={{ color: "rgba(26,34,56,0.75)" }}>
+      <p className="lang-en mt-3 max-w-2xl text-lg" style={{ color: "rgba(26,34,56,0.75)" }}>
         Hindi + English. Copy, forward, protect one family this week.
-        <br />
-        <span style={{ color: "rgba(26,34,56,0.6)" }}>
-          हिन्दी + English। Copy करें, forward करें, इस हफ़्ते एक परिवार बचाएँ।
-        </span>
+      </p>
+      <p className="lang-hi mt-3 max-w-2xl text-lg" style={{ color: "rgba(26,34,56,0.75)" }}>
+        हिन्दी + English। Copy करें, forward करें, इस हफ़्ते एक परिवार बचाएँ।
       </p>
 
       <div
@@ -268,15 +268,35 @@ export default function SharePage() {
           color: "rgba(26,34,56,0.85)",
         }}
       >
-        <strong style={{ color: "var(--ink)" }}>
-          How to use:
-        </strong>{" "}
-        Tap <em>Copy</em>, open WhatsApp, long-press the chat box, paste, send.
-        Every message ends with a link back to the full free lesson on digitarth.in.
-        <br />
-        <span style={{ color: "rgba(26,34,56,0.65)" }}>
-          <strong>तरीक़ा:</strong> <em>Copy</em> दबाएँ, WhatsApp खोलें, chat
-          box पर दबाकर paste करें, send करें।
+        <div className="lang-en">
+          <strong style={{ color: "var(--ink)" }}>How to use:</strong>{" "}
+          Tap <em>Copy</em>, open WhatsApp, long-press the chat box, paste, send.
+          Every message ends with a link back to the full free lesson on digitarth.in.
+        </div>
+        <div className="lang-hi">
+          <strong style={{ color: "var(--ink)" }}>तरीक़ा:</strong>{" "}
+          <em>Copy</em> दबाएँ, WhatsApp खोलें, chat box पर दबाकर paste करें,
+          send करें। हर संदेश के अंत में digitarth.in पर पूरे मुफ़्त पाठ का link है।
+        </div>
+      </div>
+
+      <div
+        className="mt-4 rounded-xl border-l-4 px-4 py-3 text-xs"
+        style={{
+          borderColor: "var(--teal-700)",
+          background: "rgba(13,148,136,0.06)",
+          color: "rgba(26,34,56,0.75)",
+        }}
+      >
+        <span className="lang-en">
+          <strong>Note:</strong> The message bodies below stay bilingual on
+          purpose — forward them as-is so recipients get both languages in one
+          message.
+        </span>
+        <span className="lang-hi">
+          <strong>नोट:</strong> नीचे दिए संदेश जान-बूझकर दो-भाषी रखे गए हैं —
+          इन्हें वैसा ही forward करें ताकि प्राप्तकर्ता को एक ही संदेश में
+          दोनों भाषाएँ मिलें।
         </span>
       </div>
 
@@ -289,13 +309,8 @@ export default function SharePage() {
             style={{ borderColor: "rgba(26,34,56,0.1)" }}
           >
             <h2 className="text-xl md:text-2xl font-bold leading-snug" style={{ color: "var(--ink)" }}>
-              {t.label.en}
-              <span
-                className="block text-base font-normal mt-1"
-                style={{ color: "rgba(26,34,56,0.65)" }}
-              >
-                {t.label.hi}
-              </span>
+              <span className="lang-en">{t.label.en}</span>
+              <span className="lang-hi">{t.label.hi}</span>
             </h2>
             <div
               className="mt-2 text-xs font-semibold uppercase tracking-wider"
@@ -341,9 +356,10 @@ export default function SharePage() {
         style={{ borderColor: "rgba(26,34,56,0.1)", background: "rgba(13,148,136,0.05)" }}
       >
         <div className="text-sm font-semibold" style={{ color: "var(--ink)" }}>
-          Printable worksheets & cards · प्रिंट करने योग्य worksheet और cards
+          <span className="lang-en">Printable worksheets &amp; cards</span>
+          <span className="lang-hi">प्रिंट करने योग्य worksheet और cards</span>
         </div>
-        <p className="mt-2 text-sm" style={{ color: "rgba(26,34,56,0.75)" }}>
+        <p className="lang-en mt-2 text-sm" style={{ color: "rgba(26,34,56,0.75)" }}>
           For classrooms, community groups and anganwadi sessions:{" "}
           <Link
             href="/share/myth-cards"
@@ -359,6 +375,23 @@ export default function SharePage() {
             Teacher worksheets
           </Link>
           .
+        </p>
+        <p className="lang-hi mt-2 text-sm" style={{ color: "rgba(26,34,56,0.75)" }}>
+          Classrooms, community groups और आँगनवाड़ी sessions के लिए:{" "}
+          <Link
+            href="/share/myth-cards"
+            style={{ color: "var(--coral)", textDecoration: "underline" }}
+          >
+            Myth-vs-Fact cards
+          </Link>{" "}
+          ·{" "}
+          <Link
+            href="/share/worksheets/what-is-ai"
+            style={{ color: "var(--coral)", textDecoration: "underline" }}
+          >
+            Teacher worksheets
+          </Link>
+          ।
         </p>
       </div>
     </div>
