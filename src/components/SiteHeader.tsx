@@ -7,7 +7,6 @@ type NavItem = { href: string; en: string; hi: string };
 const nav: NavItem[] = [
   { href: "/", en: "Home", hi: "होम" },
   { href: "/learn", en: "Learn", hi: "सीखें" },
-  { href: "/learn#educators", en: "Educators", hi: "शिक्षक" },
   { href: "/share", en: "Share", hi: "साझा" },
   { href: "/resources", en: "Resources", hi: "संसाधन" },
   { href: "/stories", en: "Stories", hi: "कहानियाँ" },

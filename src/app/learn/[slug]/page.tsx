@@ -225,7 +225,7 @@ export default async function LessonPage({
                   <span className="lang-hi">शिक्षक worksheet download करें →</span>
                 </Link>
                 <Link
-                  href="/learn#educators"
+                  href="/learn"
                   className="inline-flex items-center gap-1.5 rounded-full border px-4 py-1.5 text-sm"
                   style={{ borderColor: "rgba(26,34,56,0.2)", color: "var(--ink)" }}
                 >
