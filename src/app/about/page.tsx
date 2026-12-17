@@ -190,11 +190,6 @@ export default function AboutPage() {
       </p>
       <ul className="mt-3 list-disc list-inside text-slate-700 space-y-1">
         <li>
-          <strong>Ms. Charu Goel</strong>
-          <span className="lang-en"> — Founding Director &amp; Grievance Officer</span>
-          <span className="lang-hi"> — संस्थापक Director एवं Grievance Officer</span>
-        </li>
-        <li>
           <strong>Mr. Mohit Thakur</strong>
           <span className="lang-en"> — Founding Director</span>
           <span className="lang-hi"> — संस्थापक Director</span>
@@ -205,6 +200,26 @@ export default function AboutPage() {
           <span className="lang-hi"> — संस्थापक Director</span>
         </li>
       </ul>
+      <p className="lang-en mt-4 text-sm text-slate-600">
+        <strong>Grievance Officer:</strong> Ms. Charu Goel —{" "}
+        <a
+          href="mailto:grievance@digitarth.in"
+          className="underline"
+          style={{ color: "var(--teal-700)" }}
+        >
+          grievance@digitarth.in
+        </a>
+      </p>
+      <p className="lang-hi mt-4 text-sm text-slate-600">
+        <strong>Grievance Officer:</strong> Ms. Charu Goel —{" "}
+        <a
+          href="mailto:grievance@digitarth.in"
+          className="underline"
+          style={{ color: "var(--teal-700)" }}
+        >
+          grievance@digitarth.in
+        </a>
+      </p>
       <p className="lang-en mt-3 text-sm text-slate-500">
         We welcome subject-matter advisors in education, AI safety, cyber-crime
         and community mobilisation. Write to{" "}
