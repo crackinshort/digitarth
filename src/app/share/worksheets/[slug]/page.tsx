@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getWorksheet, worksheetSlugs } from "@/content/worksheets";
 import PrintButton from "@/components/PrintButton";
+import PrintDocHeader from "@/components/PrintDocHeader";
 
 export function generateStaticParams() {
   return worksheetSlugs().map((slug) => ({ slug }));
@@ -33,6 +34,12 @@ export default async function WorksheetPage({
 
   return (
     <div className="mx-auto max-w-3xl px-4 py-12">
+      <PrintDocHeader
+        path={`/share/worksheets/${w.slug}`}
+        updated="2026-12-17"
+        tag="Teacher worksheet"
+      />
+
       {/* Screen-only chrome */}
       <div className="no-print">
         <Link href="/share" className="text-sm" style={{ color: "var(--teal-700)" }}>

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import PrintButton from "@/components/PrintButton";
+import PrintDocHeader from "@/components/PrintDocHeader";
 
 export const metadata: Metadata = {
   title: "Myth vs Fact cards — print at home | Digitarth Foundation",
@@ -75,6 +76,12 @@ const cards: Card[] = [
 export default function MythCardsPage() {
   return (
     <div className="mx-auto max-w-5xl px-4 py-12">
+      <PrintDocHeader
+        path="/share/myth-cards"
+        updated="2026-12-17"
+        tag="Printable · Myth vs Fact"
+      />
+
       {/* Screen header — hidden on print via .no-print rules on our chrome */}
       <div className="no-print">
         <Link href="/share" className="text-sm" style={{ color: "var(--teal-700)" }}>

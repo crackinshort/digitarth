@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { articles, getArticle, trackMeta } from "@/lib/learn";
 import { getLessonBody } from "@/content/lessons";
 import PrintButton from "@/components/PrintButton";
+import PrintDocHeader from "@/components/PrintDocHeader";
 
 export function generateStaticParams() {
   return articles.map((a) => ({ slug: a.slug }));
@@ -38,9 +39,15 @@ export default async function LessonPage({
 
   return (
     <article className="mx-auto max-w-3xl px-4 py-12">
+      <PrintDocHeader
+        path={`/learn/${article.slug}`}
+        updated={article.updatedISO}
+        tag={`${t.name.en} · Learn series`}
+      />
+
       <Link
         href="/learn"
-        className="text-sm"
+        className="no-print text-sm"
         style={{ color: "var(--teal-700)" }}
       >
         ← Back to Learn
@@ -156,8 +163,8 @@ export default async function LessonPage({
         </div>
       )}
 
-      {/* Share */}
-      <div className="mt-8 flex flex-wrap items-center gap-3">
+      {/* Share (screen only) */}
+      <div className="no-print mt-8 flex flex-wrap items-center gap-3">
         <span className="text-sm" style={{ color: "rgba(26,34,56,0.6)" }}>
           Share this lesson:
         </span>
@@ -179,6 +186,23 @@ export default async function LessonPage({
         >
           More lessons
         </Link>
+      </div>
+
+      {/* Print-only footer attribution */}
+      <div
+        className="print-only"
+        style={{
+          marginTop: "8mm",
+          paddingTop: "3mm",
+          borderTop: "0.5pt solid #000",
+          fontSize: "8.5pt",
+          color: "#444",
+          textAlign: "center",
+        }}
+      >
+        © Digitarth Foundation · Section 8 non-profit · CIN U85499DC2026NPL477202 ·
+        info@digitarth.in · Free for personal, classroom and community use. Please
+        attribute Digitarth Foundation when sharing.
       </div>
     </article>
   );
