@@ -39,7 +39,7 @@ export const metadata: Metadata = {
  * Prevents a flash of wrong-language content on page load. Must be a
  * plain string (no import) so Next.js doesn't try to parse it as React.
  */
-const langInitScript = `(function(){try{var l=localStorage.getItem("digitarth-lang");if(l==="en"||l==="hi"||l==="both"){document.documentElement.setAttribute("data-lang",l);}}catch(e){}})();`;
+const langInitScript = `(function(){try{var l=localStorage.getItem("digitarth-lang");if(l==="en"||l==="hi"){document.documentElement.setAttribute("data-lang",l);}else if(l==="both"){localStorage.setItem("digitarth-lang","en");}}catch(e){}})();`;
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
