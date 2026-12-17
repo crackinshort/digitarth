@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Donation & Refund Policy — Digitarth Foundation",
+  description:
+    "How Digitarth Foundation uses donations, Section 80G tax-exemption status, and the process to request a refund of a donation made in error.",
 };
 
 export default function RefundPage() {

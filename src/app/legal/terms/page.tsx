@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Terms of Use — Digitarth Foundation",
+  description:
+    "Terms governing the use of digitarth.in, published by Digitarth Foundation, a Section 8 non-profit company incorporated in India.",
 };
 
 export default function TermsPage() {

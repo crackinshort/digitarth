@@ -18,7 +18,7 @@ export default function HomePage() {
             >
               <span className="h-1.5 w-1.5 rounded-full" style={{ background: "var(--coral)" }} />
               <span className="lang-en">Digitarth Foundation · Section 8 non-profit</span>
-              <span className="lang-hi">Digitarth Foundation · Section 8 non-profit</span>
+              <span className="lang-hi">Digitarth Foundation · Section 8 गैर-लाभकारी</span>
             </span>
             <h1 className="lang-en mt-5 text-4xl md:text-6xl font-bold tracking-tight leading-[1.05]" style={{ color: "var(--ink)" }}>
               Digital &amp; AI literacy<br />

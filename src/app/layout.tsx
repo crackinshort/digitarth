@@ -28,9 +28,54 @@ const notoDeva = Noto_Serif_Devanagari({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://digitarth.in"),
-  title: "Digitarth Foundation — Digital & AI literacy for every Bhartiya.",
+  title: {
+    default: "Digitarth Foundation — Digital & AI literacy for every Bhartiya.",
+    template: "%s | Digitarth Foundation",
+  },
   description:
     "Digitarth Foundation is a Section 8 non-profit delivering digital and AI literacy for every Bhartiya, aligned with Digital India, NEP 2020 and the IndiaAI Mission.",
+  applicationName: "Digitarth Foundation",
+  authors: [{ name: "Digitarth Foundation", url: "https://digitarth.in" }],
+  keywords: [
+    "digital literacy India",
+    "AI literacy India",
+    "NEP 2020",
+    "Digital India",
+    "IndiaAI",
+    "Section 8 non-profit",
+    "UPI safety",
+    "deepfake",
+    "AI for teachers",
+  ],
+  openGraph: {
+    type: "website",
+    url: "https://digitarth.in",
+    siteName: "Digitarth Foundation",
+    title: "Digitarth Foundation — Digital & AI literacy for every Bhartiya.",
+    description:
+      "Free bilingual lessons, printable worksheets and WhatsApp-ready safety messages. A Section 8 non-profit aligned with Digital India, NEP 2020 and the IndiaAI Mission.",
+    locale: "en_IN",
+    alternateLocale: ["hi_IN"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Digitarth Foundation — Digital & AI literacy for every Bhartiya.",
+    description:
+      "Free bilingual lessons, printable worksheets and WhatsApp-ready safety messages. A Section 8 non-profit aligned with Digital India, NEP 2020 and the IndiaAI Mission.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
+  alternates: {
+    canonical: "/",
+  },
 };
 
 /**
