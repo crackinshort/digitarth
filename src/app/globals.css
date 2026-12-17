@@ -91,6 +91,18 @@
     line-height: 1.4 !important;
   }
 
+  /* Force fills/borders to print regardless of browser's
+     'Background graphics' checkbox — matters for black section
+     bars, OMR bubbles and inst. masthead. Supported in Chrome,
+     Edge, Firefox, Safari (webkit prefix). */
+  html,
+  body,
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+    color-adjust: exact !important;
+  }
+
   /* Reset inline rgba / colour / background set by React
      components so the page prints monochrome. Exceptions
      (section bars, bubbles, borders) win by selector
@@ -383,30 +395,50 @@
   }
 
   /* Student particulars (4 fields across the top of a
-     worksheet) keep their grid but render as bordered cells. */
+     worksheet) — put .print-particulars on the inner grid wrapper
+     so cells become columns. */
   .print-particulars {
     display: grid !important;
     grid-template-columns: 2fr 1.5fr 1.5fr 1fr !important;
     gap: 3mm !important;
     margin: 3mm 0 5mm 0 !important;
     font-size: 10pt !important;
+    padding: 0 !important;
+    border: none !important;
+    border-radius: 0 !important;
   }
   .print-particulars > * {
     display: block !important;
     width: auto !important;
     margin-top: 0 !important;
     border: none !important;
-    border-bottom: 0.75pt solid #000 !important;
-    padding: 0 1mm 1mm 0 !important;
-    min-height: 7mm !important;
+    padding: 0 !important;
+    min-height: 0 !important;
     border-radius: 0 !important;
   }
-  .print-particulars label,
-  .print-particulars .lbl {
-    display: inline-block !important;
+  .print-particulars > * > .lbl,
+  .print-particulars > * > .font-semibold {
+    display: block !important;
     font-weight: 700 !important;
-    margin-right: 1.5mm !important;
     font-size: 9.5pt !important;
+    margin-bottom: 1mm !important;
+  }
+  .print-particulars > * > .border-b {
+    display: block !important;
+    border: none !important;
+    border-bottom: 0.75pt solid #000 !important;
+    min-height: 6mm !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+  }
+  /* Kill the outer wrapper's print-only border so the particulars
+     block doesn't sit inside a double border. */
+  .print-particulars-wrap {
+    border: none !important;
+    padding: 0 !important;
+    margin: 3mm 0 !important;
+    border-radius: 0 !important;
   }
 
   /* -- Numbered circles (Rule / Scam / Sign cards) ---------- */
@@ -486,6 +518,16 @@
     text-transform: uppercase !important;
     font-size: 9.5pt !important;
     margin-bottom: 1mm !important;
+  }
+
+  /* -- Hard page break (e.g. teacher's answer key section) - */
+  .print-page-break {
+    page-break-before: always !important;
+    break-before: page !important;
+  }
+  .print-page-break-after {
+    page-break-after: always !important;
+    break-after: page !important;
   }
 
   /* -- Exam-info strip (meta row under h1/h2 on worksheets) - */

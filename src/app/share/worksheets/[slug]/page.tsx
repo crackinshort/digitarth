@@ -121,10 +121,10 @@ export default async function WorksheetPage({
 
       {/* Student particulars (bordered cells across the top) */}
       <section
-        className="mt-6 print-keep rounded-xl border-2 p-5 print-particulars"
+        className="mt-6 print-keep rounded-xl border-2 p-5 print-particulars-wrap"
         style={{ borderColor: "rgba(26,34,56,0.15)" }}
       >
-        <div className="grid grid-cols-2 gap-4 text-sm" style={{ color: "rgba(26,34,56,0.85)" }}>
+        <div className="grid grid-cols-2 gap-4 text-sm print-particulars" style={{ color: "rgba(26,34,56,0.85)" }}>
           <div>
             <div className="font-semibold lbl">Name / नाम</div>
             <div
@@ -257,9 +257,9 @@ export default async function WorksheetPage({
         </p>
       </section>
 
-      {/* Divider before teacher-only key */}
+      {/* Divider before teacher-only key — hard page break on print */}
       <div
-        className="mt-16 py-2 text-center text-xs font-bold uppercase tracking-widest"
+        className="mt-16 py-2 text-center text-xs font-bold uppercase tracking-widest print-page-break"
         style={{
           color: "rgba(26,34,56,0.5)",
           borderTop: "2px dashed rgba(26,34,56,0.25)",
