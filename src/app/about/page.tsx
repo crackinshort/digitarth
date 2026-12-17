@@ -142,10 +142,10 @@ export default function AboutPage() {
         </li>
         <li>
           <span className="lang-en">
-            NITI Aayog Darpan ID for grant eligibility — to apply
+            NITI Aayog Darpan ID (grant eligibility) — <strong>DL/2026/1300101</strong>
           </span>
           <span className="lang-hi">
-            NITI Aayog Darpan ID (grant पात्रता हेतु) — आवेदन किया जाएगा
+            NITI Aayog Darpan ID (grant पात्रता हेतु) — <strong>DL/2026/1300101</strong>
           </span>
         </li>
         <li>

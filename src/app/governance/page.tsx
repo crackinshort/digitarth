@@ -69,9 +69,7 @@ export default function GovernancePage() {
           <span className="lang-hi">12A/80G के बाद दाखिल किया जाएगा</span>
         </li>
         <li>
-          <strong>NITI Aayog Darpan ID:</strong>{" "}
-          <span className="lang-en">to be obtained</span>
-          <span className="lang-hi">प्राप्त किया जाएगा</span>
+          <strong>NITI Aayog Darpan ID:</strong> DL/2026/1300101
         </li>
       </ul>
 

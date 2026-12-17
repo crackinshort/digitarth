@@ -36,7 +36,7 @@ export default function SiteFooter() {
             <br />
             <L en="CSR-1 Reg. No.: applying" hi="CSR-1 पंजीकरण: आवेदन में" />
             <br />
-            <L en="NITI Aayog Darpan ID: applying" hi="NITI Aayog दर्पण ID: आवेदन में" />
+            <L en="NITI Aayog Darpan ID: DL/2026/1300101" hi="NITI Aayog दर्पण ID: DL/2026/1300101" />
           </p>
         </div>
         <div>
