@@ -195,7 +195,7 @@ export default function AboutPage() {
           <span className="lang-hi"> — संस्थापक Director</span>
         </li>
         <li>
-          <strong>Ms. Pushpa</strong>
+          <strong>Ms. Pushpa Devi</strong>
           <span className="lang-en"> — Founding Director</span>
           <span className="lang-hi"> — संस्थापक Director</span>
         </li>
