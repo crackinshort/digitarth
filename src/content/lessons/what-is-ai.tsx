@@ -1,55 +1,7 @@
 import type { ReactNode } from "react";
+import { Lede, H2, P } from "./_components";
 
 /* ---------- small building blocks (bilingual-friendly) ---------- */
-
-function Lede({ en, hi }: { en: string; hi: string }) {
-  return (
-    <div className="mt-8">
-      <p className="text-lg leading-relaxed" style={{ color: "rgba(26,34,56,0.9)" }}>
-        {en}
-      </p>
-      <p
-        className="mt-2 text-lg leading-relaxed"
-        style={{ color: "rgba(26,34,56,0.65)" }}
-      >
-        {hi}
-      </p>
-    </div>
-  );
-}
-
-function H2({ en, hi }: { en: string; hi: string }) {
-  return (
-    <h2
-      className="mt-14 text-2xl md:text-3xl font-bold"
-      style={{ color: "var(--ink)" }}
-    >
-      {en}
-      <span
-        className="block text-base font-normal mt-1"
-        style={{ color: "rgba(26,34,56,0.6)" }}
-      >
-        {hi}
-      </span>
-    </h2>
-  );
-}
-
-function P({ en, hi }: { en: string; hi: string }) {
-  return (
-    <>
-      <p className="mt-4 leading-relaxed" style={{ color: "rgba(26,34,56,0.9)" }}>
-        {en}
-      </p>
-      <p
-        className="mt-2 leading-relaxed"
-        style={{ color: "rgba(26,34,56,0.6)" }}
-      >
-        {hi}
-      </p>
-    </>
-  );
-}
 
 function Card({
   icon,
@@ -81,18 +33,18 @@ function Card({
           {icon}
         </div>
         <div className="min-w-0">
-          <div className="font-bold text-lg" style={{ color: "var(--ink)" }}>
+          <div className="lang-en font-bold text-lg" style={{ color: "var(--ink)" }}>
             {title}
           </div>
-          <div className="text-base" style={{ color: "rgba(26,34,56,0.7)" }}>
+          <div className="lang-hi text-base" style={{ color: "rgba(26,34,56,0.7)" }}>
             {titleHi}
           </div>
         </div>
       </div>
-      <div className="mt-3 text-sm md:text-base" style={{ color: "rgba(26,34,56,0.85)" }}>
+      <div className="lang-en mt-3 text-sm md:text-base" style={{ color: "rgba(26,34,56,0.85)" }}>
         {body}
       </div>
-      <div className="mt-1 text-sm md:text-base" style={{ color: "rgba(26,34,56,0.6)" }}>
+      <div className="lang-hi mt-1 text-sm md:text-base" style={{ color: "rgba(26,34,56,0.6)" }}>
         {bodyHi}
       </div>
       <div
@@ -103,12 +55,13 @@ function Card({
           className="text-xs font-bold uppercase tracking-wider"
           style={{ color: "#8a6a10" }}
         >
-          Where you&apos;ve seen it · कहाँ देखा है
+          <span className="lang-en">Where you&apos;ve seen it</span>
+          <span className="lang-hi"> कहाँ देखा है</span>
         </div>
-        <div className="mt-1" style={{ color: "rgba(26,34,56,0.85)" }}>
+        <div className="lang-en mt-1" style={{ color: "rgba(26,34,56,0.85)" }}>
           {example}
         </div>
-        <div className="mt-1" style={{ color: "rgba(26,34,56,0.6)" }}>
+        <div className="lang-hi mt-1" style={{ color: "rgba(26,34,56,0.6)" }}>
           {exampleHi}
         </div>
       </div>
@@ -140,12 +93,13 @@ function MythFact({
           className="text-xs font-bold uppercase tracking-wider"
           style={{ color: "var(--coral)" }}
         >
-          Myth · मिथक
+          <span className="lang-en">Myth</span>
+          <span className="lang-hi"> मिथक</span>
         </div>
-        <div className="mt-1" style={{ color: "rgba(26,34,56,0.85)" }}>
+        <div className="lang-en mt-1" style={{ color: "rgba(26,34,56,0.85)" }}>
           {myth}
         </div>
-        <div className="mt-1" style={{ color: "rgba(26,34,56,0.6)" }}>
+        <div className="lang-hi mt-1" style={{ color: "rgba(26,34,56,0.6)" }}>
           {mythHi}
         </div>
       </div>
@@ -157,12 +111,13 @@ function MythFact({
           className="text-xs font-bold uppercase tracking-wider"
           style={{ color: "var(--teal-700)" }}
         >
-          Fact · सच्चाई
+          <span className="lang-en">Fact</span>
+          <span className="lang-hi"> सच्चाई</span>
         </div>
-        <div className="mt-1" style={{ color: "rgba(26,34,56,0.85)" }}>
+        <div className="lang-en mt-1" style={{ color: "rgba(26,34,56,0.85)" }}>
           {fact}
         </div>
-        <div className="mt-1" style={{ color: "rgba(26,34,56,0.6)" }}>
+        <div className="lang-hi mt-1" style={{ color: "rgba(26,34,56,0.6)" }}>
           {factHi}
         </div>
       </div>
@@ -194,11 +149,11 @@ function Callout({
       <div className="flex items-start gap-3">
         <div className="text-xl">{palette.icon}</div>
         <div className="min-w-0">
-          <div className="font-bold" style={{ color: "var(--ink)" }}>
+          <div className="lang-en font-bold" style={{ color: "var(--ink)" }}>
             {title}
           </div>
           <div
-            className="text-sm font-normal"
+            className="lang-hi text-sm font-normal"
             style={{ color: "rgba(26,34,56,0.65)" }}
           >
             {titleHi}

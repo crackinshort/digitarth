@@ -1,37 +1,11 @@
 import type { ReactNode } from "react";
+import { Lede, H2, P } from "./_components";
 
 /* ---------- small building blocks ---------- */
-
-function Lede({ en, hi }: { en: string; hi: string }) {
-  return (
-    <div className="mt-8">
-      <p className="text-lg leading-relaxed" style={{ color: "rgba(26,34,56,0.9)" }}>{en}</p>
-      <p className="mt-2 text-lg leading-relaxed" style={{ color: "rgba(26,34,56,0.65)" }}>{hi}</p>
-    </div>
-  );
-}
-
-function H2({ en, hi }: { en: string; hi: string }) {
-  return (
-    <h2 className="mt-14 text-2xl md:text-3xl font-bold" style={{ color: "var(--ink)" }}>
-      {en}
-      <span className="block text-base font-normal mt-1" style={{ color: "rgba(26,34,56,0.6)" }}>{hi}</span>
-    </h2>
-  );
-}
 
 function H3({ children }: { children: ReactNode }) {
   return (
     <h3 className="mt-8 text-xl md:text-2xl font-bold" style={{ color: "var(--ink)" }}>{children}</h3>
-  );
-}
-
-function P({ en, hi }: { en: string; hi: string }) {
-  return (
-    <>
-      <p className="mt-4 leading-relaxed" style={{ color: "rgba(26,34,56,0.9)" }}>{en}</p>
-      <p className="mt-2 leading-relaxed" style={{ color: "rgba(26,34,56,0.6)" }}>{hi}</p>
-    </>
   );
 }
 
@@ -56,7 +30,8 @@ function Block({
   return (
     <div className="mt-6 rounded-2xl border p-5 md:p-6" style={{ borderColor: "rgba(26,34,56,0.1)", background: "#fff" }}>
       <div className="inline-block rounded-full px-3 py-0.5 text-xs font-bold uppercase tracking-wider" style={{ background: palette.bg, color: palette.accent }}>
-        {tag} · {tagHi}
+        <span className="lang-en">{tag}</span>
+        <span className="lang-hi"> · {tagHi}</span>
       </div>
       <div className="mt-2 font-bold text-lg" style={{ color: "var(--ink)" }}>{title}</div>
       <div className="mt-3 text-sm md:text-base" style={{ color: "rgba(26,34,56,0.85)" }}>{children}</div>
@@ -96,8 +71,8 @@ function Callout({
       <div className="flex items-start gap-3">
         <div className="text-xl">{palette.icon}</div>
         <div className="min-w-0">
-          <div className="font-bold" style={{ color: "var(--ink)" }}>{title}</div>
-          <div className="text-sm font-normal" style={{ color: "rgba(26,34,56,0.65)" }}>{titleHi}</div>
+          <div className="lang-en font-bold" style={{ color: "var(--ink)" }}>{title}</div>
+          <div className="lang-hi text-sm font-normal" style={{ color: "rgba(26,34,56,0.65)" }}>{titleHi}</div>
           <div className="mt-2 text-sm" style={{ color: "rgba(26,34,56,0.85)" }}>{children}</div>
         </div>
       </div>

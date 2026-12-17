@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Logo from "@/components/Logo";
+import LanguageToggle from "@/components/LanguageToggle";
 
 const nav = [
   { href: "/", label: "Home" },
@@ -38,9 +39,10 @@ export default function SiteHeader() {
               {n.label}
             </Link>
           ))}
+          <LanguageToggle />
           <Link
             href="/volunteer"
-            className="ml-2 inline-flex items-center rounded-full px-4 py-1.5 text-white font-medium hover:opacity-90 transition"
+            className="ml-1 inline-flex items-center rounded-full px-4 py-1.5 text-white font-medium hover:opacity-90 transition"
             style={{ background: "var(--coral)" }}
           >
             Get Involved
@@ -48,13 +50,16 @@ export default function SiteHeader() {
         </nav>
       </div>
       <div className="md:hidden border-t" style={{ borderColor: "rgba(26, 34, 56, 0.08)" }}>
-        <nav className="mx-auto max-w-6xl px-4 py-2 flex flex-wrap gap-x-4 gap-y-2 text-sm">
-          {nav.map((n) => (
-            <Link key={n.href} href={n.href} style={{ color: "var(--ink)" }}>
-              {n.label}
-            </Link>
-          ))}
-        </nav>
+        <div className="mx-auto max-w-6xl px-4 py-2 flex flex-wrap items-center justify-between gap-3">
+          <nav className="flex flex-wrap gap-x-4 gap-y-2 text-sm">
+            {nav.map((n) => (
+              <Link key={n.href} href={n.href} style={{ color: "var(--ink)" }}>
+                {n.label}
+              </Link>
+            ))}
+          </nav>
+          <LanguageToggle />
+        </div>
       </div>
     </header>
   );

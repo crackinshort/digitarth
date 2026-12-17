@@ -27,7 +27,62 @@
   body {
     background: #fffaf0;
     color: #1a2238;
+    font-family: var(--font-inter), var(--font-geist-sans),
+      -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   }
+}
+
+/* ============================================================
+ * BILINGUAL LANGUAGE TOGGLE (EN / HI / BOTH)
+ * ============================================================
+ * The language mode lives on <html data-lang="...">. A tiny
+ * pre-hydration script in layout.tsx reads localStorage before
+ * first paint; the LanguageToggle client component updates it
+ * on click. All CSS below just hides / shows .lang-en and
+ * .lang-hi spans emitted by src/content/lessons/_components.tsx
+ * and by lesson-specific helpers.
+ *
+ * Notes:
+ *  - Default (no attribute) shows BOTH so SSR before JS hydration
+ *    stays legible.
+ *  - .lang-hi always uses Noto Serif Devanagari for correct
+ *    Devanagari rendering (var --font-noto-deva loaded via
+ *    next/font/google in layout.tsx).
+ * ============================================================ */
+
+/* Devanagari always rendered with Noto Serif Devanagari, whatever
+   the parent font. Keeps Hindi legible inside sans-serif chrome
+   like the LanguageToggle and section tags. */
+.lang-hi,
+.font-noto-deva {
+  font-family: var(--font-noto-deva), "Noto Serif Devanagari",
+    "Noto Sans Devanagari", "Mangal", serif;
+}
+
+/* EN mode: hide Hindi content. */
+html[data-lang="en"] .lang-hi {
+  display: none !important;
+}
+
+/* HI mode: hide English content. */
+html[data-lang="hi"] .lang-en {
+  display: none !important;
+}
+
+/* HI mode: promote .lang-hi text to the same size and weight as
+   the English it replaces, so a Hindi reader does not get a
+   muted / shrunken experience. */
+html[data-lang="hi"] .lang-hi {
+  color: var(--ink) !important;
+  font-size: 1rem !important;
+}
+html[data-lang="hi"] h2 .lang-hi,
+html[data-lang="hi"] h2.lang-hi {
+  font-size: 1.25rem !important;
+  font-weight: 700 !important;
+}
+html[data-lang="hi"] p.lang-hi {
+  color: rgba(26, 34, 56, 0.9) !important;
 }
 
 /* ============================================================

@@ -1,33 +1,7 @@
 import type { ReactNode } from "react";
+import { Lede, H2, P } from "./_components";
 
 /* ---------- small building blocks ---------- */
-
-function Lede({ en, hi }: { en: string; hi: string }) {
-  return (
-    <div className="mt-8">
-      <p className="text-lg leading-relaxed" style={{ color: "rgba(26,34,56,0.9)" }}>{en}</p>
-      <p className="mt-2 text-lg leading-relaxed" style={{ color: "rgba(26,34,56,0.65)" }}>{hi}</p>
-    </div>
-  );
-}
-
-function H2({ en, hi }: { en: string; hi: string }) {
-  return (
-    <h2 className="mt-14 text-2xl md:text-3xl font-bold" style={{ color: "var(--ink)" }}>
-      {en}
-      <span className="block text-base font-normal mt-1" style={{ color: "rgba(26,34,56,0.6)" }}>{hi}</span>
-    </h2>
-  );
-}
-
-function P({ en, hi }: { en: string; hi: string }) {
-  return (
-    <>
-      <p className="mt-4 leading-relaxed" style={{ color: "rgba(26,34,56,0.9)" }}>{en}</p>
-      <p className="mt-2 leading-relaxed" style={{ color: "rgba(26,34,56,0.6)" }}>{hi}</p>
-    </>
-  );
-}
 
 function Scam({
   n,
@@ -64,37 +38,40 @@ function Scam({
           {n}
         </div>
         <div className="min-w-0">
-          <div className="font-bold text-lg" style={{ color: "var(--ink)" }}>{en}</div>
-          <div className="text-base" style={{ color: "rgba(26,34,56,0.7)" }}>{hi}</div>
+          <div className="lang-en font-bold text-lg" style={{ color: "var(--ink)" }}>{en}</div>
+          <div className="lang-hi text-base" style={{ color: "rgba(26,34,56,0.7)" }}>{hi}</div>
         </div>
       </div>
 
       <div className="mt-4 grid gap-3 md:grid-cols-2">
         <div className="rounded-xl p-3 text-sm" style={{ background: "rgba(26,34,56,0.04)" }}>
           <div className="text-xs font-bold uppercase tracking-wider" style={{ color: "var(--ink)", opacity: 0.6 }}>
-            How it works · कैसे होता है
+            <span className="lang-en">How it works</span>
+            <span className="lang-hi"> कैसे होता है</span>
           </div>
-          <div className="mt-1" style={{ color: "rgba(26,34,56,0.85)" }}>{how}</div>
-          <div className="mt-1" style={{ color: "rgba(26,34,56,0.6)" }}>{howHi}</div>
+          <div className="lang-en mt-1" style={{ color: "rgba(26,34,56,0.85)" }}>{how}</div>
+          <div className="lang-hi mt-1" style={{ color: "rgba(26,34,56,0.6)" }}>{howHi}</div>
         </div>
         <div className="rounded-xl p-3 text-sm" style={{ background: "rgba(13,148,136,0.08)" }}>
           <div className="text-xs font-bold uppercase tracking-wider" style={{ color: "var(--teal-700)" }}>
-            Who's targeted · निशाना कौन
+            <span className="lang-en">Who&apos;s targeted</span>
+            <span className="lang-hi"> निशाना कौन</span>
           </div>
-          <div className="mt-1" style={{ color: "rgba(26,34,56,0.85)" }}>{who}</div>
-          <div className="mt-1" style={{ color: "rgba(26,34,56,0.6)" }}>{whoHi}</div>
+          <div className="lang-en mt-1" style={{ color: "rgba(26,34,56,0.85)" }}>{who}</div>
+          <div className="lang-hi mt-1" style={{ color: "rgba(26,34,56,0.6)" }}>{whoHi}</div>
         </div>
       </div>
 
       <div className="mt-3 rounded-xl p-3 text-sm" style={{ background: "rgba(249,112,98,0.08)" }}>
         <div className="text-xs font-bold uppercase tracking-wider" style={{ color: "var(--coral)" }}>
-          Red flags · ख़तरे के संकेत
+          <span className="lang-en">Red flags</span>
+          <span className="lang-hi"> ख़तरे के संकेत</span>
         </div>
         <ul className="mt-1 space-y-1 list-disc ml-5" style={{ color: "rgba(26,34,56,0.85)" }}>
           {flags.map((f, i) => (
             <li key={i}>
-              {f}
-              <div style={{ color: "rgba(26,34,56,0.6)" }}>{flagsHi[i]}</div>
+              <span className="lang-en">{f}</span>
+              <div className="lang-hi" style={{ color: "rgba(26,34,56,0.6)" }}>{flagsHi[i]}</div>
             </li>
           ))}
         </ul>
@@ -102,10 +79,11 @@ function Scam({
 
       <div className="mt-3 rounded-xl p-3 text-sm" style={{ background: "rgba(244,201,93,0.14)" }}>
         <div className="text-xs font-bold uppercase tracking-wider" style={{ color: "#8a6a10" }}>
-          What to do · क्या करें
+          <span className="lang-en">What to do</span>
+          <span className="lang-hi"> क्या करें</span>
         </div>
-        <div className="mt-1" style={{ color: "rgba(26,34,56,0.85)" }}>{action}</div>
-        <div className="mt-1" style={{ color: "rgba(26,34,56,0.6)" }}>{actionHi}</div>
+        <div className="lang-en mt-1" style={{ color: "rgba(26,34,56,0.85)" }}>{action}</div>
+        <div className="lang-hi mt-1" style={{ color: "rgba(26,34,56,0.6)" }}>{actionHi}</div>
       </div>
     </div>
   );
@@ -132,8 +110,8 @@ function Callout({
       <div className="flex items-start gap-3">
         <div className="text-xl">{palette.icon}</div>
         <div className="min-w-0">
-          <div className="font-bold" style={{ color: "var(--ink)" }}>{title}</div>
-          <div className="text-sm font-normal" style={{ color: "rgba(26,34,56,0.65)" }}>{titleHi}</div>
+          <div className="lang-en font-bold" style={{ color: "var(--ink)" }}>{title}</div>
+          <div className="lang-hi text-sm font-normal" style={{ color: "rgba(26,34,56,0.65)" }}>{titleHi}</div>
           <div className="mt-2 text-sm" style={{ color: "rgba(26,34,56,0.85)" }}>{children}</div>
         </div>
       </div>

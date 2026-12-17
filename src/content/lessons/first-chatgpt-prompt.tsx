@@ -1,33 +1,7 @@
 import type { ReactNode } from "react";
+import { Lede, H2, P } from "./_components";
 
 /* ---------- small building blocks ---------- */
-
-function Lede({ en, hi }: { en: string; hi: string }) {
-  return (
-    <div className="mt-8">
-      <p className="text-lg leading-relaxed" style={{ color: "rgba(26,34,56,0.9)" }}>{en}</p>
-      <p className="mt-2 text-lg leading-relaxed" style={{ color: "rgba(26,34,56,0.65)" }}>{hi}</p>
-    </div>
-  );
-}
-
-function H2({ en, hi }: { en: string; hi: string }) {
-  return (
-    <h2 className="mt-14 text-2xl md:text-3xl font-bold" style={{ color: "var(--ink)" }}>
-      {en}
-      <span className="block text-base font-normal mt-1" style={{ color: "rgba(26,34,56,0.6)" }}>{hi}</span>
-    </h2>
-  );
-}
-
-function P({ en, hi }: { en: string; hi: string }) {
-  return (
-    <>
-      <p className="mt-4 leading-relaxed" style={{ color: "rgba(26,34,56,0.9)" }}>{en}</p>
-      <p className="mt-2 leading-relaxed" style={{ color: "rgba(26,34,56,0.6)" }}>{hi}</p>
-    </>
-  );
-}
 
 function Prompt({
   title,
@@ -48,10 +22,10 @@ function Prompt({
 }) {
   return (
     <div className="mt-6 rounded-2xl border-2 p-5 md:p-6" style={{ borderColor: "rgba(26,34,56,0.1)", background: "#fff" }}>
-      <div className="font-bold text-lg" style={{ color: "var(--ink)" }}>{title}</div>
-      <div className="text-base" style={{ color: "rgba(26,34,56,0.7)" }}>{titleHi}</div>
-      <div className="mt-3 text-sm" style={{ color: "rgba(26,34,56,0.85)" }}>{roleEn}</div>
-      <div className="mt-1 text-sm" style={{ color: "rgba(26,34,56,0.6)" }}>{roleHi}</div>
+      <div className="lang-en font-bold text-lg" style={{ color: "var(--ink)" }}>{title}</div>
+      <div className="lang-hi text-base" style={{ color: "rgba(26,34,56,0.7)" }}>{titleHi}</div>
+      <div className="lang-en mt-3 text-sm" style={{ color: "rgba(26,34,56,0.85)" }}>{roleEn}</div>
+      <div className="lang-hi mt-1 text-sm" style={{ color: "rgba(26,34,56,0.6)" }}>{roleHi}</div>
       <div
         className="mt-4 rounded-xl p-4 font-mono text-sm leading-relaxed whitespace-pre-wrap"
         style={{
@@ -64,10 +38,11 @@ function Prompt({
       </div>
       <div className="mt-3 rounded-xl p-3 text-sm" style={{ background: "rgba(244,201,93,0.14)" }}>
         <div className="text-xs font-bold uppercase tracking-wider" style={{ color: "#8a6a10" }}>
-          Why it works · यह क्यों काम करता है
+          <span className="lang-en">Why it works</span>
+          <span className="lang-hi"> यह क्यों काम करता है</span>
         </div>
-        <div className="mt-1" style={{ color: "rgba(26,34,56,0.85)" }}>{tip}</div>
-        <div className="mt-1" style={{ color: "rgba(26,34,56,0.6)" }}>{tipHi}</div>
+        <div className="lang-en mt-1" style={{ color: "rgba(26,34,56,0.85)" }}>{tip}</div>
+        <div className="lang-hi mt-1" style={{ color: "rgba(26,34,56,0.6)" }}>{tipHi}</div>
       </div>
     </div>
   );
@@ -98,11 +73,12 @@ function Part({
           {letter}
         </div>
         <div className="font-semibold" style={{ color: "var(--ink)" }}>
-          {name} <span className="font-normal text-sm" style={{ color: "rgba(26,34,56,0.6)" }}>· {nameHi}</span>
+          <span className="lang-en">{name}</span>
+          <span className="lang-hi font-normal text-sm" style={{ color: "rgba(26,34,56,0.6)" }}> · {nameHi}</span>
         </div>
       </div>
-      <div className="mt-2 text-sm" style={{ color: "rgba(26,34,56,0.85)" }}>{what}</div>
-      <div className="text-sm" style={{ color: "rgba(26,34,56,0.6)" }}>{whatHi}</div>
+      <div className="lang-en mt-2 text-sm" style={{ color: "rgba(26,34,56,0.85)" }}>{what}</div>
+      <div className="lang-hi text-sm" style={{ color: "rgba(26,34,56,0.6)" }}>{whatHi}</div>
       <div className="mt-2 text-xs italic" style={{ color: "rgba(26,34,56,0.55)" }}>
         e.g. {example}
       </div>
@@ -131,8 +107,8 @@ function Callout({
       <div className="flex items-start gap-3">
         <div className="text-xl">{palette.icon}</div>
         <div className="min-w-0">
-          <div className="font-bold" style={{ color: "var(--ink)" }}>{title}</div>
-          <div className="text-sm font-normal" style={{ color: "rgba(26,34,56,0.65)" }}>{titleHi}</div>
+          <div className="lang-en font-bold" style={{ color: "var(--ink)" }}>{title}</div>
+          <div className="lang-hi text-sm font-normal" style={{ color: "rgba(26,34,56,0.65)" }}>{titleHi}</div>
           <div className="mt-2 text-sm" style={{ color: "rgba(26,34,56,0.85)" }}>{children}</div>
         </div>
       </div>
