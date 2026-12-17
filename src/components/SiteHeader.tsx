@@ -4,9 +4,10 @@ import Logo from "@/components/Logo";
 const nav = [
   { href: "/", label: "Home" },
   { href: "/learn", label: "Learn" },
+  { href: "/share", label: "Share" },
   { href: "/resources", label: "Resources" },
+  { href: "/stories", label: "Stories" },
   { href: "/about", label: "About" },
-  { href: "/mission-vision", label: "Mission" },
   { href: "/volunteer", label: "Volunteer" },
   { href: "/contact", label: "Contact" },
 ];

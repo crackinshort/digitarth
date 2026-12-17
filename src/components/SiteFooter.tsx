@@ -32,7 +32,11 @@ export default function SiteFooter() {
             <li><Link href="/about" className="hover:text-[color:var(--coral)]">About us</Link></li>
             <li><Link href="/mission-vision" className="hover:text-[color:var(--coral)]">Mission & Vision</Link></li>
             <li><Link href="/learn" className="hover:text-[color:var(--coral)]">Learn</Link></li>
+            <li><Link href="/share" className="hover:text-[color:var(--coral)]">Share (WhatsApp)</Link></li>
+            <li><Link href="/share/myth-cards" className="hover:text-[color:var(--coral)]">Printable cards</Link></li>
+            <li><Link href="/share/worksheets/what-is-ai" className="hover:text-[color:var(--coral)]">Teacher worksheets</Link></li>
             <li><Link href="/resources" className="hover:text-[color:var(--coral)]">Resources</Link></li>
+            <li><Link href="/stories" className="hover:text-[color:var(--coral)]">Stories</Link></li>
             <li><Link href="/volunteer" className="hover:text-[color:var(--coral)]">Volunteer</Link></li>
             <li><Link href="/contact" className="hover:text-[color:var(--coral)]">Contact</Link></li>
           </ul>

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { articles, getArticle, trackMeta } from "@/lib/learn";
 import { getLessonBody } from "@/content/lessons";
+import PrintButton from "@/components/PrintButton";
 
 export function generateStaticParams() {
   return articles.map((a) => ({ slug: a.slug }));
@@ -88,6 +89,12 @@ export default async function LessonPage({
             </>
           )}
         </div>
+
+        {article.status === "published" && (
+          <div className="mt-4">
+            <PrintButton />
+          </div>
+        )}
       </div>
 
       <p className="mt-6 text-lg leading-relaxed" style={{ color: "rgba(26,34,56,0.85)" }}>

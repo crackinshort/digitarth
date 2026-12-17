@@ -29,3 +29,93 @@
     color: #1a2238;
   }
 }
+
+/* ---------- Print styles ---------- *
+ * Lets users "Print" or "Save as PDF" any lesson, worksheet or card
+ * from the browser. Any element marked .no-print is hidden from
+ * paper and from PDF. Pages that need landscape or card layout
+ * set it in their own component with the .print-* utility classes.
+ */
+@media print {
+  body {
+    background: #fff !important;
+    color: #000 !important;
+    font-size: 11pt;
+    line-height: 1.4;
+  }
+
+  /* Strip chrome */
+  header,
+  footer,
+  .no-print,
+  .no-print * {
+    display: none !important;
+  }
+
+  /* Expand main content */
+  main {
+    padding: 0 !important;
+  }
+
+  a {
+    color: #000 !important;
+    text-decoration: underline;
+  }
+
+  /* Show link URLs after external links so the paper copy is useful */
+  a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 9pt;
+    color: #555;
+  }
+
+  /* But not for every link (would be noisy for internal) */
+  a[href^="/"]::after,
+  a[href^="#"]::after,
+  a[href^="mailto:"]::after,
+  a[href^="tel:"]::after,
+  a[href^="https://wa.me"]::after {
+    content: none;
+  }
+
+  /* Keep headings with their content */
+  h1, h2, h3 {
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+
+  /* Don't split cards across pages */
+  .print-keep,
+  .print-card {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  /* Landscape when a page needs it */
+  .print-landscape {
+    page: landscape;
+  }
+
+  /* Two-up printable cards (myth cards, flash cards) */
+  .print-cards-2up {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 0 !important;
+  }
+  .print-cards-2up > * {
+    border: 1px dashed #666 !important;
+    padding: 12mm !important;
+    min-height: 90mm;
+    page-break-inside: avoid;
+  }
+
+  /* A4 margins on root */
+  @page {
+    size: A4;
+    margin: 14mm 12mm;
+  }
+  @page landscape {
+    size: A4 landscape;
+    margin: 12mm 14mm;
+  }
+}
