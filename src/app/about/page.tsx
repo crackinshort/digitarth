@@ -190,7 +190,7 @@ export default function AboutPage() {
       </p>
       <ul className="mt-3 list-disc list-inside text-slate-700 space-y-1">
         <li>
-          <strong>Mr. Mohit Thakur</strong>
+          <strong>Mr. Mohit</strong>
           <span className="lang-en"> — Founding Director</span>
           <span className="lang-hi"> — संस्थापक Director</span>
         </li>
