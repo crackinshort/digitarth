@@ -52,7 +52,8 @@ export default async function LessonPage({
         className="no-print text-sm"
         style={{ color: "var(--teal-700)" }}
       >
-        ← Back to Learn
+        <span className="lang-en">← Back to Learn</span>
+        <span className="lang-hi">← सीखें पर वापस</span>
       </Link>
 
       <div className="mt-6">
@@ -63,17 +64,25 @@ export default async function LessonPage({
             color: "var(--ink)",
           }}
         >
-          <span>{t.icon}</span> {t.name.en} · {t.name.hi}
+          <span>{t.icon}</span>
+          <span className="lang-en">{t.name.en}</span>
+          <span className="lang-hi">{t.name.hi}</span>
         </div>
 
         <h1
-          className="mt-4 text-3xl md:text-5xl font-bold tracking-tight"
+          className="lang-en mt-4 text-3xl md:text-5xl font-bold tracking-tight"
           style={{ color: "var(--ink)" }}
         >
           {article.title.en}
         </h1>
+        <h1
+          className="lang-hi mt-4 text-3xl md:text-5xl font-bold tracking-tight"
+          style={{ color: "var(--ink)" }}
+        >
+          {article.title.hi}
+        </h1>
         <h2
-          className="mt-2 text-2xl md:text-3xl font-semibold"
+          className="lang-en mt-2 text-2xl md:text-3xl font-semibold"
           style={{ color: "var(--teal-700)" }}
         >
           {article.title.hi}
@@ -88,13 +97,22 @@ export default async function LessonPage({
         <div className="mt-4 flex flex-wrap items-center gap-3 text-xs"
           style={{ color: "rgba(26,34,56,0.6)" }}
         >
-          <span>⏱ {article.readingMinutes} min read</span>
+          <span>
+            <span className="lang-en">⏱ {article.readingMinutes} min read</span>
+            <span className="lang-hi">⏱ {article.readingMinutes} मिनट</span>
+          </span>
           <span>·</span>
-          <span>Updated {article.updatedISO}</span>
+          <span>
+            <span className="lang-en">Updated {article.updatedISO}</span>
+            <span className="lang-hi">अद्यतन {article.updatedISO}</span>
+          </span>
           {article.reviewedBy && (
             <>
               <span>·</span>
-              <span>Reviewed by {article.reviewedBy}</span>
+              <span>
+                <span className="lang-en">Reviewed by {article.reviewedBy}</span>
+                <span className="lang-hi">समीक्षक: {article.reviewedBy}</span>
+              </span>
             </>
           )}
         </div>
@@ -106,10 +124,10 @@ export default async function LessonPage({
         )}
       </div>
 
-      <p className="mt-6 text-lg leading-relaxed" style={{ color: "rgba(26,34,56,0.85)" }}>
+      <p className="lang-en mt-6 text-lg leading-relaxed" style={{ color: "rgba(26,34,56,0.85)" }}>
         {article.summary.en}
       </p>
-      <p className="mt-2 text-lg leading-relaxed" style={{ color: "rgba(26,34,56,0.65)" }}>
+      <p className="lang-hi mt-2 text-lg leading-relaxed" style={{ color: "rgba(26,34,56,0.65)" }}>
         {article.summary.hi}
       </p>
 
@@ -122,18 +140,28 @@ export default async function LessonPage({
           }}
         >
           <div className="text-4xl">✍️</div>
-          <div className="mt-3 text-xl font-bold" style={{ color: "var(--ink)" }}>
+          <div className="lang-en mt-3 text-xl font-bold" style={{ color: "var(--ink)" }}>
             Lesson in writing
           </div>
-          <div className="mt-1 text-sm" style={{ color: "rgba(26,34,56,0.7)" }}>
-            पाठ लिखा जा रहा है — जल्द ही उपलब्ध
+          <div className="lang-hi mt-3 text-xl font-bold" style={{ color: "var(--ink)" }}>
+            पाठ लिखा जा रहा है
           </div>
-          <p className="mt-4 text-sm max-w-md mx-auto" style={{ color: "rgba(26,34,56,0.7)" }}>
+          <div className="lang-hi mt-1 text-sm" style={{ color: "rgba(26,34,56,0.7)" }}>
+            जल्द ही उपलब्ध
+          </div>
+          <p className="lang-en mt-4 text-sm max-w-md mx-auto" style={{ color: "rgba(26,34,56,0.7)" }}>
             This lesson is being written by the Digitarth team. Check back soon, or{" "}
             <Link href="/volunteer" style={{ color: "var(--coral)", textDecoration: "underline" }}>
               volunteer
             </Link>{" "}
             to help review it.
+          </p>
+          <p className="lang-hi mt-4 text-sm max-w-md mx-auto" style={{ color: "rgba(26,34,56,0.7)" }}>
+            यह पाठ Digitarth टीम लिख रही है। जल्द ही देखें, या इसे{" "}
+            <Link href="/volunteer" style={{ color: "var(--coral)", textDecoration: "underline" }}>
+              volunteer
+            </Link>{" "}
+            के रूप में review करें।
           </p>
         </div>
       ) : (
@@ -156,21 +184,36 @@ export default async function LessonPage({
                 className="text-xs font-bold uppercase tracking-wider"
                 style={{ color: "#8a6a10" }}
               >
-                For Educators · शिक्षकों के लिए
+                <span className="lang-en">For Educators</span>
+                <span className="lang-hi">शिक्षकों के लिए</span>
               </div>
               <h3
-                className="mt-1 text-xl font-bold"
+                className="lang-en mt-1 text-xl font-bold"
                 style={{ color: "var(--ink)" }}
               >
                 {worksheet.title.en}
               </h3>
+              <h3
+                className="lang-hi mt-1 text-xl font-bold"
+                style={{ color: "var(--ink)" }}
+              >
+                {worksheet.title.hi}
+              </h3>
               <p
-                className="mt-1 text-sm"
+                className="lang-en mt-1 text-sm"
                 style={{ color: "rgba(26,34,56,0.7)" }}
               >
                 Print-ready classroom worksheet &middot; {worksheet.classLevel} &middot; {worksheet.duration}
                 &middot; {worksheet.blanks.length} fill-in-the-blanks + {worksheet.mcq.length} MCQs
                 + {worksheet.short.length} short-answer + teacher&apos;s answer key.
+              </p>
+              <p
+                className="lang-hi mt-1 text-sm"
+                style={{ color: "rgba(26,34,56,0.7)" }}
+              >
+                Print-ready कक्षा worksheet &middot; {worksheet.classLevel} &middot; {worksheet.duration}
+                &middot; {worksheet.blanks.length} खाली जगह + {worksheet.mcq.length} MCQ
+                + {worksheet.short.length} लघु-उत्तर + शिक्षक की उत्तर कुंजी।
               </p>
               <div className="mt-3 flex flex-wrap gap-2">
                 <Link
@@ -178,14 +221,16 @@ export default async function LessonPage({
                   className="inline-flex items-center gap-1.5 rounded-full px-4 py-1.5 text-sm font-medium text-white"
                   style={{ background: "var(--teal)" }}
                 >
-                  Download the teacher worksheet →
+                  <span className="lang-en">Download the teacher worksheet →</span>
+                  <span className="lang-hi">शिक्षक worksheet download करें →</span>
                 </Link>
                 <Link
                   href="/learn#educators"
                   className="inline-flex items-center gap-1.5 rounded-full border px-4 py-1.5 text-sm"
                   style={{ borderColor: "rgba(26,34,56,0.2)", color: "var(--ink)" }}
                 >
-                  All classroom downloads
+                  <span className="lang-en">All classroom downloads</span>
+                  <span className="lang-hi">सभी कक्षा downloads</span>
                 </Link>
               </div>
             </div>
@@ -199,7 +244,8 @@ export default async function LessonPage({
           <h3 className="text-sm font-bold uppercase tracking-wider"
             style={{ color: "rgba(26,34,56,0.6)" }}
           >
-            Sources · स्रोत
+            <span className="lang-en">Sources</span>
+            <span className="lang-hi">स्रोत</span>
           </h3>
           <ul className="mt-3 space-y-1 text-sm">
             {article.sources.map((s) => (
@@ -221,7 +267,8 @@ export default async function LessonPage({
       {/* Share (screen only) */}
       <div className="no-print mt-8 flex flex-wrap items-center gap-3">
         <span className="text-sm" style={{ color: "rgba(26,34,56,0.6)" }}>
-          Share this lesson:
+          <span className="lang-en">Share this lesson:</span>
+          <span className="lang-hi">यह पाठ साझा करें:</span>
         </span>
         <a
           href={`https://wa.me/?text=${encodeURIComponent(
@@ -239,7 +286,8 @@ export default async function LessonPage({
           className="inline-flex items-center gap-1.5 rounded-full border px-4 py-1.5 text-sm"
           style={{ borderColor: "rgba(26,34,56,0.2)", color: "var(--ink)" }}
         >
-          More lessons
+          <span className="lang-en">More lessons</span>
+          <span className="lang-hi">और पाठ</span>
         </Link>
       </div>
 

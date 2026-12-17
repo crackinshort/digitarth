@@ -26,24 +26,33 @@ export default function LearnPage() {
           color: "var(--teal-700)",
         }}
       >
-        <span>●</span> Learn · सीखें
+        <span>●</span>
+        <span className="lang-en">Learn</span>
+        <span className="lang-hi">सीखें</span>
       </div>
 
       <h1
-        className="mt-4 text-4xl md:text-6xl font-bold tracking-tight"
+        className="lang-en mt-4 text-4xl md:text-6xl font-bold tracking-tight"
         style={{ color: "var(--ink)" }}
       >
         Free lessons.
         <br />
+        <span style={{ color: "var(--coral)" }}>Hindi + English.</span>
+      </h1>
+      <h1
+        className="lang-hi mt-4 text-4xl md:text-6xl font-bold tracking-tight"
+        style={{ color: "var(--ink)" }}
+      >
+        मुफ़्त पाठ।
+        <br />
         <span style={{ color: "var(--coral)" }}>हिन्दी + English.</span>
       </h1>
 
-      <p className="mt-4 max-w-2xl text-lg" style={{ color: "rgba(26,34,56,0.75)" }}>
+      <p className="lang-en mt-4 max-w-2xl text-lg" style={{ color: "rgba(26,34,56,0.75)" }}>
         Short reads, downloadable PDFs, WhatsApp-shareable. No login, no ads, no data collected.
-        <br />
-        <span style={{ color: "rgba(26,34,56,0.6)" }}>
-          छोटे पाठ, डाउनलोड करने योग्य PDF, WhatsApp पर शेयर करने योग्य। कोई लॉगिन नहीं, कोई विज्ञापन नहीं।
-        </span>
+      </p>
+      <p className="lang-hi mt-4 max-w-2xl text-lg" style={{ color: "rgba(26,34,56,0.75)" }}>
+        छोटे पाठ, डाउनलोड करने योग्य PDF, WhatsApp पर शेयर करने योग्य। कोई लॉगिन नहीं, कोई विज्ञापन नहीं, कोई data नहीं जमा होता।
       </p>
 
       {/* Three tracks */}
@@ -71,15 +80,14 @@ export default function LearnPage() {
                 className="mt-4 text-xl font-bold"
                 style={{ color: "var(--ink)" }}
               >
-                {t.name.en}
-                <span className="block text-sm font-normal mt-0.5" style={{ color: "rgba(26,34,56,0.65)" }}>
-                  {t.name.hi}
-                </span>
+                <span className="lang-en">{t.name.en}</span>
+                <span className="lang-hi">{t.name.hi}</span>
+                <span className="lang-hi block text-sm font-normal mt-0.5" style={{ color: "rgba(26,34,56,0.65)" }} />
               </h2>
-              <p className="mt-2 text-sm" style={{ color: "rgba(26,34,56,0.7)" }}>
+              <p className="lang-en mt-2 text-sm" style={{ color: "rgba(26,34,56,0.7)" }}>
                 {t.tagline.en}
               </p>
-              <p className="mt-1 text-sm" style={{ color: "rgba(26,34,56,0.55)" }}>
+              <p className="lang-hi mt-2 text-sm" style={{ color: "rgba(26,34,56,0.7)" }}>
                 {t.tagline.hi}
               </p>
               <div
@@ -92,7 +100,8 @@ export default function LearnPage() {
                 className="mt-3 text-sm font-semibold"
                 style={{ color: c.bg }}
               >
-                {count} lesson{count === 1 ? "" : "s"} →
+                <span className="lang-en">{count} lesson{count === 1 ? "" : "s"} →</span>
+                <span className="lang-hi">{count} पाठ →</span>
               </div>
             </Link>
           );
@@ -113,10 +122,13 @@ export default function LearnPage() {
                 <div className="text-xs font-bold uppercase tracking-wider"
                   style={{ color: c.bg }}
                 >
-                  {t.icon} Track
+                  <span>{t.icon}</span>{" "}
+                  <span className="lang-en">Track</span>
+                  <span className="lang-hi">ट्रैक</span>
                 </div>
                 <h2 className="text-3xl font-bold mt-1" style={{ color: "var(--ink)" }}>
-                  {t.name.en} · {t.name.hi}
+                  <span className="lang-en">{t.name.en}</span>
+                  <span className="lang-hi">{t.name.hi}</span>
                 </h2>
               </div>
               <div className="text-sm" style={{ color: "rgba(26,34,56,0.6)" }}>
@@ -134,25 +146,30 @@ export default function LearnPage() {
                 >
                   <div className="flex items-start justify-between gap-3">
                     <h3 className="font-semibold text-lg leading-snug" style={{ color: "var(--ink)" }}>
-                      {a.title.en}
-                      <span className="block text-sm font-normal mt-0.5" style={{ color: "rgba(26,34,56,0.65)" }}>
-                        {a.title.hi}
-                      </span>
+                      <span className="lang-en">{a.title.en}</span>
+                      <span className="lang-hi">{a.title.hi}</span>
                     </h3>
                     {a.status === "coming-soon" && (
                       <span
                         className="shrink-0 text-xs px-2 py-0.5 rounded-full font-semibold"
                         style={{ background: "rgba(244,201,93,0.25)", color: "#8a6a10" }}
                       >
-                        Coming soon
+                        <span className="lang-en">Coming soon</span>
+                        <span className="lang-hi">जल्द आ रहा</span>
                       </span>
                     )}
                   </div>
-                  <p className="mt-2 text-sm" style={{ color: "rgba(26,34,56,0.7)" }}>
+                  <p className="lang-en mt-2 text-sm" style={{ color: "rgba(26,34,56,0.7)" }}>
                     {a.summary.en}
                   </p>
+                  <p className="lang-hi mt-2 text-sm" style={{ color: "rgba(26,34,56,0.7)" }}>
+                    {a.summary.hi}
+                  </p>
                   <div className="mt-3 flex items-center gap-3 text-xs" style={{ color: "rgba(26,34,56,0.55)" }}>
-                    <span>⏱ {a.readingMinutes} min read</span>
+                    <span>
+                      <span className="lang-en">⏱ {a.readingMinutes} min read</span>
+                      <span className="lang-hi">⏱ {a.readingMinutes} मिनट</span>
+                    </span>
                     <span>·</span>
                     <span>{a.tags.slice(0, 2).join(" · ")}</span>
                   </div>
@@ -177,14 +194,23 @@ export default function LearnPage() {
         }}
       >
         <div className="text-sm font-semibold" style={{ color: "var(--ink)" }}>
-          A note on our content · हमारी सामग्री के बारे में
+          <span className="lang-en">A note on our content</span>
+          <span className="lang-hi">हमारी सामग्री के बारे में</span>
         </div>
-        <p className="mt-2 text-sm" style={{ color: "rgba(26,34,56,0.75)" }}>
+        <p className="lang-en mt-2 text-sm" style={{ color: "rgba(26,34,56,0.75)" }}>
           Lessons are authored by the Digitarth team with references to NCERT, MeitY, IndiaAI,
           NPCI, RBI, UNESCO and I4C materials. We welcome subject-matter reviewers — teachers,
           cyber-safety trainers, AI practitioners.{" "}
           <Link href="/volunteer" style={{ color: "var(--coral)", textDecoration: "underline" }}>
             Volunteer to review →
+          </Link>
+        </p>
+        <p className="lang-hi mt-2 text-sm" style={{ color: "rgba(26,34,56,0.75)" }}>
+          पाठ Digitarth टीम द्वारा NCERT, MeitY, IndiaAI, NPCI, RBI, UNESCO और I4C सामग्री के
+          संदर्भ से लिखे गए हैं। हम विषय-विशेषज्ञ reviewers — शिक्षक, cyber-safety trainer, AI
+          practitioners — का स्वागत करते हैं।{" "}
+          <Link href="/volunteer" style={{ color: "var(--coral)", textDecoration: "underline" }}>
+            Review के लिए volunteer करें →
           </Link>
         </p>
       </div>
@@ -207,17 +233,23 @@ function EducatorsResources() {
             className="text-xs font-bold uppercase tracking-wider"
             style={{ color: "var(--mustard)" }}
           >
-            📝 Classroom downloads
+            <span className="lang-en">📝 Classroom downloads</span>
+            <span className="lang-hi">📝 कक्षा downloads</span>
           </div>
           <h3 className="text-2xl font-bold mt-1" style={{ color: "var(--ink)" }}>
-            Teacher worksheets &amp; printables
+            <span className="lang-en">Teacher worksheets &amp; printables</span>
+            <span className="lang-hi">शिक्षक worksheet और printables</span>
           </h3>
-          <p className="text-sm mt-1" style={{ color: "rgba(26,34,56,0.65)" }}>
+          <p className="lang-en text-sm mt-1" style={{ color: "rgba(26,34,56,0.65)" }}>
             Print-ready (A4, Save as PDF) · fill-in-the-blanks, MCQs, discussion prompts · with answer keys.
+          </p>
+          <p className="lang-hi text-sm mt-1" style={{ color: "rgba(26,34,56,0.65)" }}>
+            Print के लिए तैयार (A4, Save as PDF) · खाली जगह भरें, MCQ, चर्चा के विषय · उत्तर कुंजी सहित।
           </p>
         </div>
         <div className="text-xs" style={{ color: "rgba(26,34,56,0.5)" }}>
-          Updated 2026-12-17
+          <span className="lang-en">Updated 2026-12-17</span>
+          <span className="lang-hi">अद्यतन 2026-12-17</span>
         </div>
       </div>
 
@@ -234,13 +266,8 @@ function EducatorsResources() {
           >
             <div className="flex items-start justify-between gap-3">
               <h4 className="font-semibold text-lg leading-snug" style={{ color: "var(--ink)" }}>
-                {w.title.en}
-                <span
-                  className="block text-sm font-normal mt-0.5"
-                  style={{ color: "rgba(26,34,56,0.65)" }}
-                >
-                  {w.title.hi}
-                </span>
+                <span className="lang-en">{w.title.en}</span>
+                <span className="lang-hi">{w.title.hi}</span>
               </h4>
               <span
                 className="shrink-0 text-xs px-2 py-0.5 rounded-full font-semibold"
@@ -258,14 +285,20 @@ function EducatorsResources() {
               <span>⏱ {w.duration}</span>
               <span>·</span>
               <span>
-                {w.blanks.length} blanks · {w.mcq.length} MCQ · {w.short.length} short-answer
+                <span className="lang-en">
+                  {w.blanks.length} blanks · {w.mcq.length} MCQ · {w.short.length} short-answer
+                </span>
+                <span className="lang-hi">
+                  {w.blanks.length} खाली · {w.mcq.length} MCQ · {w.short.length} लघु-उत्तर
+                </span>
               </span>
             </div>
             <div
               className="mt-3 text-sm font-semibold inline-flex items-center gap-1"
               style={{ color: "var(--teal-700)" }}
             >
-              Open worksheet →
+              <span className="lang-en">Open worksheet →</span>
+              <span className="lang-hi">Worksheet खोलें →</span>
             </div>
           </Link>
         ))}
@@ -278,16 +311,21 @@ function EducatorsResources() {
           style={{ borderColor: "rgba(26,34,56,0.1)" }}
         >
           <h4 className="font-semibold text-base" style={{ color: "var(--ink)" }}>
-            Myth-vs-Fact cards (A4, 2-up)
+            <span className="lang-en">Myth-vs-Fact cards (A4, 2-up)</span>
+            <span className="lang-hi">मिथक बनाम सच कार्ड (A4, 2-up)</span>
           </h4>
-          <p className="mt-1 text-sm" style={{ color: "rgba(26,34,56,0.7)" }}>
+          <p className="lang-en mt-1 text-sm" style={{ color: "rgba(26,34,56,0.7)" }}>
             Five classroom cards to debunk common AI myths. Print, cut, and hand out.
+          </p>
+          <p className="lang-hi mt-1 text-sm" style={{ color: "rgba(26,34,56,0.7)" }}>
+            सामान्य AI मिथकों को तोड़ने के लिए पाँच कक्षा कार्ड। Print करें, काटें, बाँटें।
           </p>
           <div
             className="mt-2 text-sm font-semibold"
             style={{ color: "var(--teal-700)" }}
           >
-            Open printable →
+            <span className="lang-en">Open printable →</span>
+            <span className="lang-hi">Printable खोलें →</span>
           </div>
         </Link>
         <Link
@@ -296,16 +334,21 @@ function EducatorsResources() {
           style={{ borderColor: "rgba(26,34,56,0.1)" }}
         >
           <h4 className="font-semibold text-base" style={{ color: "var(--ink)" }}>
-            WhatsApp-ready safety messages
+            <span className="lang-en">WhatsApp-ready safety messages</span>
+            <span className="lang-hi">WhatsApp के लिए तैयार सुरक्षा संदेश</span>
           </h4>
-          <p className="mt-1 text-sm" style={{ color: "rgba(26,34,56,0.7)" }}>
+          <p className="lang-en mt-1 text-sm" style={{ color: "rgba(26,34,56,0.7)" }}>
             Five bilingual messages (UPI, digital arrest, deepfakes, AI basics, prompts) — copy &amp; forward.
+          </p>
+          <p className="lang-hi mt-1 text-sm" style={{ color: "rgba(26,34,56,0.7)" }}>
+            पाँच द्विभाषी संदेश (UPI, digital arrest, deepfake, AI basics, prompts) — copy और forward करें।
           </p>
           <div
             className="mt-2 text-sm font-semibold"
             style={{ color: "var(--teal-700)" }}
           >
-            Open templates →
+            <span className="lang-en">Open templates →</span>
+            <span className="lang-hi">Templates खोलें →</span>
           </div>
         </Link>
       </div>
@@ -318,17 +361,32 @@ function EducatorsResources() {
           color: "rgba(26,34,56,0.8)",
         }}
       >
-        <strong>Using these in school?</strong> Everything on this page is free for classroom and
-        community use — attribution to Digitarth Foundation appreciated. If you&apos;d like a workshop,
-        write to{" "}
-        <a
-          href="mailto:info@digitarth.in"
-          className="underline"
-          style={{ color: "var(--teal-700)" }}
-        >
-          info@digitarth.in
-        </a>
-        .
+        <span className="lang-en">
+          <strong>Using these in school?</strong> Everything on this page is free for classroom and
+          community use — attribution to Digitarth Foundation appreciated. If you&apos;d like a workshop,
+          write to{" "}
+          <a
+            href="mailto:info@digitarth.in"
+            className="underline"
+            style={{ color: "var(--teal-700)" }}
+          >
+            info@digitarth.in
+          </a>
+          .
+        </span>
+        <span className="lang-hi">
+          <strong>स्कूल में उपयोग कर रहे हैं?</strong> इस पृष्ठ पर सब कुछ कक्षा और समुदाय के उपयोग
+          के लिए मुफ़्त है — Digitarth Foundation को श्रेय देना सराहनीय है। workshop चाहिए तो
+          लिखें{" "}
+          <a
+            href="mailto:info@digitarth.in"
+            className="underline"
+            style={{ color: "var(--teal-700)" }}
+          >
+            info@digitarth.in
+          </a>
+          .
+        </span>
       </div>
     </div>
   );
