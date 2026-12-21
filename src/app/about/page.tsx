@@ -190,7 +190,7 @@ export default function AboutPage() {
       </p>
       <ul className="mt-3 list-disc list-inside text-slate-700 space-y-1">
         <li>
-          <strong>Mr. Mohit</strong>
+          <strong>Mr. Mohit Thakur</strong>
           <span className="lang-en"> — Founding Director</span>
           <span className="lang-hi"> — संस्थापक Director</span>
         </li>
@@ -201,7 +201,7 @@ export default function AboutPage() {
         </li>
       </ul>
       <p className="lang-en mt-4 text-sm text-slate-600">
-        <strong>Grievance Officer:</strong> Ms. Charu Goel —{" "}
+        <strong>Company Secretary &amp; Grievance Officer:</strong> CS Charu Goel —{" "}
         <a
           href="mailto:grievance@digitarth.in"
           className="underline"
@@ -211,7 +211,7 @@ export default function AboutPage() {
         </a>
       </p>
       <p className="lang-hi mt-4 text-sm text-slate-600">
-        <strong>Grievance Officer:</strong> Ms. Charu Goel —{" "}
+        <strong>Company Secretary एवं Grievance Officer:</strong> CS Charu Goel —{" "}
         <a
           href="mailto:grievance@digitarth.in"
           className="underline"

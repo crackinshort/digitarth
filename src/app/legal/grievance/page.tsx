@@ -25,7 +25,7 @@ export default function GrievancePage() {
       </p>
       <div className="lang-en">
         <p>
-          <strong>Grievance Officer:</strong> Ms. Charu Goel
+          <strong>Grievance Officer:</strong> CS Charu Goel (Company Secretary)
           <br />
           <strong>Email:</strong>{" "}
           <a href="mailto:grievance@digitarth.in">grievance@digitarth.in</a>
@@ -37,7 +37,7 @@ export default function GrievancePage() {
       </div>
       <div className="lang-hi">
         <p>
-          <strong>Grievance Officer:</strong> Ms. Charu Goel
+          <strong>Grievance Officer:</strong> CS Charu Goel (Company Secretary)
           <br />
           <strong>Email:</strong>{" "}
           <a href="mailto:grievance@digitarth.in">grievance@digitarth.in</a>
