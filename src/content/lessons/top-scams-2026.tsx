@@ -125,8 +125,8 @@ export default function TopScams2026Lesson() {
   return (
     <div>
       <Lede
-        en="In 2024, Indians lost over ₹22,000 crore to cyber fraud (source: I4C). 2025-26 numbers are higher because scammers now use AI — voice cloning, deepfake videos, instant fake documents. Five scam patterns account for most of the money lost. If you know these five, you block over 90% of attacks on you and your family. This 8-minute lesson covers each one: how it works, who it targets, the red flags, and the exact next step."
-        hi="2024 में भारतीयों ने साइबर धोखाधड़ी में ₹22,000 करोड़ से अधिक गँवाए (स्रोत: I4C)। 2025-26 के आँकड़े और बड़े हैं क्योंकि ठग अब AI — voice cloning, deepfake video, तुरंत नकली documents — use कर रहे हैं। पाँच scam pattern ही अधिकांश नुक़सान के ज़िम्मेदार हैं। ये पाँच पहचान लें तो आप और आपका परिवार 90% से अधिक हमलों से बच जाते हैं। यह 8 मिनट का पाठ हर एक को समझाता है: कैसे होता है, निशाना कौन, ख़तरे के संकेत, और अगला सही क़दम।"
+        en="In 2024, Indians lost over ₹11,000 crore to cyber fraud (source: I4C). 2025-26 numbers are higher because scammers now use AI — voice cloning, deepfake videos, instant fake documents. Five scam patterns account for most of the money lost. If you know these five, you block over 90% of attacks on you and your family. This 8-minute lesson covers each one: how it works, who it targets, the red flags, and the exact next step."
+        hi="2024 में भारतीयों ने साइबर धोखाधड़ी में ₹11,000 करोड़ से अधिक गँवाए (स्रोत: I4C)। 2025-26 के आँकड़े और बड़े हैं क्योंकि ठग अब AI — voice cloning, deepfake video, तुरंत नकली documents — use कर रहे हैं। पाँच scam pattern ही अधिकांश नुक़सान के ज़िम्मेदार हैं। ये पाँच पहचान लें तो आप और आपका परिवार 90% से अधिक हमलों से बच जाते हैं। यह 8 मिनट का पाठ हर एक को समझाता है: कैसे होता है, निशाना कौन, ख़तरे के संकेत, और अगला सही क़दम।"
       />
 
       <Callout tone="danger" title="The one line that stops almost every scam" titleHi="लगभग हर scam रोकने वाली एक line">
@@ -335,8 +335,8 @@ export default function TopScams2026Lesson() {
 
       <H2 en="Protect your parents and grandparents" hi="माता-पिता और दादा-दादी की रक्षा करें" />
       <P
-        en="Over 60% of money lost in India is from people over 50 (source: I4C 2024). Three things, in order, that reduce their risk by more than half:"
-        hi="भारत में गँवाए गए पैसे का 60% से अधिक 50 साल से ऊपर के लोगों से है (स्रोत: I4C 2024)। तीन काम जो उनका जोख़िम आधे से ज़्यादा घटाते हैं:"
+        en="Senior citizens are the single largest loss group by value in India's cyber fraud data (I4C). Three things, in order, that reduce their risk by more than half:"
+        hi="भारत के साइबर धोखाधड़ी आँकड़ों में सबसे ज़्यादा पैसा वरिष्ठ नागरिकों से जाता है (I4C)। तीन काम जो उनका जोख़िम आधे से ज़्यादा घटाते हैं:"
       />
       <ul className="mt-3 space-y-2 list-disc ml-6 text-base" style={{ color: "rgba(26,34,56,0.9)" }}>
         <li>
@@ -379,16 +379,18 @@ export default function TopScams2026Lesson() {
         scam.&quot; (3) &quot;Hang up on them. We will call 1930 together
         right now, and we will not pay a single rupee.&quot; Then stay on the
         line with her, dial 1930 yourself on another phone, and walk her
-        through blocking the scammer&apos;s number. This script has saved
-        thousands of families.
+        through blocking the scammer&apos;s number. This script works because
+        it attacks the two levers every Digital Arrest scam depends on —
+        isolation and urgency.
         <div style={{ color: "rgba(26,34,56,0.65)" }}>
           <strong>जवाब:</strong> (1) &quot;माँ, रुको। अभी bank app बंद करो। 2
           मिनट कुछ मत करो।&quot; (2) &quot;भारत में Digital Arrest नाम की कोई
           चीज़ नहीं है। CBI video पर कभी call नहीं करती। यह 100% scam है।&quot;
           (3) &quot;उनसे call काटो। हम अभी साथ 1930 पर call करेंगे, एक रुपया
           नहीं देंगे।&quot; फिर उनसे call पर बनी रहें, दूसरे phone से 1930
-          dial करें, और scammer का नंबर block कराएँ। इस script ने हज़ारों
-          परिवारों को बचाया है।
+          dial करें, और scammer का नंबर block कराएँ। यह script इसलिए काम करता
+          है क्योंकि यह हर Digital Arrest scam के दो आधार — अकेलापन और
+          जल्दबाज़ी — पर वार करता है।
         </div>
       </div>
     </div>

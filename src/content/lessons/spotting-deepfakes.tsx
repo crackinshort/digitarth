@@ -131,8 +131,8 @@ export default function SpottingDeepfakesLesson() {
         n={2}
         en="Eyes don't blink naturally, or don't blink at all."
         hi="आँखें ठीक से नहीं झपकतीं, या बिल्कुल नहीं झपकतीं।"
-        how="A normal adult blinks 15-20 times a minute. Count blinks in a 30-second clip — under 5 is suspicious. Also: both eyes should blink together. One lazy eyelid, or one eye half-shut, is a tell."
-        howHi="सामान्य वयस्क मिनट में 15-20 बार पलक झपकाता है। 30 सेकंड के clip में गिनें — 5 से कम शक की बात। और: दोनों आँखें साथ झपकानी चाहिए। एक पलक सुस्त, या एक आँख आधी बंद — यह पहचान है।"
+        how="A normal adult blinks 15-20 times a minute. Count blinks in a 30-second clip — under 5 is suspicious. Also: both eyes should blink together. One lazy eyelid, or one eye half-shut, is a tell. Note: 2026-grade deepfakes are starting to blink naturally — treat these 5 signs as a starting filter, not a final verdict."
+        howHi="सामान्य वयस्क मिनट में 15-20 बार पलक झपकाता है। 30 सेकंड के clip में गिनें — 5 से कम शक की बात। और: दोनों आँखें साथ झपकानी चाहिए। एक पलक सुस्त, या एक आँख आधी बंद — यह पहचान है। ध्यान दें: 2026 के नए deepfake स्वाभाविक रूप से झपकने लगे हैं — इन 5 पहचानों को शुरुआती छलनी मानें, अंतिम फ़ैसला नहीं।"
         example="Early Rashmika Mandanna deepfake (2023) — the actress's face barely blinked for 20 seconds."
         exampleHi="शुरुआती रश्मिका मंदाना deepfake (2023) — अभिनेत्री का चेहरा 20 सेकंड तक मुश्किल से झपका।"
       />
@@ -210,8 +210,8 @@ export default function SpottingDeepfakesLesson() {
 
       <H2 en="If you have been targeted" hi="अगर आप पर हुआ है" />
       <P
-        en="India has specific legal protection against deepfakes under the IT Act, IT Rules 2021, and (for intimate images) BNS Section 294 & 295. Here's what to do, in order:"
-        hi="भारत में deepfake के ख़िलाफ़ IT Act, IT Rules 2021, और (अंतरंग तस्वीरों के लिए) BNS Section 294 और 295 के तहत क़ानूनी सुरक्षा है। क्रम से करें:"
+        en="India has specific legal protection against deepfakes under the IT Act (Sections 66E, 67 and 67A for privacy and obscene electronic content) and the IT Rules 2021. Here's what to do, in order:"
+        hi="भारत में deepfake के ख़िलाफ़ IT Act (धारा 66E, 67 और 67A — निजता और अश्लील इलेक्ट्रॉनिक सामग्री) और IT Rules 2021 के तहत क़ानूनी सुरक्षा है। क्रम से करें:"
       />
       <ol className="mt-3 space-y-2 list-decimal ml-6 text-base" style={{ color: "rgba(26,34,56,0.9)" }}>
         <li>

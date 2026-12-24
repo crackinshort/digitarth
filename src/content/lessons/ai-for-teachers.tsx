@@ -273,9 +273,9 @@ The templates should not name the child or the mark — I will fill those in.`}
           </div>
         </li>
         <li>
-          <strong>Always declare:</strong> Write &quot;AI-assisted (ChatGPT, Jan 2026)&quot; wherever used. Honest use is fine; hidden use is cheating.
+          <strong>Always declare:</strong> Write &quot;AI-assisted (ChatGPT)&quot; or similar wherever used. Honest use is fine; hidden use is cheating.
           <div style={{ color: "rgba(26,34,56,0.6)" }}>
-            हमेशा घोषित करें: &quot;AI-assisted (ChatGPT, Jan 2026)&quot; लिखें जहाँ use किया। ईमानदार उपयोग ठीक है; छिपा उपयोग नक़ल है।
+            हमेशा घोषित करें: जहाँ use किया वहाँ &quot;AI-assisted (ChatGPT)&quot; या जैसी line लिखें। ईमानदार उपयोग ठीक है; छिपा उपयोग नक़ल है।
           </div>
         </li>
       </ul>
