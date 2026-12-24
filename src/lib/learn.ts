@@ -201,6 +201,30 @@ export const articles: Article[] = [
     status: "published",
   },
   {
+    slug: "digilocker-one-app-every-doc",
+    track: "digital-basics",
+    title: {
+      en: "DigiLocker — one app for every government document",
+      hi: "DigiLocker — हर सरकारी document के लिए एक app",
+      roman: "DigiLocker — har sarkari document ke liye ek app",
+    },
+    summary: {
+      en: "Legally valid DL, RC, PAN, 10th/12th marksheet, Aadhaar — all in one app, accepted at every government counter since 2023.",
+      hi: "क़ानूनी रूप से मान्य DL, RC, PAN, 10वीं/12वीं marksheet, आधार — सब एक app में, 2023 से हर सरकारी counter पर स्वीकृत।",
+    },
+    readingMinutes: 7,
+    tags: ["DigiLocker", "government", "documents", "basics"],
+    publishedISO: "2026-12-24",
+    updatedISO: "2026-12-24",
+    sources: [
+      { label: "DigiLocker — Official website", url: "https://www.digilocker.gov.in/" },
+      { label: "MeitY — DigiLocker (IT Act Rule 9A)", url: "https://www.meity.gov.in/" },
+      { label: "MoRTH — RC/DL on DigiLocker", url: "https://morth.nic.in/" },
+      { label: "CBSE — Marksheets on DigiLocker", url: "https://cbse.gov.in/" },
+    ],
+    status: "published",
+  },
+  {
     slug: "aadhaar-what-to-share",
     track: "digital-basics",
     title: {
