@@ -51,7 +51,7 @@ export default async function LessonPage({
   const worksheet = getWorksheet(article.slug);
 
   return (
-    <article className="mx-auto max-w-3xl px-4 py-12">
+    <article className="lesson-article mx-auto max-w-3xl px-4 py-12">
       <PrintDocHeader
         path={`/learn/${article.slug}`}
         updated={article.updatedISO}

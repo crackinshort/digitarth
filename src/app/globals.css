@@ -171,14 +171,51 @@ html[data-lang="hi"] p.lang-hi {
   /* Reset inline rgba / colour / background set by React
      components so the page prints monochrome. Exceptions
      (section bars, bubbles, borders) win by selector
-     specificity below. */
-  * {
+     specificity below. Lesson articles opt out via the
+     .lesson-article carve-out below so their coloured
+     callouts, badges and dividers survive to the PDF. */
+  *:not(.lesson-article):not(.lesson-article *) {
     color: #000 !important;
     background: transparent !important;
     background-color: transparent !important;
     background-image: none !important;
     box-shadow: none !important;
     text-shadow: none !important;
+  }
+
+  /* -- Lesson articles: full-colour PDF ---------------------
+     Keeps inline rgba() / CSS-variable colours applied by
+     callouts, badges and the per-lesson components so the
+     downloaded PDF matches the on-screen look. Only resets
+     shadows and image backgrounds so the sheet stays print-
+     friendly. */
+  .lesson-article,
+  .lesson-article * {
+    box-shadow: none !important;
+    text-shadow: none !important;
+    background-image: none !important;
+  }
+
+  /* Keep the Devanagari font for Hindi runs in the PDF,
+     since the generic Times fallback above would otherwise
+     win over variable-based font families. */
+  .lesson-article .lang-hi,
+  .lesson-article [class*="font-noto-deva"] {
+    font-family: "Noto Serif Devanagari", "Mangal",
+      "Times New Roman", serif !important;
+  }
+
+  /* Avoid awkward page breaks inside callouts and quiz cards. */
+  .lesson-article .rounded-2xl,
+  .lesson-article .rounded-xl,
+  .lesson-article .rounded-3xl {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .lesson-article h2,
+  .lesson-article h3 {
+    break-after: avoid;
+    page-break-after: avoid;
   }
 
   /* -- Site chrome removal --------------------------------- */
