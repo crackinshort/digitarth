@@ -15,6 +15,8 @@ import { getWorksheet } from "@/content/worksheets";
 import PrintButton from "@/components/PrintButton";
 import PrintDocHeader from "@/components/PrintDocHeader";
 import FloatingLangToggle from "@/components/FloatingLangToggle";
+import LessonTOC from "@/components/LessonTOC";
+import LessonFeedback from "@/components/LessonFeedback";
 
 export function generateStaticParams() {
   return articles.map((a) => ({ slug: a.slug }));
@@ -228,7 +230,10 @@ export default async function LessonPage({
           </p>
         </div>
       ) : (
-        <div className="mt-2">{Body && <Body />}</div>
+        <>
+          <LessonTOC />
+          <div className="mt-2">{Body && <Body />}</div>
+        </>
       )}
 
       {/* Matching teacher worksheet callout (screen only) */}
@@ -326,6 +331,56 @@ export default async function LessonPage({
           </ul>
         </div>
       )}
+
+      {/* Teach one person — pre-filled WhatsApp share */}
+      {article.status === "published" && (
+        <div
+          className="no-print mt-10 rounded-2xl border-2 p-5 md:p-6"
+          style={{
+            borderColor: "rgba(249,112,98,0.35)",
+            background: "rgba(249,112,98,0.05)",
+          }}
+        >
+          <div className="flex flex-col md:flex-row md:items-center gap-4 md:gap-6">
+            <div className="min-w-0 md:flex-1">
+              <div
+                className="text-xs font-bold uppercase tracking-wider"
+                style={{ color: "var(--coral)" }}
+              >
+                <span className="lang-en">💛 Teach one person this week</span>
+                <span className="lang-hi">💛 इस हफ़्ते एक को सिखाएँ</span>
+              </div>
+              <p
+                className="mt-1 text-base"
+                style={{ color: "var(--ink)" }}
+              >
+                <span className="lang-en">
+                  Share this lesson with a parent, a neighbour, or a colleague who needs it today.
+                </span>
+                <span className="lang-hi">
+                  किसी माता-पिता, पड़ोसी या सहकर्मी को भेजें जिन्हें आज इसकी ज़रूरत है।
+                </span>
+              </p>
+            </div>
+            <a
+              href={`https://wa.me/?text=${encodeURIComponent(
+                `${article.title.en} · ${article.title.hi}\n\n${article.summary.en}\n\nhttps://digitarth.in/learn/${article.slug}`
+              )}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="shrink-0 inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold text-white"
+              style={{ background: "#25D366", minHeight: 44 }}
+            >
+              <span className="lang-en">Send on WhatsApp</span>
+              <span className="lang-hi">WhatsApp पर भेजें</span>
+              <span aria-hidden>→</span>
+            </a>
+          </div>
+        </div>
+      )}
+
+      {/* Private, on-device lesson feedback */}
+      {article.status === "published" && <LessonFeedback slug={article.slug} />}
 
       {/* Keep learning — Next in this track + Pair this with */}
       {(() => {

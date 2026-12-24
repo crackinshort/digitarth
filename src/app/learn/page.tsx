@@ -104,6 +104,25 @@ export default function LearnPage() {
               <p className="lang-hi mt-2 text-sm" style={{ color: "rgba(26,34,56,0.7)" }}>
                 {t.tagline.hi}
               </p>
+              {(() => {
+                const preview = articlesByTrack(t.key)
+                  .filter((a) => a.status === "published")
+                  .slice(0, 3);
+                if (preview.length === 0) return null;
+                return (
+                  <ul className="mt-4 space-y-1 text-sm" style={{ color: "rgba(26,34,56,0.75)" }}>
+                    {preview.map((a) => (
+                      <li key={a.slug} className="flex items-start gap-1.5">
+                        <span aria-hidden style={{ color: c.bg }}>·</span>
+                        <span className="min-w-0">
+                          <span className="lang-en">{a.title.en}</span>
+                          <span className="lang-hi">{a.title.hi}</span>
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                );
+              })()}
               <div
                 className="mt-4 text-xs font-semibold uppercase tracking-wider"
                 style={{ color: "var(--ink)", opacity: 0.6 }}
@@ -111,11 +130,11 @@ export default function LearnPage() {
                 {t.audience}
               </div>
               <div
-                className="mt-3 text-sm font-semibold"
+                className="mt-2 text-sm font-semibold"
                 style={{ color: c.bg }}
               >
-                <span className="lang-en">{count} lesson{count === 1 ? "" : "s"} →</span>
-                <span className="lang-hi">{count} पाठ →</span>
+                <span className="lang-en">All {count} lesson{count === 1 ? "" : "s"} →</span>
+                <span className="lang-hi">सभी {count} पाठ →</span>
               </div>
             </Link>
           );
