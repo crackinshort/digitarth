@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Digitarth Foundation">
+  <title>Digitarth Foundation</title>
+  <rect width="512" height="512" rx="96" fill="#FFFAF0"/>
+  <!-- diya base -->
+  <path d="M96 328 Q 256 400 416 328 Q 368 376 256 376 Q 144 376 96 328 Z" fill="#0D9488"/>
+  <!-- flame -->
+  <path d="M256 104 C 304 176 320 224 280 272 C 304 240 304 288 256 304 C 208 288 208 240 232 272 C 192 224 208 176 256 104 Z" fill="#F97062"/>
+  <!-- flame highlight -->
+  <path d="M256 152 C 268 192 268 232 256 256 C 244 232 244 192 256 152 Z" fill="#F4C95D"/>
+  <!-- wordmark -->
+  <text x="256" y="464" text-anchor="middle"
+        font-family="system-ui, -apple-system, Segoe UI, sans-serif"
+        font-size="56" font-weight="700" letter-spacing="-1">
+    <tspan fill="#1A2238">digit</tspan><tspan fill="#0D9488">arth</tspan><tspan fill="#F97062">.</tspan>
+  </text>
+</svg>

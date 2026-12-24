@@ -86,6 +86,53 @@ export const metadata: Metadata = {
  */
 const langInitScript = `(function(){try{var l=localStorage.getItem("digitarth-lang");if(l==="en"||l==="hi"){document.documentElement.setAttribute("data-lang",l);}else if(l==="both"){localStorage.setItem("digitarth-lang","en");}}catch(e){}})();`;
 
+/**
+ * Organization + WebSite schema (JSON-LD).
+ *
+ * Google's Knowledge Graph picks the logo it shows beside search results
+ * from the `logo` property of this Organization object. Without this
+ * schema, Google falls back to a default circle with the first letter
+ * of the domain, which is what we were seeing in search.
+ *
+ * https://developers.google.com/search/docs/appearance/structured-data/logo
+ * https://developers.google.com/search/docs/appearance/site-names
+ */
+const organizationSchema = {
+  "@context": "https://schema.org",
+  "@type": "NGO",
+  "@id": "https://digitarth.in/#organization",
+  name: "Digitarth Foundation",
+  alternateName: "दिजिटार्थ फाउंडेशन",
+  url: "https://digitarth.in",
+  logo: "https://digitarth.in/logo.svg",
+  image: "https://digitarth.in/logo.svg",
+  email: "info@digitarth.in",
+  foundingDate: "2026-12-08",
+  legalName: "Digitarth Foundation",
+  description:
+    "Section 8 non-profit delivering digital and AI literacy for every Bhartiya, aligned with Digital India, NEP 2020 and the IndiaAI mission.",
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Delhi",
+    addressRegion: "Delhi",
+    postalCode: "110032",
+    addressCountry: "IN",
+  },
+  identifier: [
+    { "@type": "PropertyValue", propertyID: "CIN", value: "U85499DC2026NPL477202" },
+  ],
+};
+
+const websiteSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://digitarth.in/#website",
+  url: "https://digitarth.in",
+  name: "Digitarth Foundation",
+  publisher: { "@id": "https://digitarth.in/#organization" },
+  inLanguage: ["en-IN", "hi-IN"],
+};
+
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
@@ -95,6 +142,14 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: langInitScript }} />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
+        />
       </head>
       <body className="min-h-full flex flex-col bg-white text-slate-900">
         <SiteHeader />
