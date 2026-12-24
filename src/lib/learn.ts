@@ -201,6 +201,30 @@ export const articles: Article[] = [
     status: "published",
   },
   {
+    slug: "aadhaar-what-to-share",
+    track: "digital-basics",
+    title: {
+      en: "Aadhaar — what to share, what never to share",
+      hi: "आधार — क्या share करें, क्या कभी नहीं",
+      roman: "Aadhaar — kya share karein, kya kabhi nahi",
+    },
+    summary: {
+      en: "Masked Aadhaar vs full, VID, mAadhaar app, biometric lock — and the four places a real Aadhaar never belongs.",
+      hi: "Masked आधार और पूरा, VID, mAadhaar app, biometric lock — और वे चार जगहें जहाँ असली आधार कभी नहीं जाना चाहिए।",
+    },
+    readingMinutes: 8,
+    tags: ["Aadhaar", "privacy", "KYC", "safety"],
+    publishedISO: "2026-12-24",
+    updatedISO: "2026-12-24",
+    sources: [
+      { label: "UIDAI — Official website", url: "https://uidai.gov.in/" },
+      { label: "UIDAI — Masked Aadhaar & VID", url: "https://uidai.gov.in/en/my-aadhaar/various-aadhaar-generation-forms.html" },
+      { label: "UIDAI — Lock/unlock biometrics", url: "https://uidai.gov.in/en/my-aadhaar/avail-aadhaar-services/biometric-lock-unlock.html" },
+      { label: "I4C — Report cyber fraud", url: "https://cybercrime.gov.in/" },
+    ],
+    status: "published",
+  },
+  {
     slug: "top-scams-2026",
     track: "digital-basics",
     title: {
