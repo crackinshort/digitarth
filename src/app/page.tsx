@@ -32,12 +32,12 @@ export default function HomePage() {
               डिजिटल और AI साक्षरता।
             </h1>
             <p className="lang-en mt-6 text-lg md:text-xl" style={{ color: "rgba(26,34,56,0.75)" }}>
-              From a village anganwadi to a city classroom — we bring
+              From a village anganwadi to a city classroom  -  we bring
               age-appropriate digital and AI learning to every corner of
               Bharat.
             </p>
             <p className="lang-hi mt-6 text-lg md:text-xl" style={{ color: "rgba(26,34,56,0.75)" }}>
-              गाँव के आँगनवाड़ी से शहर की कक्षा तक — हम भारत के हर कोने में
+              गाँव के आँगनवाड़ी से शहर की कक्षा तक  -  हम भारत के हर कोने में
               उम्र-अनुकूल डिजिटल और AI शिक्षा लाते हैं।
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
@@ -112,16 +112,16 @@ export default function HomePage() {
             {
               titleEn: "Digital Literacy",
               titleHi: "डिजिटल साक्षरता",
-              bodyEn: "Device, internet, UPI, DigiLocker and online-safety skills — building on PMGDISHA.",
-              bodyHi: "डिवाइस, इंटरनेट, UPI, DigiLocker और online-safety कौशल — PMGDISHA पर आधारित।",
+              bodyEn: "Device, internet, UPI, DigiLocker and online-safety skills  -  building on PMGDISHA.",
+              bodyHi: "डिवाइस, इंटरनेट, UPI, DigiLocker और online-safety कौशल  -  PMGDISHA पर आधारित।",
               bg: "var(--coral)",
               fg: "#fff",
             },
             {
               titleEn: "AI Literacy",
               titleHi: "AI साक्षरता",
-              bodyEn: "Age-appropriate AI fundamentals, responsible use, prompt-craft and ethics — aligned with IndiaAI Mission.",
-              bodyHi: "उम्र-अनुकूल AI की बुनियाद, ज़िम्मेदार उपयोग, prompt-craft और नैतिकता — IndiaAI Mission के अनुरूप।",
+              bodyEn: "Age-appropriate AI fundamentals, responsible use, prompt-craft and ethics  -  aligned with IndiaAI Mission.",
+              bodyHi: "उम्र-अनुकूल AI की बुनियाद, ज़िम्मेदार उपयोग, prompt-craft और नैतिकता  -  IndiaAI Mission के अनुरूप।",
               bg: "var(--teal)",
               fg: "#fff",
             },
@@ -209,11 +209,11 @@ export default function HomePage() {
           को पाटने में मदद करें।
         </h2>
         <p className="lang-en mt-4 text-lg max-w-2xl mx-auto" style={{ color: "rgba(26,34,56,0.7)" }}>
-          Student, teacher, technologist, CSR leader — there&apos;s a seat for
+          Student, teacher, technologist, CSR leader  -  there&apos;s a seat for
           you at this table.
         </p>
         <p className="lang-hi mt-4 text-lg max-w-2xl mx-auto" style={{ color: "rgba(26,34,56,0.7)" }}>
-          विद्यार्थी, शिक्षक, technologist, CSR leader — इस मेज़ पर आपके लिए भी जगह है।
+          विद्यार्थी, शिक्षक, technologist, CSR leader  -  इस मेज़ पर आपके लिए भी जगह है।
         </p>
         <div className="mt-8 flex justify-center gap-3 flex-wrap">
           <Link

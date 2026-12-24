@@ -16,7 +16,7 @@ import {
 
 type Props = {
   articles: Article[];
-  // The default (no-filter) rendered children — the tracks grid, per-track lists, etc.
+  // The default (no-filter) rendered children  -  the tracks grid, per-track lists, etc.
   children: React.ReactNode;
 };
 
@@ -204,10 +204,10 @@ function FilteredList({
           <div className="text-4xl">🔎</div>
           <p className="mt-3 text-base" style={{ color: "rgba(26,34,56,0.8)" }}>
             <span className="lang-en">
-              No lesson matches these filters yet. Try removing one, or come back soon — we add new lessons every few weeks.
+              No lesson matches these filters yet. Try removing one, or come back soon  -  we add new lessons every few weeks.
             </span>
             <span className="lang-hi">
-              इन filter से मेल खाने वाला अभी कोई पाठ नहीं है। एक filter हटाकर देखें, या जल्द आइए — हम हर कुछ हफ़्तों में नए पाठ जोड़ते हैं।
+              इन filter से मेल खाने वाला अभी कोई पाठ नहीं है। एक filter हटाकर देखें, या जल्द आइए  -  हम हर कुछ हफ़्तों में नए पाठ जोड़ते हैं।
             </span>
           </p>
         </div>

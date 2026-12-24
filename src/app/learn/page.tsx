@@ -16,7 +16,7 @@ import LearnFilter from "@/components/LearnFilter";
 export const metadata: Metadata = {
   title: "Learn",
   description:
-    "Free, bilingual (Hindi + English) lessons on digital literacy, AI, and safe online life — for every Bhartiya.",
+    "Free, bilingual (Hindi + English) lessons on digital literacy, AI, and safe online life  -  for every Bhartiya.",
 };
 
 const colorMap = {
@@ -285,7 +285,7 @@ export default function LearnPage() {
         </div>
         <p className="lang-en mt-2 text-sm" style={{ color: "rgba(26,34,56,0.75)" }}>
           Lessons are authored by the Digitarth team with references to NCERT, MeitY, IndiaAI,
-          NPCI, RBI, UNESCO and I4C materials. We welcome subject-matter reviewers — teachers,
+          NPCI, RBI, UNESCO and I4C materials. We welcome subject-matter reviewers  -  teachers,
           cyber-safety trainers, AI practitioners.{" "}
           <Link href="/volunteer" style={{ color: "var(--coral)", textDecoration: "underline" }}>
             Volunteer to review →
@@ -293,8 +293,8 @@ export default function LearnPage() {
         </p>
         <p className="lang-hi mt-2 text-sm" style={{ color: "rgba(26,34,56,0.75)" }}>
           पाठ Digitarth टीम द्वारा NCERT, MeitY, IndiaAI, NPCI, RBI, UNESCO और I4C सामग्री के
-          संदर्भ से लिखे गए हैं। हम विषय-विशेषज्ञ reviewers — शिक्षक, cyber-safety trainer, AI
-          practitioners — का स्वागत करते हैं।{" "}
+          संदर्भ से लिखे गए हैं। हम विषय-विशेषज्ञ reviewers  -  शिक्षक, cyber-safety trainer, AI
+          practitioners  -  का स्वागत करते हैं।{" "}
           <Link href="/volunteer" style={{ color: "var(--coral)", textDecoration: "underline" }}>
             Review के लिए volunteer करें →
           </Link>
@@ -491,7 +491,7 @@ function EducatorsResources() {
       >
         <span className="lang-en">
           <strong>Using these in school?</strong> Everything on this page is free for classroom and
-          community use — attribution to Digitarth Foundation appreciated. If you&apos;d like a workshop,
+          community use  -  attribution to Digitarth Foundation appreciated. If you&apos;d like a workshop,
           write to{" "}
           <a
             href="mailto:info@digitarth.in"
@@ -504,7 +504,7 @@ function EducatorsResources() {
         </span>
         <span className="lang-hi">
           <strong>स्कूल में उपयोग कर रहे हैं?</strong> इस पृष्ठ पर सब कुछ कक्षा और समुदाय के उपयोग
-          के लिए मुफ़्त है — Digitarth Foundation को श्रेय देना सराहनीय है। workshop चाहिए तो
+          के लिए मुफ़्त है  -  Digitarth Foundation को श्रेय देना सराहनीय है। workshop चाहिए तो
           लिखें{" "}
           <a
             href="mailto:info@digitarth.in"

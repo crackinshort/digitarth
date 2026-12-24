@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Stories — real people, real wins",
+  title: "Stories  -  real people, real wins",
   description:
     "Share a true story of a digital safety save, a first AI use, or a classroom success. Submissions help us learn what works across Bharat.",
 };
@@ -21,12 +21,12 @@ const samples: SampleStory[] = [
       hi: "माँ लगभग ₹3 लाख भेजने वाली थीं। 1930 ने रोका।",
     },
     byline: {
-      en: "— Illustrative sample. Real stories from readers will appear here with consent.",
-      hi: "— उदाहरण-मात्र। पाठकों की असली कहानियाँ उनकी अनुमति से यहाँ छपेंगी।",
+      en: " -  Illustrative sample. Real stories from readers will appear here with consent.",
+      hi: " -  उदाहरण-मात्र। पाठकों की असली कहानियाँ उनकी अनुमति से यहाँ छपेंगी।",
     },
     body: {
-      en: "My 64-year-old mother in Gorakhpur got a WhatsApp video call from a man in CBI uniform, saying a courier in her name had drugs in it and she had to transfer ₹3 lakh to a 'safe RBI account' in 30 minutes or face arrest. She was shaking when she called me. I told her three things: close the bank app, hang up on them, and we'll call 1930 together. We did. The I4C operator was calm and clear. The cheating money was never sent. My mother now says the one thing she tells every neighbour is: 'Any video call about police — pehle apne beta ko phone karo.'",
-      hi: "गोरखपुर में मेरी 64 साल की माँ को WhatsApp पर एक CBI वर्दी वाले का video call आया — उनके नाम का courier drug के साथ पकड़ा गया है, 30 मिनट में ₹3 लाख 'सुरक्षित RBI खाते' में भेजो या गिरफ़्तारी। उन्होंने काँपते हाथों से मुझे call किया। मैंने तीन बातें कहीं: bank app बंद करो, call काटो, और हम साथ 1930 पर call करेंगे। हमने किया। I4C operator शांत और स्पष्ट था। धोखे का पैसा कभी नहीं गया। माँ अब हर पड़ोसी को एक ही बात कहती हैं: 'पुलिस वाला कोई भी video call आए — पहले अपने बेटे को phone करो।'",
+      en: "My 64-year-old mother in Gorakhpur got a WhatsApp video call from a man in CBI uniform, saying a courier in her name had drugs in it and she had to transfer ₹3 lakh to a 'safe RBI account' in 30 minutes or face arrest. She was shaking when she called me. I told her three things: close the bank app, hang up on them, and we'll call 1930 together. We did. The I4C operator was calm and clear. The cheating money was never sent. My mother now says the one thing she tells every neighbour is: 'Any video call about police  -  pehle apne beta ko phone karo.'",
+      hi: "गोरखपुर में मेरी 64 साल की माँ को WhatsApp पर एक CBI वर्दी वाले का video call आया  -  उनके नाम का courier drug के साथ पकड़ा गया है, 30 मिनट में ₹3 लाख 'सुरक्षित RBI खाते' में भेजो या गिरफ़्तारी। उन्होंने काँपते हाथों से मुझे call किया। मैंने तीन बातें कहीं: bank app बंद करो, call काटो, और हम साथ 1930 पर call करेंगे। हमने किया। I4C operator शांत और स्पष्ट था। धोखे का पैसा कभी नहीं गया। माँ अब हर पड़ोसी को एक ही बात कहती हैं: 'पुलिस वाला कोई भी video call आए  -  पहले अपने बेटे को phone करो।'",
     },
     takeaway: {
       en: "Teach ONE older person in your family: any video call from 'police' = hang up and call 1930.",
@@ -39,16 +39,16 @@ const samples: SampleStory[] = [
       hi: "एक Class 8 शिक्षिका ने एक AI prompt से हफ़्ते के 6 घंटे बचाए।",
     },
     byline: {
-      en: "— Illustrative sample. Real stories from readers will appear here with consent.",
-      hi: "— उदाहरण-मात्र। पाठकों की असली कहानियाँ उनकी अनुमति से यहाँ छपेंगी।",
+      en: " -  Illustrative sample. Real stories from readers will appear here with consent.",
+      hi: " -  उदाहरण-मात्र। पाठकों की असली कहानियाँ उनकी अनुमति से यहाँ छपेंगी।",
     },
     body: {
       en: "I teach Class 8 Science at a school in Jaipur. Making three difficulty-levels of worksheets for every chapter used to take me my entire Saturday. I tried the R-T-C-F prompt from the Digitarth lesson: 'Act as a CBSE Class 7 Science teacher…' and asked for three versions of a worksheet on the chapter I was teaching. The first version was mediocre. I added 'use real Jaipur examples, keep answers in both English and simple Hindi', and the second version was good. I now spend 45 minutes on worksheets instead of 6 hours. I use the time to actually sit with my weakest five students.",
-      hi: "मैं जयपुर के एक स्कूल में Class 8 Science पढ़ाती हूँ। हर chapter की तीन level की worksheet बनाने में मेरा पूरा शनिवार जाता था। मैंने Digitarth पाठ का R-T-C-F prompt आज़माया: 'Act as a CBSE Class 7 Science teacher…' और chapter पर तीन version माँगे। पहला ठीक-ठाक था। मैंने जोड़ा 'जयपुर के असली उदाहरण use करो, जवाब simple हिन्दी और English दोनों में रखो' — दूसरा version अच्छा था। अब worksheet पर 6 घंटे की जगह 45 मिनट लगते हैं। बचा समय मैं अपने 5 सबसे कमज़ोर छात्रों के साथ बिताती हूँ।",
+      hi: "मैं जयपुर के एक स्कूल में Class 8 Science पढ़ाती हूँ। हर chapter की तीन level की worksheet बनाने में मेरा पूरा शनिवार जाता था। मैंने Digitarth पाठ का R-T-C-F prompt आज़माया: 'Act as a CBSE Class 7 Science teacher…' और chapter पर तीन version माँगे। पहला ठीक-ठाक था। मैंने जोड़ा 'जयपुर के असली उदाहरण use करो, जवाब simple हिन्दी और English दोनों में रखो'  -  दूसरा version अच्छा था। अब worksheet पर 6 घंटे की जगह 45 मिनट लगते हैं। बचा समय मैं अपने 5 सबसे कमज़ोर छात्रों के साथ बिताती हूँ।",
     },
     takeaway: {
-      en: "Good AI use starts with clear context. Add 'use local examples' to any prompt — the answer gets 10x more useful.",
-      hi: "AI का अच्छा उपयोग साफ़ context से शुरू होता है। किसी भी prompt में 'local उदाहरण use करो' जोड़ें — जवाब 10 गुना बेहतर होगा।",
+      en: "Good AI use starts with clear context. Add 'use local examples' to any prompt  -  the answer gets 10x more useful.",
+      hi: "AI का अच्छा उपयोग साफ़ context से शुरू होता है। किसी भी prompt में 'local उदाहरण use करो' जोड़ें  -  जवाब 10 गुना बेहतर होगा।",
     },
   },
 ];
@@ -104,14 +104,14 @@ export default function StoriesPage() {
           <Link href="/contact" className="underline" style={{ color: "var(--teal-700)" }}>
             use the contact form
           </Link>
-          . Keep it short — 4 to 8 sentences is perfect. Include:
+          . Keep it short  -  4 to 8 sentences is perfect. Include:
         </p>
         <p className="lang-hi mt-3 text-sm" style={{ color: "rgba(26,34,56,0.85)" }}>
           <strong>stories@digitarth.in</strong> पर email करें या{" "}
           <Link href="/contact" className="underline" style={{ color: "var(--teal-700)" }}>
             contact form भरें
           </Link>
-          । कहानी छोटी रखें — 4 से 8 वाक्य सबसे अच्छे हैं। इनमें शामिल करें:
+          । कहानी छोटी रखें  -  4 से 8 वाक्य सबसे अच्छे हैं। इनमें शामिल करें:
         </p>
 
         <ul
@@ -120,49 +120,49 @@ export default function StoriesPage() {
         >
           <li>
             <span className="lang-en">
-              <strong>What happened</strong> — the one situation (UPI save, AI
+              <strong>What happened</strong>  -  the one situation (UPI save, AI
               help, classroom moment).
             </span>
             <span className="lang-hi">
-              <strong>क्या हुआ</strong> — एक घटना (UPI बचाव, AI की मदद,
+              <strong>क्या हुआ</strong>  -  एक घटना (UPI बचाव, AI की मदद,
               कक्षा का पल)।
             </span>
           </li>
           <li>
             <span className="lang-en">
-              <strong>What you did</strong> — the one or two steps that worked.
+              <strong>What you did</strong>  -  the one or two steps that worked.
             </span>
             <span className="lang-hi">
-              <strong>आपने क्या किया</strong> — वो एक-दो कदम जो काम आए।
+              <strong>आपने क्या किया</strong>  -  वो एक-दो कदम जो काम आए।
             </span>
           </li>
           <li>
             <span className="lang-en">
-              <strong>What changed</strong> — the result in one line.
+              <strong>What changed</strong>  -  the result in one line.
             </span>
             <span className="lang-hi">
-              <strong>क्या बदला</strong> — एक पंक्ति में परिणाम।
+              <strong>क्या बदला</strong>  -  एक पंक्ति में परिणाम।
             </span>
           </li>
           <li>
             <span className="lang-en">
-              <strong>How you want to be credited</strong> — full name /
+              <strong>How you want to be credited</strong>  -  full name /
               first-name only / anonymous. We will never publish your contact
               details.
             </span>
             <span className="lang-hi">
-              <strong>credit कैसे चाहिए</strong> — पूरा नाम / केवल पहला नाम /
+              <strong>credit कैसे चाहिए</strong>  -  पूरा नाम / केवल पहला नाम /
               anonymous। आपका संपर्क विवरण हम कभी नहीं छापेंगे।
             </span>
           </li>
           <li>
             <span className="lang-en">
-              <strong>Permission</strong> — a one-line &quot;I give Digitarth
+              <strong>Permission</strong>  -  a one-line &quot;I give Digitarth
               Foundation permission to publish this story on digitarth.in and
               its social channels.&quot;
             </span>
             <span className="lang-hi">
-              <strong>अनुमति</strong> — एक पंक्ति &quot;मैं Digitarth
+              <strong>अनुमति</strong>  -  एक पंक्ति &quot;मैं Digitarth
               Foundation को यह कहानी digitarth.in और उसके सामाजिक चैनलों पर
               प्रकाशित करने की अनुमति देता/देती हूँ।&quot;
             </span>
@@ -214,11 +214,11 @@ export default function StoriesPage() {
           </li>
           <li>
             <span className="lang-en">
-              We edit for length and clarity — never for drama. The edited
+              We edit for length and clarity  -  never for drama. The edited
               version is sent back to you for approval before it goes live.
             </span>
             <span className="lang-hi">
-              हम केवल लंबाई और स्पष्टता के लिए edit करते हैं — नाटकीयता के लिए
+              हम केवल लंबाई और स्पष्टता के लिए edit करते हैं  -  नाटकीयता के लिए
               कभी नहीं। edited version प्रकाशन से पहले आपकी स्वीकृति के लिए भेजा
               जाता है।
             </span>
@@ -245,11 +245,11 @@ export default function StoriesPage() {
           </li>
           <li>
             <span className="lang-en">
-              You can ask us to take the story down any time — no reason needed.
+              You can ask us to take the story down any time  -  no reason needed.
               Write to <strong>info@digitarth.in</strong>.
             </span>
             <span className="lang-hi">
-              आप कभी भी कहानी हटाने का अनुरोध कर सकते हैं — कोई कारण ज़रूरी नहीं।
+              आप कभी भी कहानी हटाने का अनुरोध कर सकते हैं  -  कोई कारण ज़रूरी नहीं।
               लिखें <strong>info@digitarth.in</strong>।
             </span>
           </li>
@@ -266,8 +266,8 @@ export default function StoriesPage() {
           className="mt-3 inline-block rounded-full px-3 py-1 text-xs font-semibold"
           style={{ background: "rgba(244,201,93,0.14)", color: "#8a6a10" }}
         >
-          <span className="lang-en">Illustrative samples — not real people yet</span>
-          <span className="lang-hi">उदाहरण मात्र — अभी असली लोग नहीं</span>
+          <span className="lang-en">Illustrative samples  -  not real people yet</span>
+          <span className="lang-hi">उदाहरण मात्र  -  अभी असली लोग नहीं</span>
         </p>
 
         <div className="mt-6 space-y-8">

@@ -114,7 +114,7 @@ export default async function WorksheetPage({
         >
           <li>All four sections are compulsory. Marks allotted appear in each section header.</li>
           <li>Materials permitted: {w.materials.join(" ")}</li>
-          <li>For MCQs, darken the bubble next to the single best answer. For short answers, write 2–3 lines each in the space provided.</li>
+          <li>For MCQs, darken the bubble next to the single best answer. For short answers, write 2 - 3 lines each in the space provided.</li>
           <li>
             Based on lesson:{" "}
             <Link href={`/learn/${w.lessonSlug}`} className="underline">
@@ -166,7 +166,7 @@ export default async function WorksheetPage({
       {/* Section 1: Fill in the blanks */}
       <section className="mt-10 print-keep">
         <h3 className="ws-section text-xl font-bold" style={{ color: "var(--ink)" }}>
-          <span>Section A — Fill in the blanks</span>
+          <span>Section A  -  Fill in the blanks</span>
           <span className="marks">{w.blanks.length} × 1 = {w.blanks.length} marks</span>
         </h3>
         <p className="ws-section-hi text-sm" style={{ color: "rgba(26,34,56,0.65)" }}>
@@ -182,7 +182,7 @@ export default async function WorksheetPage({
       {/* Section 2: MCQ (with OMR-style bubbles on print) */}
       <section className="mt-10 print-keep">
         <h3 className="ws-section text-xl font-bold" style={{ color: "var(--ink)" }}>
-          <span>Section B — Choose the correct answer</span>
+          <span>Section B  -  Choose the correct answer</span>
           <span className="marks">{w.mcq.length} × 1 = {w.mcq.length} marks</span>
         </h3>
         <p className="ws-section-hi text-sm" style={{ color: "rgba(26,34,56,0.65)" }}>
@@ -217,7 +217,7 @@ export default async function WorksheetPage({
       {/* Section 3: Short answer */}
       <section className="mt-10 print-keep">
         <h3 className="ws-section text-xl font-bold" style={{ color: "var(--ink)" }}>
-          <span>Section C — Short answer</span>
+          <span>Section C  -  Short answer</span>
           <span className="marks">{w.short.length} × 2 = {w.short.length * 2} marks</span>
         </h3>
         <p className="ws-section-hi text-sm" style={{ color: "rgba(26,34,56,0.65)" }}>
@@ -250,7 +250,7 @@ export default async function WorksheetPage({
       {/* Section 4: Discussion */}
       <section className="mt-10 print-keep">
         <h3 className="ws-section text-xl font-bold" style={{ color: "var(--ink)" }}>
-          <span>Section D — Pair discussion</span>
+          <span>Section D  -  Pair discussion</span>
           <span className="marks">1 × 6 = 6 marks</span>
         </h3>
         <p className="ws-section-hi text-sm" style={{ color: "rgba(26,34,56,0.65)" }}>
@@ -264,7 +264,7 @@ export default async function WorksheetPage({
         </p>
       </section>
 
-      {/* Divider before teacher-only key — hard page break on print */}
+      {/* Divider before teacher-only key  -  hard page break on print */}
       <div
         className="mt-16 py-2 text-center text-xs font-bold uppercase tracking-widest print-page-break"
         style={{
@@ -273,13 +273,13 @@ export default async function WorksheetPage({
           borderBottom: "2px dashed rgba(26,34,56,0.25)",
         }}
       >
-        ✂️ Teacher&apos;s answer key — शिक्षक की उत्तर कुंजी ✂️
+        ✂️ Teacher&apos;s answer key  -  शिक्षक की उत्तर कुंजी ✂️
       </div>
 
       {/* Answer key */}
       <section className="mt-6 print-keep">
         <h3 className="ws-section text-lg font-bold" style={{ color: "var(--ink)" }}>
-          <span>Section A — Answer key</span>
+          <span>Section A  -  Answer key</span>
           <span className="marks">{w.blanks.length} marks</span>
         </h3>
         <ol
@@ -294,7 +294,7 @@ export default async function WorksheetPage({
         </ol>
 
         <h3 className="ws-section mt-6 text-lg font-bold" style={{ color: "var(--ink)" }}>
-          <span>Section B — Answer key</span>
+          <span>Section B  -  Answer key</span>
           <span className="marks">{w.mcq.length} marks</span>
         </h3>
         <ol
@@ -311,7 +311,7 @@ export default async function WorksheetPage({
         </ol>
 
         <h3 className="ws-section mt-6 text-lg font-bold" style={{ color: "var(--ink)" }}>
-          <span>Section C — Model answers</span>
+          <span>Section C  -  Model answers</span>
           <span className="marks">{w.short.length * 2} marks</span>
         </h3>
         <ol
@@ -329,7 +329,7 @@ export default async function WorksheetPage({
         </ol>
 
         <h3 className="ws-section mt-6 text-lg font-bold" style={{ color: "var(--ink)" }}>
-          <span>Section D — Scoring rubric</span>
+          <span>Section D  -  Scoring rubric</span>
           <span className="marks">6 marks</span>
         </h3>
         <p className="mt-2 text-sm" style={{ color: "rgba(26,34,56,0.85)" }}>

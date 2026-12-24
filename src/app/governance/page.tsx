@@ -24,13 +24,13 @@ export default function GovernancePage() {
       <p className="lang-en mt-6 text-slate-700">
         Digitarth Foundation is a Section 8 non-profit company incorporated under
         the Companies Act, 2013 and is governed by its Board of Directors.
-        Transparency is one of our founding values — this page will grow as
+        Transparency is one of our founding values  -  this page will grow as
         statutory reports and audited financials become available.
       </p>
       <p className="lang-hi mt-6 text-slate-700">
         Digitarth Foundation एक Section 8 non-profit कंपनी है, जो Companies
         Act, 2013 के अंतर्गत पंजीकृत है और Board of Directors द्वारा संचालित है।
-        पारदर्शिता हमारे संस्थापक मूल्यों में से एक है — यह पृष्ठ आगे
+        पारदर्शिता हमारे संस्थापक मूल्यों में से एक है  -  यह पृष्ठ आगे
         statutory reports और audited financials के साथ विस्तार पाएगा।
       </p>
 
@@ -94,12 +94,12 @@ export default function GovernancePage() {
       <p className="lang-en mt-3 text-slate-700">
         As we were incorporated in December 2026, our first annual report and
         audited financial statements will be published after the close of our
-        first financial year (FY 2027–28). These will be shared openly on this
+        first financial year (FY 2027 - 28). These will be shared openly on this
         page, along with the Form ADT-1 auditor appointment details.
       </p>
       <p className="lang-hi mt-3 text-slate-700">
         चूँकि हमारा पंजीकरण दिसंबर 2026 में हुआ, हमारी पहली वार्षिक रिपोर्ट और
-        audited financial statements हमारे पहले वित्तीय वर्ष (FY 2027–28) की
+        audited financial statements हमारे पहले वित्तीय वर्ष (FY 2027 - 28) की
         समाप्ति के बाद प्रकाशित किए जाएँगे। ये Form ADT-1 auditor नियुक्ति
         विवरण के साथ यहीं खुले रूप से साझा किए जाएँगे।
       </p>
@@ -135,11 +135,11 @@ export default function GovernancePage() {
         </li>
         <li>
           <span className="lang-en">
-            Data Protection Policy (DPDP Act, 2023) — see also our{" "}
+            Data Protection Policy (DPDP Act, 2023)  -  see also our{" "}
             <Link href="/legal/privacy" className="underline" style={{ color: "var(--teal-700)" }}>Privacy page</Link>
           </span>
           <span className="lang-hi">
-            Data Protection Policy (DPDP Act, 2023) — हमारा{" "}
+            Data Protection Policy (DPDP Act, 2023)  -  हमारा{" "}
             <Link href="/legal/privacy" className="underline" style={{ color: "var(--teal-700)" }}>Privacy पृष्ठ</Link>{" "}
             भी देखें
           </span>

@@ -1,6 +1,6 @@
 type Props = { className?: string; variant?: "A" | "B" | "C" };
 
-/** A: Wordmark only — "digitarth." with coral dot */
+/** A: Wordmark only  -  "digitarth." with coral dot */
 export function WordmarkOnly({ className }: { className?: string }) {
   return (
     <span className={`font-semibold text-xl tracking-tight ${className ?? ""}`}>
@@ -33,7 +33,7 @@ export function DevanagariLockup({ className }: { className?: string }) {
   );
 }
 
-/** C: Abstract diya — a flame on a dot, in coral + teal */
+/** C: Abstract diya  -  a flame on a dot, in coral + teal */
 export function DiyaMark({ className }: { className?: string }) {
   return (
     <span className={`inline-flex items-center gap-2 ${className ?? ""}`}>

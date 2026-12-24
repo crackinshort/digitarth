@@ -20,7 +20,7 @@ export default function AboutPage() {
       </p>
       <p className="lang-hi mt-4 text-lg text-slate-700">
         Digitarth Foundation एक गैर-लाभकारी कंपनी है, जो Companies Act, 2013 की
-        धारा 8 के अंतर्गत पंजीकृत है। हमारा एकमात्र उद्देश्य है — शिक्षा, कौशल
+        धारा 8 के अंतर्गत पंजीकृत है। हमारा एकमात्र उद्देश्य है  -  शिक्षा, कौशल
         विकास और सामाजिक कल्याण को बढ़ावा देना। हम भारत के digital और AI अंतर को
         समुदाय-आधारित कार्यक्रमों से पाटने पर ध्यान केंद्रित करते हैं।
       </p>
@@ -35,19 +35,19 @@ export default function AboutPage() {
         reshapes work, money, learning and even the scams at our doorstep, the
         gap between people who understand these tools and people who don&apos;t
         is becoming one of India&apos;s defining divides. We&apos;re starting
-        with what is immediately useful — safe UPI habits, spotting AI-driven
-        scams, understanding what AI actually is — in plain Hindi and English,
+        with what is immediately useful  -  safe UPI habits, spotting AI-driven
+        scams, understanding what AI actually is  -  in plain Hindi and English,
         free for anyone, with a bias for the villages, seniors and schools that
         are usually last in line for new technology.
       </p>
       <p className="lang-hi mt-3 text-slate-700">
         Digitarth Foundation को 8 दिसंबर 2026 को Section 8 non-profit कंपनी के
-        रूप में पंजीकृत किया गया। हम एक साझा चिंता पर एक साथ आए — जैसे AI काम,
+        रूप में पंजीकृत किया गया। हम एक साझा चिंता पर एक साथ आए  -  जैसे AI काम,
         पैसा, पढ़ाई और यहाँ तक कि हमारे दरवाज़े तक पहुँचते scams को बदल रहा है,
         इन tools को समझने वालों और न समझने वालों के बीच की खाई भारत की सबसे बड़ी
         खाइयों में से एक बनती जा रही है। हम वहीं से शुरू कर रहे हैं जो तुरंत काम
-        आए — सुरक्षित UPI आदतें, AI-आधारित scams पहचानना, और AI वास्तव में क्या
-        है — सरल हिंदी और अंग्रेज़ी में, सभी के लिए मुफ़्त, और विशेष ध्यान उन
+        आए  -  सुरक्षित UPI आदतें, AI-आधारित scams पहचानना, और AI वास्तव में क्या
+        है  -  सरल हिंदी और अंग्रेज़ी में, सभी के लिए मुफ़्त, और विशेष ध्यान उन
         गाँवों, बुज़ुर्गों और स्कूलों पर जो नई technology में हमेशा आख़िर में
         आते हैं।
       </p>
@@ -79,8 +79,8 @@ export default function AboutPage() {
           {
             tEn: "Partnership",
             tHi: "साझेदारी",
-            dEn: "We build with — not for — governments, schools and SHGs.",
-            dHi: "हम सरकारों, स्कूलों और SHGs के साथ मिलकर बनाते हैं — उनके लिए नहीं।",
+            dEn: "We build with  -  not for  -  governments, schools and SHGs.",
+            dHi: "हम सरकारों, स्कूलों और SHGs के साथ मिलकर बनाते हैं  -  उनके लिए नहीं।",
           },
         ].map((v) => (
           <li key={v.tEn} className="rounded-lg border border-slate-200 p-5">
@@ -113,11 +113,11 @@ export default function AboutPage() {
       <ul className="mt-3 list-disc list-inside text-slate-700 space-y-1">
         <li>
           <span className="lang-en">
-            Incorporated under Section 8, Companies Act, 2013 —{" "}
+            Incorporated under Section 8, Companies Act, 2013  - {" "}
             <strong>CIN U85499DC2026NPL477202</strong> (8 December 2026, ROC Delhi)
           </span>
           <span className="lang-hi">
-            Section 8, Companies Act, 2013 के अंतर्गत पंजीकृत —{" "}
+            Section 8, Companies Act, 2013 के अंतर्गत पंजीकृत  - {" "}
             <strong>CIN U85499DC2026NPL477202</strong> (8 दिसंबर 2026, ROC दिल्ली)
           </span>
         </li>
@@ -126,26 +126,26 @@ export default function AboutPage() {
         </li>
         <li>
           <span className="lang-en">
-            Registration u/s 12A &amp; 80G (Income Tax Act) — applying
+            Registration u/s 12A &amp; 80G (Income Tax Act)  -  applying
           </span>
           <span className="lang-hi">
-            12A एवं 80G (Income Tax Act) पंजीकरण — आवेदन प्रक्रियाधीन
+            12A एवं 80G (Income Tax Act) पंजीकरण  -  आवेदन प्रक्रियाधीन
           </span>
         </li>
         <li>
           <span className="lang-en">
-            CSR-1 registration with MCA for receiving CSR funds — to apply after 12A/80G
+            CSR-1 registration with MCA for receiving CSR funds  -  to apply after 12A/80G
           </span>
           <span className="lang-hi">
-            MCA के साथ CSR-1 पंजीकरण (CSR निधि प्राप्त करने हेतु) — 12A/80G के बाद आवेदन
+            MCA के साथ CSR-1 पंजीकरण (CSR निधि प्राप्त करने हेतु)  -  12A/80G के बाद आवेदन
           </span>
         </li>
         <li>
           <span className="lang-en">
-            NITI Aayog Darpan ID (grant eligibility) — <strong>DL/2026/1300101</strong>
+            NITI Aayog Darpan ID (grant eligibility)  -  <strong>DL/2026/1300101</strong>
           </span>
           <span className="lang-hi">
-            NITI Aayog Darpan ID (grant पात्रता हेतु) — <strong>DL/2026/1300101</strong>
+            NITI Aayog Darpan ID (grant पात्रता हेतु)  -  <strong>DL/2026/1300101</strong>
           </span>
         </li>
         <li>
@@ -162,18 +162,18 @@ export default function AboutPage() {
         </li>
         <li>
           <span className="lang-en">
-            POSH Act, 2013 — Internal Complaints Committee to be constituted on team induction
+            POSH Act, 2013  -  Internal Complaints Committee to be constituted on team induction
           </span>
           <span className="lang-hi">
-            POSH Act, 2013 — team नियुक्ति के समय Internal Complaints Committee का गठन
+            POSH Act, 2013  -  team नियुक्ति के समय Internal Complaints Committee का गठन
           </span>
         </li>
         <li>
           <span className="lang-en">
-            DPDP Act, 2023 — Data Protection Officer designated (dpo@digitarth.in)
+            DPDP Act, 2023  -  Data Protection Officer designated (dpo@digitarth.in)
           </span>
           <span className="lang-hi">
-            DPDP Act, 2023 — Data Protection Officer नामांकित (dpo@digitarth.in)
+            DPDP Act, 2023  -  Data Protection Officer नामांकित (dpo@digitarth.in)
           </span>
         </li>
       </ul>
@@ -191,17 +191,17 @@ export default function AboutPage() {
       <ul className="mt-3 list-disc list-inside text-slate-700 space-y-1">
         <li>
           <strong>Mr. Mohit Thakur</strong>
-          <span className="lang-en"> — Founding Director</span>
-          <span className="lang-hi"> — संस्थापक Director</span>
+          <span className="lang-en">  -  Founding Director</span>
+          <span className="lang-hi">  -  संस्थापक Director</span>
         </li>
         <li>
           <strong>Ms. Pushpa Devi</strong>
-          <span className="lang-en"> — Founding Director</span>
-          <span className="lang-hi"> — संस्थापक Director</span>
+          <span className="lang-en">  -  Founding Director</span>
+          <span className="lang-hi">  -  संस्थापक Director</span>
         </li>
       </ul>
       <p className="lang-en mt-4 text-sm text-slate-600">
-        <strong>Company Secretary &amp; Grievance Officer:</strong> CS Charu Goel —{" "}
+        <strong>Company Secretary &amp; Grievance Officer:</strong> CS Charu Goel  - {" "}
         <a
           href="mailto:grievance@digitarth.in"
           className="underline"
@@ -211,7 +211,7 @@ export default function AboutPage() {
         </a>
       </p>
       <p className="lang-hi mt-4 text-sm text-slate-600">
-        <strong>Company Secretary एवं Grievance Officer:</strong> CS Charu Goel —{" "}
+        <strong>Company Secretary एवं Grievance Officer:</strong> CS Charu Goel  - {" "}
         <a
           href="mailto:grievance@digitarth.in"
           className="underline"

@@ -51,8 +51,8 @@ export default function ContactPage() {
               <span className="lang-hi">पंजीकृत कार्यालय</span>
             </div>
             <div className="mt-1 text-sm" style={{ color: "rgba(26,34,56,0.85)" }}>
-              <span className="lang-en">Shahdara, Delhi – 110032</span>
-              <span className="lang-hi">शाहदरा, दिल्ली – 110032</span>
+              <span className="lang-en">Shahdara, Delhi  -  110032</span>
+              <span className="lang-hi">शाहदरा, दिल्ली  -  110032</span>
             </div>
           </div>
         </div>

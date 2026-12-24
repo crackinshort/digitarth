@@ -58,7 +58,7 @@ export default function SiteHeader() {
       }}
     >
       <div className="mx-auto max-w-6xl px-4 h-16 flex items-center justify-between">
-        <Link href="/" aria-label="Digitarth Foundation — home">
+        <Link href="/" aria-label="Digitarth Foundation  -  home">
           <Logo variant="A" />
         </Link>
 

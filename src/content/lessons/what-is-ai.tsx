@@ -173,8 +173,8 @@ export default function WhatIsAiLesson() {
   return (
     <div>
       <Lede
-        en="You already use AI every day — in Google Maps, on YouTube, inside Paytm's fraud alerts, in WhatsApp's auto-translate. You don't need a computer science degree to understand it. This 5-minute lesson explains what AI really is, what it can and can't do, and the three biggest myths that get people into trouble."
-        hi="आप रोज़ AI का इस्तेमाल पहले से करते हैं — Google Maps में, YouTube पर, Paytm के fraud alerts में, WhatsApp के auto-translate में। इसे समझने के लिए कोई डिग्री नहीं चाहिए। यह 5 मिनट का पाठ बताता है AI असल में क्या है, क्या कर सकता है, क्या नहीं, और तीन सबसे बड़े मिथक जो लोगों को मुश्किल में डालते हैं।"
+        en="You already use AI every day  -  in Google Maps, on YouTube, inside Paytm's fraud alerts, in WhatsApp's auto-translate. You don't need a computer science degree to understand it. This 5-minute lesson explains what AI really is, what it can and can't do, and the three biggest myths that get people into trouble."
+        hi="आप रोज़ AI का इस्तेमाल पहले से करते हैं  -  Google Maps में, YouTube पर, Paytm के fraud alerts में, WhatsApp के auto-translate में। इसे समझने के लिए कोई डिग्री नहीं चाहिए। यह 5 मिनट का पाठ बताता है AI असल में क्या है, क्या कर सकता है, क्या नहीं, और तीन सबसे बड़े मिथक जो लोगों को मुश्किल में डालते हैं।"
       />
 
       <Callout
@@ -214,8 +214,8 @@ export default function WhatIsAiLesson() {
         icon="🎯"
         title="1. Recommendation AI"
         titleHi="सुझाव देने वाली AI"
-        body="Watches what you tap, like, or watch — then shows you more of the same. It doesn't 'know' you; it just notices what people like you clicked next."
-        bodyHi="देखती है आप क्या tap करते हैं, like करते हैं, क्या देखते हैं — फिर वैसा ही और दिखाती है। यह आपको 'जानती' नहीं; बस देखती है कि आप जैसे लोगों ने अगला क्या click किया।"
+        body="Watches what you tap, like, or watch  -  then shows you more of the same. It doesn't 'know' you; it just notices what people like you clicked next."
+        bodyHi="देखती है आप क्या tap करते हैं, like करते हैं, क्या देखते हैं  -  फिर वैसा ही और दिखाती है। यह आपको 'जानती' नहीं; बस देखती है कि आप जैसे लोगों ने अगला क्या click किया।"
         example="YouTube's 'Up next', Instagram Reels, Amazon's 'customers also bought', Hotstar's cricket highlights."
         exampleHi="YouTube का 'Up next', Instagram Reels, Amazon का 'customers also bought', Hotstar की cricket highlights।"
       />
@@ -225,7 +225,7 @@ export default function WhatIsAiLesson() {
         title="2. Recognition AI"
         titleHi="पहचानने वाली AI"
         body="Looks at a picture, video, voice, or text and identifies what's in it. Trained on millions of labelled examples like 'this is a dog', 'this is a traffic jam', 'this is Hindi'."
-        bodyHi="एक तस्वीर, video, आवाज़ या text देखकर बताती है उसमें क्या है। लाखों labelled उदाहरणों पर trained — जैसे 'यह कुत्ता है', 'यह traffic jam है', 'यह हिन्दी है'।"
+        bodyHi="एक तस्वीर, video, आवाज़ या text देखकर बताती है उसमें क्या है। लाखों labelled उदाहरणों पर trained  -  जैसे 'यह कुत्ता है', 'यह traffic jam है', 'यह हिन्दी है'।"
         example="Google Maps red-line traffic, Google Photos face grouping, UPI app fraud alerts, Aadhaar face match, WhatsApp language detection."
         exampleHi="Google Maps की लाल traffic line, Google Photos में चेहरा पहचानना, UPI app के fraud alerts, Aadhaar का face match, WhatsApp का भाषा पहचानना।"
       />
@@ -234,10 +234,10 @@ export default function WhatIsAiLesson() {
         icon="✍️"
         title="3. Generative AI"
         titleHi="बनाने वाली AI"
-        body="Doesn't just recognise — it creates. New text, new images, new voices, new code. Trained on huge amounts of text and pictures from the internet, it predicts the next word (or pixel) that makes sense."
-        bodyHi="सिर्फ़ पहचानती नहीं — बनाती है। नया text, नई तस्वीरें, नई आवाज़ें, नया code। internet के बहुत सारे text और तस्वीरों पर trained, यह अगला सही word (या pixel) अंदाज़ा लगाती है।"
-        example="ChatGPT, Claude, Gemini, Meta AI in WhatsApp, Microsoft Copilot in Office. If it writes, draws or talks back — it's generative AI."
-        exampleHi="ChatGPT, Claude, Gemini, WhatsApp में Meta AI, Office में Microsoft Copilot। जो लिखे, बनाए या जवाब बोले — वो generative AI है।"
+        body="Doesn't just recognise  -  it creates. New text, new images, new voices, new code. Trained on huge amounts of text and pictures from the internet, it predicts the next word (or pixel) that makes sense."
+        bodyHi="सिर्फ़ पहचानती नहीं  -  बनाती है। नया text, नई तस्वीरें, नई आवाज़ें, नया code। internet के बहुत सारे text और तस्वीरों पर trained, यह अगला सही word (या pixel) अंदाज़ा लगाती है।"
+        example="ChatGPT, Claude, Gemini, Meta AI in WhatsApp, Microsoft Copilot in Office. If it writes, draws or talks back  -  it's generative AI."
+        exampleHi="ChatGPT, Claude, Gemini, WhatsApp में Meta AI, Office में Microsoft Copilot। जो लिखे, बनाए या जवाब बोले  -  वो generative AI है।"
       />
 
       <H2
@@ -248,27 +248,27 @@ export default function WhatIsAiLesson() {
       <MythFact
         myth="AI knows me personally and understands what I mean."
         mythHi="AI मुझे personally जानती है और मेरा मतलब समझती है।"
-        fact="AI predicts what word usually comes next in sentences like yours. It has no memory of you between chats unless you turn 'memory' on. It doesn't understand — it pattern-matches."
-        factHi="AI अंदाज़ा लगाती है कि आपके जैसे वाक्यों में अगला word आमतौर पर क्या आता है। नई chat में आपकी कोई याद नहीं होती, जब तक 'memory' on न हो। यह समझती नहीं — pattern मिलाती है।"
+        fact="AI predicts what word usually comes next in sentences like yours. It has no memory of you between chats unless you turn 'memory' on. It doesn't understand  -  it pattern-matches."
+        factHi="AI अंदाज़ा लगाती है कि आपके जैसे वाक्यों में अगला word आमतौर पर क्या आता है। नई chat में आपकी कोई याद नहीं होती, जब तक 'memory' on न हो। यह समझती नहीं  -  pattern मिलाती है।"
       />
 
       <MythFact
         myth="If AI said it, it must be true."
         mythHi="अगर AI ने कहा है, तो सच ही होगा।"
-        fact="AI confidently invents facts, dates, laws, judgements, and quotes. This is called 'hallucination'. For anything that matters — medical, legal, financial, news — verify from an official source."
-        factHi="AI पूरे आत्मविश्वास से झूठे तथ्य, तारीख़ें, क़ानून, फैसले और quotes बना देती है। इसे 'hallucination' कहते हैं। कोई भी ज़रूरी बात — medical, legal, financial, news — आधिकारिक स्रोत से verify करें।"
+        fact="AI confidently invents facts, dates, laws, judgements, and quotes. This is called 'hallucination'. For anything that matters  -  medical, legal, financial, news  -  verify from an official source."
+        factHi="AI पूरे आत्मविश्वास से झूठे तथ्य, तारीख़ें, क़ानून, फैसले और quotes बना देती है। इसे 'hallucination' कहते हैं। कोई भी ज़रूरी बात  -  medical, legal, financial, news  -  आधिकारिक स्रोत से verify करें।"
       />
 
       <MythFact
         myth="AI will take all our jobs tomorrow."
         mythHi="AI कल ही सारी नौकरियाँ ले लेगी।"
-        fact="AI is a tool, not a replacement — the same way Excel didn't end accountants, and calculators didn't end teachers. The person who learns to use AI well will out-perform the person who refuses to touch it."
-        factHi="AI एक tool है, replacement नहीं — जैसे Excel ने accountants को नहीं हटाया, calculator ने teachers को नहीं। जो AI अच्छे से इस्तेमाल करना सीखेगा, वह इसे न छूने वाले से आगे निकलेगा।"
+        fact="AI is a tool, not a replacement  -  the same way Excel didn't end accountants, and calculators didn't end teachers. The person who learns to use AI well will out-perform the person who refuses to touch it."
+        factHi="AI एक tool है, replacement नहीं  -  जैसे Excel ने accountants को नहीं हटाया, calculator ने teachers को नहीं। जो AI अच्छे से इस्तेमाल करना सीखेगा, वह इसे न छूने वाले से आगे निकलेगा।"
       />
 
       <MythFact
-        myth="AI is free — there's no cost or risk."
-        mythHi="AI मुफ़्त है — कोई लागत या ख़तरा नहीं।"
+        myth="AI is free  -  there's no cost or risk."
+        mythHi="AI मुफ़्त है  -  कोई लागत या ख़तरा नहीं।"
         fact="Free AI tools pay for themselves with your data. Whatever you type can be used to train the next model. Never paste Aadhaar, bank details, OTPs, passwords, medical reports or private company data into a chatbot."
         factHi="मुफ़्त AI tools आपके data से कमाते हैं। जो आप type करते हैं, वो अगले model को train करने में use हो सकता है। Aadhaar, बैंक details, OTP, password, medical report या company का private data कभी chatbot में paste न करें।"
       />
@@ -276,8 +276,8 @@ export default function WhatIsAiLesson() {
       <MythFact
         myth="AI is one super-intelligent thing."
         mythHi="AI एक ही बहुत होशियार चीज़ है।"
-        fact="There is no single 'AI'. Each tool is trained for a specific job — a chatbot, a photo editor, a fraud detector, a translator. Mixing them up is like calling every medicine 'dawai' — technically true, dangerous in practice."
-        factHi="कोई एक 'AI' नहीं होती। हर tool किसी ख़ास काम के लिए trained है — chatbot, photo editor, fraud detector, translator। इन्हें एक समझना हर दवा को 'दवाई' कहने जैसा है — तकनीकी तौर पर सही, practice में ख़तरनाक।"
+        fact="There is no single 'AI'. Each tool is trained for a specific job  -  a chatbot, a photo editor, a fraud detector, a translator. Mixing them up is like calling every medicine 'dawai'  -  technically true, dangerous in practice."
+        factHi="कोई एक 'AI' नहीं होती। हर tool किसी ख़ास काम के लिए trained है  -  chatbot, photo editor, fraud detector, translator। इन्हें एक समझना हर दवा को 'दवाई' कहने जैसा है  -  तकनीकी तौर पर सही, practice में ख़तरनाक।"
       />
 
       <H2 en="What AI cannot do" hi="AI क्या नहीं कर सकती" />
@@ -293,32 +293,32 @@ export default function WhatIsAiLesson() {
           <strong>It cannot predict the future.</strong> Not lottery numbers,
           not stock prices, not match results.
           <div style={{ color: "rgba(26,34,56,0.6)" }}>
-            भविष्य नहीं बता सकती — न lottery नंबर, न share price, न match का नतीजा।
+            भविष्य नहीं बता सकती  -  न lottery नंबर, न share price, न match का नतीजा।
           </div>
         </li>
         <li>
           <strong>It cannot verify your identity.</strong> Any chatbot asking
           for OTP, PAN, Aadhaar or password is being misused. Stop.
           <div style={{ color: "rgba(26,34,56,0.6)" }}>
-            आपकी पहचान verify नहीं कर सकती। कोई भी chatbot OTP, PAN, Aadhaar या password माँगे — वो ग़लत use हो रहा है। रुक जाइए।
+            आपकी पहचान verify नहीं कर सकती। कोई भी chatbot OTP, PAN, Aadhaar या password माँगे  -  वो ग़लत use हो रहा है। रुक जाइए।
           </div>
         </li>
         <li>
           <strong>It does not know current events</strong> beyond the date it
-          was trained. Ask it &quot;when was your data cut off?&quot; — a good
+          was trained. Ask it &quot;when was your data cut off?&quot;  -  a good
           AI tells you.
           <div style={{ color: "rgba(26,34,56,0.6)" }}>
             इसकी training की तारीख़ के बाद की घटनाएँ इसे नहीं पता। &quot;when was
-            your data cut off?&quot; पूछें — अच्छी AI बता देती है।
+            your data cut off?&quot; पूछें  -  अच्छी AI बता देती है।
           </div>
         </li>
         <li>
           <strong>It cannot replace a doctor, lawyer, CA or teacher.</strong>{" "}
-          It can summarise, draft, explain — but the final judgement must come
+          It can summarise, draft, explain  -  but the final judgement must come
           from a qualified human.
           <div style={{ color: "rgba(26,34,56,0.6)" }}>
             यह डॉक्टर, वकील, CA या शिक्षक की जगह नहीं ले सकती। यह summarise,
-            draft, समझा सकती है — पर अंतिम फ़ैसला योग्य इंसान का।
+            draft, समझा सकती है  -  पर अंतिम फ़ैसला योग्य इंसान का।
           </div>
         </li>
         <li>
@@ -375,10 +375,10 @@ export default function WhatIsAiLesson() {
         </li>
         <li>
           <strong>Check the URL</strong> before you type anything. Only use
-          the official site/app — fake &quot;ChatGPT&quot; apps on Play Store
+          the official site/app  -  fake &quot;ChatGPT&quot; apps on Play Store
           steal data.
           <div style={{ color: "rgba(26,34,56,0.6)" }}>
-            कुछ भी type करने से पहले URL देखें। सिर्फ़ आधिकारिक site/app इस्तेमाल करें — Play Store पर नकली &quot;ChatGPT&quot; apps data चुराते हैं।
+            कुछ भी type करने से पहले URL देखें। सिर्फ़ आधिकारिक site/app इस्तेमाल करें  -  Play Store पर नकली &quot;ChatGPT&quot; apps data चुराते हैं।
           </div>
         </li>
         <li>
@@ -393,10 +393,10 @@ export default function WhatIsAiLesson() {
         </li>
       </ol>
 
-      <H2 en="Try it yourself — 2 minutes" hi="ख़ुद try करें — 2 मिनट" />
+      <H2 en="Try it yourself  -  2 minutes" hi="ख़ुद try करें  -  2 मिनट" />
       <P
-        en="Open any free AI chatbot — Meta AI in WhatsApp, Google's Gemini, ChatGPT, or Claude. Type this exact message:"
-        hi="कोई मुफ़्त AI chatbot खोलें — WhatsApp में Meta AI, Google का Gemini, ChatGPT, या Claude। यह सन्देश type करें:"
+        en="Open any free AI chatbot  -  Meta AI in WhatsApp, Google's Gemini, ChatGPT, or Claude. Type this exact message:"
+        hi="कोई मुफ़्त AI chatbot खोलें  -  WhatsApp में Meta AI, Google का Gemini, ChatGPT, या Claude। यह सन्देश type करें:"
       />
       <div
         className="mt-3 rounded-xl p-4 font-mono text-sm"
@@ -416,12 +416,12 @@ export default function WhatIsAiLesson() {
       />
 
       <Callout tone="ok" title="Teach one person this week" titleHi="इस हफ़्ते एक को सिखाएँ">
-        Pick one person — a parent, child, student, colleague — and show them
+        Pick one person  -  a parent, child, student, colleague  -  and show them
         the one-sentence definition above. Understanding what AI actually is
         is the first defence against being fooled by it.
         <br />
         <span style={{ color: "rgba(26,34,56,0.6)" }}>
-          एक इंसान चुनें — माता-पिता, बच्चा, छात्र, सहकर्मी — और उन्हें ऊपर
+          एक इंसान चुनें  -  माता-पिता, बच्चा, छात्र, सहकर्मी  -  और उन्हें ऊपर
           वाली एक-वाक्य परिभाषा दिखाएँ। AI असल में क्या है समझ लेना, इससे ठगे
           जाने के ख़िलाफ़ पहला बचाव है।
         </span>
@@ -429,22 +429,22 @@ export default function WhatIsAiLesson() {
 
       <H2 en="Quick quiz" hi="छोटा सवाल" />
       <P
-        en="A WhatsApp forward says: 'A new government AI will give ₹5,000 to every Indian with Aadhaar — click here.' You click, and a chat opens asking for your Aadhaar number and OTP 'to verify'. Which two rules from this lesson protect you?"
-        hi="एक WhatsApp forward: 'एक नई सरकारी AI हर आधार-धारक भारतीय को ₹5,000 देगी — click करें।' Click करने पर chat खुलती है और 'verify' के लिए आधार नंबर और OTP माँगती है। इस पाठ के कौन-से दो नियम आपकी रक्षा करते हैं?"
+        en="A WhatsApp forward says: 'A new government AI will give ₹5,000 to every Indian with Aadhaar  -  click here.' You click, and a chat opens asking for your Aadhaar number and OTP 'to verify'. Which two rules from this lesson protect you?"
+        hi="एक WhatsApp forward: 'एक नई सरकारी AI हर आधार-धारक भारतीय को ₹5,000 देगी  -  click करें।' Click करने पर chat खुलती है और 'verify' के लिए आधार नंबर और OTP माँगती है। इस पाठ के कौन-से दो नियम आपकी रक्षा करते हैं?"
       />
       <div
         className="mt-3 rounded-xl p-4 text-sm"
         style={{ background: "rgba(13,148,136,0.08)", color: "rgba(26,34,56,0.9)" }}
       >
-        <strong>Answer:</strong> (1) <em>AI cannot verify your identity</em> —
+        <strong>Answer:</strong> (1) <em>AI cannot verify your identity</em>  - 
         any chatbot asking for OTP or Aadhaar is being misused. (2){" "}
-        <em>If AI said it, verify at an official source</em> — no real
+        <em>If AI said it, verify at an official source</em>  -  no real
         government AI scheme is announced through WhatsApp forwards. Close the
         chat and report the link.
         <div style={{ color: "rgba(26,34,56,0.65)" }}>
           <strong>जवाब:</strong> (1) <em>AI आपकी पहचान verify नहीं कर सकती</em>{" "}
-          — OTP या आधार माँगने वाला chatbot ग़लत use हो रहा है। (2){" "}
-          <em>AI जो कहे, आधिकारिक स्रोत से verify करें</em> — कोई असली सरकारी
+           -  OTP या आधार माँगने वाला chatbot ग़लत use हो रहा है। (2){" "}
+          <em>AI जो कहे, आधिकारिक स्रोत से verify करें</em>  -  कोई असली सरकारी
           AI योजना WhatsApp forward से घोषित नहीं होती। Chat बंद करें, link
           report करें।
         </div>

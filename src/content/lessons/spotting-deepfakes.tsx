@@ -95,22 +95,22 @@ export default function SpottingDeepfakesLesson() {
   return (
     <div>
       <Lede
-        en="A 'deepfake' is a fake video, photo or voice recording made by AI — convincing enough that a parent, a bank, or a court can be fooled. In 2024-2026 India has seen deepfakes of Rashmika Mandanna, Sachin Tendulkar, Mukesh Ambani, and even of Prime Minister Modi used to promote scam investments. The good news: most deepfakes still break in five predictable ways. This 6-minute lesson teaches you to spot each one in under 30 seconds."
-        hi="'Deepfake' एक नकली video, photo या आवाज़ है जिसे AI बनाती है — इतनी असली कि माता-पिता, बैंक या अदालत भी धोखा खा सकते हैं। 2024-2026 में भारत में रश्मिका मंदाना, सचिन तेंदुलकर, मुकेश अंबानी और प्रधानमंत्री मोदी तक के deepfake scam investment के लिए use हुए हैं। अच्छी ख़बर: ज़्यादातर deepfake अब भी पाँच पहचानी जा सकने वाली ग़लतियाँ करते हैं। यह 6 मिनट का पाठ हर एक को 30 सेकंड में पकड़ना सिखाता है।"
+        en="A 'deepfake' is a fake video, photo or voice recording made by AI  -  convincing enough that a parent, a bank, or a court can be fooled. In 2024-2026 India has seen deepfakes of Rashmika Mandanna, Sachin Tendulkar, Mukesh Ambani, and even of Prime Minister Modi used to promote scam investments. The good news: most deepfakes still break in five predictable ways. This 6-minute lesson teaches you to spot each one in under 30 seconds."
+        hi="'Deepfake' एक नकली video, photo या आवाज़ है जिसे AI बनाती है  -  इतनी असली कि माता-पिता, बैंक या अदालत भी धोखा खा सकते हैं। 2024-2026 में भारत में रश्मिका मंदाना, सचिन तेंदुलकर, मुकेश अंबानी और प्रधानमंत्री मोदी तक के deepfake scam investment के लिए use हुए हैं। अच्छी ख़बर: ज़्यादातर deepfake अब भी पाँच पहचानी जा सकने वाली ग़लतियाँ करते हैं। यह 6 मिनट का पाठ हर एक को 30 सेकंड में पकड़ना सिखाता है।"
       />
 
-      <Callout tone="danger" title="If a video shocks you or asks for money — assume it's fake first" titleHi="जो video चौंकाए या पैसे माँगे — पहले उसे नकली मानें">
+      <Callout tone="danger" title="If a video shocks you or asks for money  -  assume it's fake first" titleHi="जो video चौंकाए या पैसे माँगे  -  पहले उसे नकली मानें">
         Deepfake scams succeed because panic overrides thinking. A &quot;voice
         of your son&quot; crying for bail money, a &quot;video of Modiji&quot;
         endorsing crypto, a &quot;clip of your CEO&quot; asking for a wire
-        transfer — all are now routine. Before you forward, pay or react,
+        transfer  -  all are now routine. Before you forward, pay or react,
         apply the 5 checks below.
         <br />
         <span style={{ color: "rgba(26,34,56,0.6)" }}>
           Deepfake घोटाले इसलिए सफल होते हैं क्योंकि घबराहट सोच को दबा देती
           है। &quot;आपके बेटे की आवाज़&quot; ज़मानत के पैसे माँगती, &quot;मोदीजी
           का video&quot; crypto का प्रचार करता, &quot;आपके CEO का clip&quot;
-          wire transfer माँगता — सब अब आम बात है। Forward, payment या react
+          wire transfer माँगता  -  सब अब आम बात है। Forward, payment या react
           करने से पहले नीचे के 5 check लगाएँ।
         </span>
       </Callout>
@@ -121,20 +121,20 @@ export default function SpottingDeepfakesLesson() {
         n={1}
         en="Lips, teeth and tongue don't match the sound."
         hi="होंठ, दाँत और जीभ आवाज़ से मेल नहीं खाते।"
-        how="Watch only the mouth for 10 seconds. Pause at words with hard sounds — 'p', 'b', 'm' close the lips. 'f', 'v' tuck lower lip under teeth. Deepfakes smear these moments. Teeth may flicker, blur, or appear to have no gaps."
-        howHi="10 सेकंड सिर्फ़ मुँह देखें। कठोर आवाज़ों पर रुकें — 'प', 'ब', 'म' में होंठ बंद होते हैं। 'फ़', 'व' में निचला होंठ दाँतों के नीचे जाता है। Deepfake यहाँ गड़बड़ करते हैं। दाँत टिमटिमा सकते हैं, धुँधले हो सकते हैं, या बिना गैप के दिखें।"
-        example="The viral 'Modiji garba' video (Nov 2023) — mouth motion was smooth but the P and B sounds didn't close the lips cleanly."
-        exampleHi="viral 'मोदीजी गरबा' video (Nov 2023) — मुँह की हरकत smooth थी पर प और ब की आवाज़ पर होंठ साफ़ बंद नहीं हुए।"
+        how="Watch only the mouth for 10 seconds. Pause at words with hard sounds  -  'p', 'b', 'm' close the lips. 'f', 'v' tuck lower lip under teeth. Deepfakes smear these moments. Teeth may flicker, blur, or appear to have no gaps."
+        howHi="10 सेकंड सिर्फ़ मुँह देखें। कठोर आवाज़ों पर रुकें  -  'प', 'ब', 'म' में होंठ बंद होते हैं। 'फ़', 'व' में निचला होंठ दाँतों के नीचे जाता है। Deepfake यहाँ गड़बड़ करते हैं। दाँत टिमटिमा सकते हैं, धुँधले हो सकते हैं, या बिना गैप के दिखें।"
+        example="The viral 'Modiji garba' video (Nov 2023)  -  mouth motion was smooth but the P and B sounds didn't close the lips cleanly."
+        exampleHi="viral 'मोदीजी गरबा' video (Nov 2023)  -  मुँह की हरकत smooth थी पर प और ब की आवाज़ पर होंठ साफ़ बंद नहीं हुए।"
       />
 
       <Sign
         n={2}
         en="Eyes don't blink naturally, or don't blink at all."
         hi="आँखें ठीक से नहीं झपकतीं, या बिल्कुल नहीं झपकतीं।"
-        how="A normal adult blinks 15-20 times a minute. Count blinks in a 30-second clip — under 5 is suspicious. Also: both eyes should blink together. One lazy eyelid, or one eye half-shut, is a tell. Note: 2026-grade deepfakes are starting to blink naturally — treat these 5 signs as a starting filter, not a final verdict."
-        howHi="सामान्य वयस्क मिनट में 15-20 बार पलक झपकाता है। 30 सेकंड के clip में गिनें — 5 से कम शक की बात। और: दोनों आँखें साथ झपकानी चाहिए। एक पलक सुस्त, या एक आँख आधी बंद — यह पहचान है। ध्यान दें: 2026 के नए deepfake स्वाभाविक रूप से झपकने लगे हैं — इन 5 पहचानों को शुरुआती छलनी मानें, अंतिम फ़ैसला नहीं।"
-        example="Early Rashmika Mandanna deepfake (2023) — the actress's face barely blinked for 20 seconds."
-        exampleHi="शुरुआती रश्मिका मंदाना deepfake (2023) — अभिनेत्री का चेहरा 20 सेकंड तक मुश्किल से झपका।"
+        how="A normal adult blinks 15-20 times a minute. Count blinks in a 30-second clip  -  under 5 is suspicious. Also: both eyes should blink together. One lazy eyelid, or one eye half-shut, is a tell. Note: 2026-grade deepfakes are starting to blink naturally  -  treat these 5 signs as a starting filter, not a final verdict."
+        howHi="सामान्य वयस्क मिनट में 15-20 बार पलक झपकाता है। 30 सेकंड के clip में गिनें  -  5 से कम शक की बात। और: दोनों आँखें साथ झपकानी चाहिए। एक पलक सुस्त, या एक आँख आधी बंद  -  यह पहचान है। ध्यान दें: 2026 के नए deepfake स्वाभाविक रूप से झपकने लगे हैं  -  इन 5 पहचानों को शुरुआती छलनी मानें, अंतिम फ़ैसला नहीं।"
+        example="Early Rashmika Mandanna deepfake (2023)  -  the actress's face barely blinked for 20 seconds."
+        exampleHi="शुरुआती रश्मिका मंदाना deepfake (2023)  -  अभिनेत्री का चेहरा 20 सेकंड तक मुश्किल से झपका।"
       />
 
       <Sign
@@ -142,35 +142,35 @@ export default function SpottingDeepfakesLesson() {
         en="Edges of face, hair and ear don't match the background."
         hi="चेहरे, बालों और कान के किनारे background से मेल नहीं खाते।"
         how="Look at the outline of the face, especially where hair meets forehead and where the ear meets the side of the head. Deepfakes often have a faint 'halo' or blur. In video, tilt your head and watch for the edges to shimmer on quick moves."
-        howHi="चेहरे की outline देखें — ख़ासकर जहाँ बाल माथे से मिलते हैं और कान सिर के किनारे से। Deepfake में अक्सर हल्का 'halo' या धुँधलापन होता है। video में तेज़ movement पर किनारे टिमटिमाते हैं।"
-        example="The 'Sachin endorsing a trading app' deepfake (2024) — the hair-forehead line glowed faintly in 1080p."
-        exampleHi="'सचिन का trading app endorse' deepfake (2024) — बाल-माथे की लकीर 1080p में हल्की चमक रही थी।"
+        howHi="चेहरे की outline देखें  -  ख़ासकर जहाँ बाल माथे से मिलते हैं और कान सिर के किनारे से। Deepfake में अक्सर हल्का 'halo' या धुँधलापन होता है। video में तेज़ movement पर किनारे टिमटिमाते हैं।"
+        example="The 'Sachin endorsing a trading app' deepfake (2024)  -  the hair-forehead line glowed faintly in 1080p."
+        exampleHi="'सचिन का trading app endorse' deepfake (2024)  -  बाल-माथे की लकीर 1080p में हल्की चमक रही थी।"
       />
 
       <Sign
         n={4}
         en="Shadows and skin tone are wrong for the scene."
         hi="परछाइयाँ और त्वचा का रंग दृश्य के हिसाब से ग़लत हैं।"
-        how="If the room is bright but the face is dull, or the light is from the right but the nose shadow falls right too — it's pasted in. Check the neck colour vs the face colour; deepfakes often forget the neck."
-        howHi="कमरा चमकीला पर चेहरा मंद, या रोशनी दायें से पर नाक की परछाई भी दायें — यह चिपकाया हुआ है। गर्दन और चेहरे का रंग मिलाएँ; deepfake अक्सर गर्दन भूल जाते हैं।"
-        example="The 'Mukesh Ambani giving away money' Facebook ad (2024) — face was studio-lit while the reporter beside him was in daylight."
-        exampleHi="'मुकेश अंबानी पैसे बाँटते' वाला Facebook ad (2024) — चेहरा studio light में था, बग़ल का reporter दिन की रोशनी में।"
+        how="If the room is bright but the face is dull, or the light is from the right but the nose shadow falls right too  -  it's pasted in. Check the neck colour vs the face colour; deepfakes often forget the neck."
+        howHi="कमरा चमकीला पर चेहरा मंद, या रोशनी दायें से पर नाक की परछाई भी दायें  -  यह चिपकाया हुआ है। गर्दन और चेहरे का रंग मिलाएँ; deepfake अक्सर गर्दन भूल जाते हैं।"
+        example="The 'Mukesh Ambani giving away money' Facebook ad (2024)  -  face was studio-lit while the reporter beside him was in daylight."
+        exampleHi="'मुकेश अंबानी पैसे बाँटते' वाला Facebook ad (2024)  -  चेहरा studio light में था, बग़ल का reporter दिन की रोशनी में।"
       />
 
       <Sign
         n={5}
         en="The voice is too flat, or the breaths are in wrong places."
         hi="आवाज़ बहुत सपाट है, या साँस ग़लत जगह आती है।"
-        how="AI voice often misses natural pauses — no breath before long sentences, no 'um' or 'uhh', same energy on every word. Celebrities especially have signature cadences. If it sounds like them reading a script, it probably is."
-        howHi="AI आवाज़ अक्सर सहज pause चूक जाती है — लम्बे वाक्य से पहले साँस नहीं, 'उम्म' या 'अहह' नहीं, हर शब्द पर same energy। मशहूर लोगों की अपनी लय होती है। script पढ़ती लगे तो शायद वही है।"
-        example="2024 WhatsApp 'kidnapping' scams — a cloned child's voice saying 'papa bachao' but with zero crying rhythm, no tears, no pauses."
-        exampleHi="2024 के WhatsApp 'kidnapping' scams — बच्चे की cloned आवाज़ 'पापा बचाओ' कहती पर रोने की लय नहीं, आँसू नहीं, pause नहीं।"
+        how="AI voice often misses natural pauses  -  no breath before long sentences, no 'um' or 'uhh', same energy on every word. Celebrities especially have signature cadences. If it sounds like them reading a script, it probably is."
+        howHi="AI आवाज़ अक्सर सहज pause चूक जाती है  -  लम्बे वाक्य से पहले साँस नहीं, 'उम्म' या 'अहह' नहीं, हर शब्द पर same energy। मशहूर लोगों की अपनी लय होती है। script पढ़ती लगे तो शायद वही है।"
+        example="2024 WhatsApp 'kidnapping' scams  -  a cloned child's voice saying 'papa bachao' but with zero crying rhythm, no tears, no pauses."
+        exampleHi="2024 के WhatsApp 'kidnapping' scams  -  बच्चे की cloned आवाज़ 'पापा बचाओ' कहती पर रोने की लय नहीं, आँसू नहीं, pause नहीं।"
       />
 
       <H2 en="30-second verification checklist" hi="30 सेकंड की जाँच सूची" />
       <P
-        en="Before you forward, pay, or react — do this:"
-        hi="Forward, payment या react करने से पहले — यह करें:"
+        en="Before you forward, pay, or react  -  do this:"
+        hi="Forward, payment या react करने से पहले  -  यह करें:"
       />
       <ol className="mt-3 space-y-2 list-decimal ml-6 text-base" style={{ color: "rgba(26,34,56,0.9)" }}>
         <li>
@@ -201,9 +201,9 @@ export default function SpottingDeepfakesLesson() {
         <li>
           <strong>Check the source channel.</strong> Real announcements from
           PM / Ministers / RBI / SEBI appear on their verified handles and on
-          pib.gov.in — never only on a forwarded WhatsApp clip.
+          pib.gov.in  -  never only on a forwarded WhatsApp clip.
           <div style={{ color: "rgba(26,34,56,0.6)" }}>
-            स्रोत देखें। PM / मंत्री / RBI / SEBI की असली घोषणा उनके verified handle और pib.gov.in पर आती है — सिर्फ़ WhatsApp forward पर नहीं।
+            स्रोत देखें। PM / मंत्री / RBI / SEBI की असली घोषणा उनके verified handle और pib.gov.in पर आती है  -  सिर्फ़ WhatsApp forward पर नहीं।
           </div>
         </li>
       </ol>
@@ -211,7 +211,7 @@ export default function SpottingDeepfakesLesson() {
       <H2 en="If you have been targeted" hi="अगर आप पर हुआ है" />
       <P
         en="India has specific legal protection against deepfakes under the IT Act (Sections 66E, 67 and 67A for privacy and obscene electronic content) and the IT Rules 2021. Here's what to do, in order:"
-        hi="भारत में deepfake के ख़िलाफ़ IT Act (धारा 66E, 67 और 67A — निजता और अश्लील इलेक्ट्रॉनिक सामग्री) और IT Rules 2021 के तहत क़ानूनी सुरक्षा है। क्रम से करें:"
+        hi="भारत में deepfake के ख़िलाफ़ IT Act (धारा 66E, 67 और 67A  -  निजता और अश्लील इलेक्ट्रॉनिक सामग्री) और IT Rules 2021 के तहत क़ानूनी सुरक्षा है। क्रम से करें:"
       />
       <ol className="mt-3 space-y-2 list-decimal ml-6 text-base" style={{ color: "rgba(26,34,56,0.9)" }}>
         <li>
@@ -222,11 +222,11 @@ export default function SpottingDeepfakesLesson() {
           </div>
         </li>
         <li>
-          <strong>Report on the platform first</strong> — use the &quot;Report
+          <strong>Report on the platform first</strong>  -  use the &quot;Report
           deepfake&quot; or &quot;misinformation&quot; option. By IT Rules
           2021, platforms must remove it within 24-36 hours.
           <div style={{ color: "rgba(26,34,56,0.6)" }}>
-            पहले platform पर report करें — &quot;Report deepfake&quot; या
+            पहले platform पर report करें  -  &quot;Report deepfake&quot; या
             &quot;misinformation&quot; चुनें। IT Rules 2021 के तहत platform को 24-36 घंटे में हटाना ज़रूरी है।
           </div>
         </li>
@@ -274,19 +274,19 @@ export default function SpottingDeepfakesLesson() {
 
       <H2 en="Quick quiz" hi="छोटा सवाल" />
       <P
-        en="You get a 15-second video on WhatsApp — it's the CEO of your company saying 'urgent, please wire ₹5 lakh to this account today, I'll explain tomorrow'. The voice sounds exactly like him. What do you do?"
-        hi="WhatsApp पर 15 सेकंड का video — आपकी company के CEO कह रहे हैं 'ज़रूरी, आज ₹5 लाख इस खाते में भेजो, कल समझाऊँगा'। आवाज़ बिल्कुल उन्हीं की लगती है। क्या करेंगे?"
+        en="You get a 15-second video on WhatsApp  -  it's the CEO of your company saying 'urgent, please wire ₹5 lakh to this account today, I'll explain tomorrow'. The voice sounds exactly like him. What do you do?"
+        hi="WhatsApp पर 15 सेकंड का video  -  आपकी company के CEO कह रहे हैं 'ज़रूरी, आज ₹5 लाख इस खाते में भेजो, कल समझाऊँगा'। आवाज़ बिल्कुल उन्हीं की लगती है। क्या करेंगे?"
       />
       <div className="mt-3 rounded-xl p-4 text-sm" style={{ background: "rgba(13,148,136,0.08)", color: "rgba(26,34,56,0.9)" }}>
         <strong>Answer:</strong> Do not send the money. (1) Panic + urgency =
         suspect deepfake. (2) Call the CEO on his known office number to
-        verify — not the number the video came from. (3) Inform your finance
+        verify  -  not the number the video came from. (3) Inform your finance
         head and IT security. &quot;CEO fraud&quot; via deepfake voice cost
         Indian companies over ₹140 crore in 2024-25 alone (source: Deloitte
         India Cyber Fraud Report).
         <div style={{ color: "rgba(26,34,56,0.65)" }}>
           <strong>जवाब:</strong> पैसा मत भेजिए। (1) घबराहट + जल्दी = deepfake
-          का शक। (2) CEO के जाने हुए office नंबर पर call कर verify करें — video
+          का शक। (2) CEO के जाने हुए office नंबर पर call कर verify करें  -  video
           वाले नंबर पर नहीं। (3) finance head और IT security को बताएँ। 2024-25
           में अकेले &quot;CEO fraud&quot; deepfake से भारतीय कंपनियों को ₹140
           करोड़ से अधिक का नुक़सान हुआ।

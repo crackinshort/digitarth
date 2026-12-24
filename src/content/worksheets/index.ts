@@ -2,7 +2,7 @@ export type Worksheet = {
   slug: string;
   title: { en: string; hi: string };
   lessonSlug: string; // the matching lesson in /learn
-  classLevel: string; // e.g. "Class 6–8"
+  classLevel: string; // e.g. "Class 6 - 8"
   duration: string; // e.g. "25 minutes"
   materials: string[];
   blanks: { q: string; a: string }[]; // fill-in-the-blanks + answer
@@ -15,11 +15,11 @@ const whatIsAi: Worksheet = {
   slug: "what-is-ai",
   lessonSlug: "what-is-ai",
   title: {
-    en: "What is AI? — classroom worksheet",
-    hi: "AI क्या है? — कक्षा worksheet",
+    en: "What is AI?  -  classroom worksheet",
+    hi: "AI क्या है?  -  कक्षा worksheet",
   },
-  classLevel: "Class 6–9",
-  duration: "25–30 minutes",
+  classLevel: "Class 6 - 9",
+  duration: "25 - 30 minutes",
   materials: [
     "One shared phone or classroom computer with internet (optional).",
     "This printed worksheet, one per student.",
@@ -56,7 +56,7 @@ const whatIsAi: Worksheet = {
     {
       q: "If an AI says a law or historical fact confidently, what should you do?",
       options: [
-        "Believe it — AI is always correct",
+        "Believe it  -  AI is always correct",
         "Share it immediately",
         "Verify it from an official source",
         "Ignore the topic",
@@ -103,14 +103,14 @@ const spottingDeepfakes: Worksheet = {
   slug: "spotting-deepfakes",
   lessonSlug: "spotting-deepfakes",
   title: {
-    en: "Spotting deepfakes — classroom worksheet",
-    hi: "Deepfake पहचानना — कक्षा worksheet",
+    en: "Spotting deepfakes  -  classroom worksheet",
+    hi: "Deepfake पहचानना  -  कक्षा worksheet",
   },
-  classLevel: "Class 8–12",
-  duration: "30–40 minutes",
+  classLevel: "Class 8 - 12",
+  duration: "30 - 40 minutes",
   materials: [
     "This printed worksheet, one per student.",
-    "If possible: one short clip (10–30 sec) you suspect is a deepfake, played on a classroom screen.",
+    "If possible: one short clip (10 - 30 sec) you suspect is a deepfake, played on a classroom screen.",
   ],
   blanks: [
     {
@@ -159,7 +159,7 @@ const spottingDeepfakes: Worksheet = {
       q: "An Indian WhatsApp 'official arrest' video call should be treated as:",
       options: [
         "A real investigation to cooperate with",
-        "A probable 'Digital Arrest' scam — hang up and call 1930",
+        "A probable 'Digital Arrest' scam  -  hang up and call 1930",
         "A joke",
         "Only a problem if the caller is in uniform",
       ],
@@ -175,12 +175,12 @@ const spottingDeepfakes: Worksheet = {
     {
       q: "A video of a politician promising ₹10,000 to everyone with Aadhaar lands in your family WhatsApp group. Describe what you would do in three steps.",
       model:
-        "(1) Pause — do not forward. (2) Check the politician's verified handle and pib.gov.in for any official announcement. (3) If no official source, report the message on WhatsApp and inform the group it is likely a deepfake.",
+        "(1) Pause  -  do not forward. (2) Check the politician's verified handle and pib.gov.in for any official announcement. (3) If no official source, report the message on WhatsApp and inform the group it is likely a deepfake.",
     },
     {
       q: "Name one Indian law or rule that platforms must follow about deepfakes.",
       model:
-        "IT Rules 2021 require platforms to remove reported deepfakes within 24–36 hours of a complaint.",
+        "IT Rules 2021 require platforms to remove reported deepfakes within 24 - 36 hours of a complaint.",
     },
   ],
   discussion: {
@@ -195,10 +195,10 @@ const firstChatgptPrompt: Worksheet = {
   slug: "first-chatgpt-prompt",
   lessonSlug: "first-chatgpt-prompt",
   title: {
-    en: "Your first prompt — classroom worksheet",
-    hi: "आपका पहला prompt — कक्षा worksheet",
+    en: "Your first prompt  -  classroom worksheet",
+    hi: "आपका पहला prompt  -  कक्षा worksheet",
   },
-  classLevel: "Class 7–12",
+  classLevel: "Class 7 - 12",
   duration: "40 minutes",
   materials: [
     "At least one phone / laptop with any free AI chatbot (ChatGPT, Gemini, Claude, Meta AI).",
@@ -268,12 +268,12 @@ const firstChatgptPrompt: Worksheet = {
     {
       q: "Explain 'hallucination' in your own words, in under 25 words.",
       model:
-        "Hallucination is when an AI confidently gives an answer that sounds correct but is actually invented — a made-up fact, date or source.",
+        "Hallucination is when an AI confidently gives an answer that sounds correct but is actually invented  -  a made-up fact, date or source.",
     },
     {
       q: "Your friend wants to use a chatbot to fill in an income tax form. Which TWO rules from the lesson do they most need to follow?",
       model:
-        "(1) Never paste PAN, Aadhaar, bank details, or salary into any chatbot. (2) Treat every answer as a first draft — verify the final figures at incometax.gov.in or with a CA.",
+        "(1) Never paste PAN, Aadhaar, bank details, or salary into any chatbot. (2) Treat every answer as a first draft  -  verify the final figures at incometax.gov.in or with a CA.",
     },
   ],
   discussion: {
@@ -288,8 +288,8 @@ const aiForTeachers: Worksheet = {
   slug: "ai-for-teachers",
   lessonSlug: "ai-for-teachers",
   title: {
-    en: "AI for teachers — professional development worksheet",
-    hi: "शिक्षकों के लिए AI — पेशेवर विकास worksheet",
+    en: "AI for teachers  -  professional development worksheet",
+    hi: "शिक्षकों के लिए AI  -  पेशेवर विकास worksheet",
   },
   classLevel: "Teacher PD / in-service workshop",
   duration: "60 minutes",
@@ -301,7 +301,7 @@ const aiForTeachers: Worksheet = {
   ],
   blanks: [
     {
-      q: "The teacher's golden rule in this lesson: AI is a _________ — never the teacher.",
+      q: "The teacher's golden rule in this lesson: AI is a _________  -  never the teacher.",
       a: "teaching assistant",
     },
     {
@@ -313,7 +313,7 @@ const aiForTeachers: Worksheet = {
       a: "Do not invent (any fact / date / score / name I did not give you)",
     },
     {
-      q: "Under the classroom AI policy in this lesson, students must always _________ AI assistance (e.g. by writing 'AI-assisted — ChatGPT, Jan 2026').",
+      q: "Under the classroom AI policy in this lesson, students must always _________ AI assistance (e.g. by writing 'AI-assisted  -  ChatGPT, Jan 2026').",
       a: "declare (or 'disclose' / 'cite')",
     },
     {
@@ -362,7 +362,7 @@ const aiForTeachers: Worksheet = {
     {
       q: "Draft a 2-line classroom AI policy you would read out to your students on day one.",
       model:
-        "Line 1 — 'You may use AI to brainstorm, explain and summarise, like a textbook or an elder.' Line 2 — 'For homework, essays, projects and exams, you must declare any AI help in writing, and be ready to explain every sentence in your own words.'",
+        "Line 1  -  'You may use AI to brainstorm, explain and summarise, like a textbook or an elder.' Line 2  -  'For homework, essays, projects and exams, you must declare any AI help in writing, and be ready to explain every sentence in your own words.'",
     },
     {
       q: "List three non-negotiable boundaries for AI use in your school.",

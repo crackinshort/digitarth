@@ -125,20 +125,20 @@ export default function TopScams2026Lesson() {
   return (
     <div>
       <Lede
-        en="In 2024, Indians lost over ₹11,000 crore to cyber fraud (source: I4C). 2025-26 numbers are higher because scammers now use AI — voice cloning, deepfake videos, instant fake documents. Five scam patterns account for most of the money lost. If you know these five, you block over 90% of attacks on you and your family. This 8-minute lesson covers each one: how it works, who it targets, the red flags, and the exact next step."
-        hi="2024 में भारतीयों ने साइबर धोखाधड़ी में ₹11,000 करोड़ से अधिक गँवाए (स्रोत: I4C)। 2025-26 के आँकड़े और बड़े हैं क्योंकि ठग अब AI — voice cloning, deepfake video, तुरंत नकली documents — use कर रहे हैं। पाँच scam pattern ही अधिकांश नुक़सान के ज़िम्मेदार हैं। ये पाँच पहचान लें तो आप और आपका परिवार 90% से अधिक हमलों से बच जाते हैं। यह 8 मिनट का पाठ हर एक को समझाता है: कैसे होता है, निशाना कौन, ख़तरे के संकेत, और अगला सही क़दम।"
+        en="In 2024, Indians lost over ₹11,000 crore to cyber fraud (source: I4C). 2025-26 numbers are higher because scammers now use AI  -  voice cloning, deepfake videos, instant fake documents. Five scam patterns account for most of the money lost. If you know these five, you block over 90% of attacks on you and your family. This 8-minute lesson covers each one: how it works, who it targets, the red flags, and the exact next step."
+        hi="2024 में भारतीयों ने साइबर धोखाधड़ी में ₹11,000 करोड़ से अधिक गँवाए (स्रोत: I4C)। 2025-26 के आँकड़े और बड़े हैं क्योंकि ठग अब AI  -  voice cloning, deepfake video, तुरंत नकली documents  -  use कर रहे हैं। पाँच scam pattern ही अधिकांश नुक़सान के ज़िम्मेदार हैं। ये पाँच पहचान लें तो आप और आपका परिवार 90% से अधिक हमलों से बच जाते हैं। यह 8 मिनट का पाठ हर एक को समझाता है: कैसे होता है, निशाना कौन, ख़तरे के संकेत, और अगला सही क़दम।"
       />
 
       <Callout tone="danger" title="The one line that stops almost every scam" titleHi="लगभग हर scam रोकने वाली एक line">
         <strong>
-          If a stranger makes you feel fear, greed, or urgency — pause. Real
+          If a stranger makes you feel fear, greed, or urgency  -  pause. Real
           officials, real banks, real courts never pressure you on a phone
           call.
         </strong>
         <br />
         <span style={{ color: "rgba(26,34,56,0.6)" }}>
           <strong>
-            कोई अजनबी आपको डर, लालच या जल्दी महसूस कराए — रुकें। असली अधिकारी,
+            कोई अजनबी आपको डर, लालच या जल्दी महसूस कराए  -  रुकें। असली अधिकारी,
             असली बैंक, असली अदालत फ़ोन पर दबाव नहीं डालते।
           </strong>
         </span>
@@ -156,12 +156,12 @@ export default function TopScams2026Lesson() {
 
       <Scam
         n={1}
-        en="&quot;Digital Arrest&quot; — fake CBI / ED / Mumbai Police video call"
-        hi="&quot;Digital Arrest&quot; — CBI / ED / मुंबई पुलिस के नाम पर नकली video call"
-        how="A WhatsApp/Skype video call shows a man in uniform in front of a 'police station' background. He accuses you of a crime — drugs in your Aadhaar-linked parcel, money-laundering, child pornography on your IP. He demands you stay on the call, not tell family, and transfer money to a 'safe RBI account' for 'investigation'. Calls last 3 to 30 hours."
-        howHi="WhatsApp/Skype video call पर वर्दीधारी व्यक्ति 'पुलिस station' background में दिखता है। आप पर अपराध का आरोप — आधार से जुड़े parcel में drugs, money-laundering, आपके IP पर child pornography। आपको call पर बने रहने, परिवार को न बताने, 'जाँच' के लिए 'सुरक्षित RBI खाते' में पैसे भेजने को कहता है। Call 3 से 30 घंटे तक चलती है।"
-        who="Seniors, homemakers, first-time earners, NRIs — anyone who respects authority and does not know police procedure."
-        whoHi="वरिष्ठ नागरिक, गृहिणियाँ, पहली कमाई वाले, NRI — हर वो व्यक्ति जो अधिकार का सम्मान करता है और पुलिस की प्रक्रिया नहीं जानता।"
+        en="&quot;Digital Arrest&quot;  -  fake CBI / ED / Mumbai Police video call"
+        hi="&quot;Digital Arrest&quot;  -  CBI / ED / मुंबई पुलिस के नाम पर नकली video call"
+        how="A WhatsApp/Skype video call shows a man in uniform in front of a 'police station' background. He accuses you of a crime  -  drugs in your Aadhaar-linked parcel, money-laundering, child pornography on your IP. He demands you stay on the call, not tell family, and transfer money to a 'safe RBI account' for 'investigation'. Calls last 3 to 30 hours."
+        howHi="WhatsApp/Skype video call पर वर्दीधारी व्यक्ति 'पुलिस station' background में दिखता है। आप पर अपराध का आरोप  -  आधार से जुड़े parcel में drugs, money-laundering, आपके IP पर child pornography। आपको call पर बने रहने, परिवार को न बताने, 'जाँच' के लिए 'सुरक्षित RBI खाते' में पैसे भेजने को कहता है। Call 3 से 30 घंटे तक चलती है।"
+        who="Seniors, homemakers, first-time earners, NRIs  -  anyone who respects authority and does not know police procedure."
+        whoHi="वरिष्ठ नागरिक, गृहिणियाँ, पहली कमाई वाले, NRI  -  हर वो व्यक्ति जो अधिकार का सम्मान करता है और पुलिस की प्रक्रिया नहीं जानता।"
         flags={[
           "Any video call from &quot;police&quot;, &quot;CBI&quot;, &quot;ED&quot;, &quot;RBI&quot; or &quot;Customs&quot;. India has no 'Digital Arrest' procedure.",
           "They tell you not to tell anyone, especially not your family.",
@@ -182,23 +182,23 @@ export default function TopScams2026Lesson() {
 
       <Scam
         n={2}
-        en="OTP scam — fake bank, KYC, electricity, insurance calls"
-        hi="OTP scam — नकली बैंक, KYC, बिजली, insurance call"
-        how="A caller claiming to be from your bank, PSP (Paytm/PhonePe), electricity company or insurance provider says your account/policy will be blocked in minutes. They ask you to share an OTP to 'prevent the block'. The OTP is actually a transaction OTP from your real bank — sharing it debits your account."
-        howHi="कॉल करने वाला बैंक, PSP (Paytm/PhonePe), बिजली कंपनी या insurance कंपनी से होने का दावा करता है और कहता है आपका खाता/पॉलिसी मिनटों में block हो जाएगी। &quot;Block रोकने&quot; के लिए OTP माँगते हैं। असल में वह OTP आपके बैंक से transaction OTP होता है — share करते ही खाते से पैसा कटता है।"
+        en="OTP scam  -  fake bank, KYC, electricity, insurance calls"
+        hi="OTP scam  -  नकली बैंक, KYC, बिजली, insurance call"
+        how="A caller claiming to be from your bank, PSP (Paytm/PhonePe), electricity company or insurance provider says your account/policy will be blocked in minutes. They ask you to share an OTP to 'prevent the block'. The OTP is actually a transaction OTP from your real bank  -  sharing it debits your account."
+        howHi="कॉल करने वाला बैंक, PSP (Paytm/PhonePe), बिजली कंपनी या insurance कंपनी से होने का दावा करता है और कहता है आपका खाता/पॉलिसी मिनटों में block हो जाएगी। &quot;Block रोकने&quot; के लिए OTP माँगते हैं। असल में वह OTP आपके बैंक से transaction OTP होता है  -  share करते ही खाते से पैसा कटता है।"
         who="Everyone with a bank account. Especially targeted: senior citizens, migrant workers, people with limited English."
         whoHi="हर बैंक खाताधारक। विशेष निशाना: वरिष्ठ नागरिक, प्रवासी श्रमिक, सीमित English वाले लोग।"
         flags={[
           "Urgency: &quot;you have 5 minutes&quot;, &quot;account will be blocked&quot;.",
           "Any OTP or PIN requested on a phone call.",
-          "Caller already knows your bank name, last 4 digits of account — this is NOT proof they are real (they bought leaked data).",
+          "Caller already knows your bank name, last 4 digits of account  -  this is NOT proof they are real (they bought leaked data).",
           "They tell you to ignore the SMS warning that says &quot;do not share OTP with anyone&quot;.",
           "They want you to walk to an ATM or open the bank app while they stay on call.",
         ]}
         flagsHi={[
           "जल्दी: &quot;5 मिनट हैं&quot;, &quot;खाता block हो जाएगा&quot;।",
           "फ़ोन call पर OTP या PIN माँगना।",
-          "कॉल करने वाले को आपके बैंक का नाम, खाते के अंतिम 4 अंक पहले से पता — यह उनके असली होने का सबूत नहीं है (leaked data ख़रीदा होगा)।",
+          "कॉल करने वाले को आपके बैंक का नाम, खाते के अंतिम 4 अंक पहले से पता  -  यह उनके असली होने का सबूत नहीं है (leaked data ख़रीदा होगा)।",
           "वे कहते हैं &quot;OTP किसी को न दें&quot; वाले SMS को न पढ़ें।",
           "आपसे कहते हैं कि call पर रहते हुए ATM जाएँ या bank app खोलें।",
         ]}
@@ -208,12 +208,12 @@ export default function TopScams2026Lesson() {
 
       <Scam
         n={3}
-        en="Fake customer care — Google search poisoning + AnyDesk"
-        hi="नकली customer care — Google search poisoning + AnyDesk"
-        how="You Google 'Swiggy customer care' / 'IRCTC refund' / 'Amazon support'. A sponsored or high-ranking result shows a fake number. The 'agent' is helpful at first, then says they need to help you via a 'bank verification app' — AnyDesk, TeamViewer or QuickSupport. Install + 9-digit code sharing = they see every OTP and empty your account."
-        howHi="आप Google पर 'Swiggy customer care' / 'IRCTC refund' / 'Amazon support' खोजते हैं। एक sponsored या ऊपर वाला result नकली नंबर दिखाता है। 'Agent' पहले मददगार लगता है, फिर कहता है 'bank verification app' से मदद करेंगे — AnyDesk, TeamViewer या QuickSupport। Install + 9-अंकीय code share = वे हर OTP देखते हैं और खाता खाली कर देते हैं।"
-        who="Anyone searching for support numbers — especially for food delivery, travel booking, e-commerce returns."
-        whoHi="कोई भी जो support नंबर खोजे — विशेष रूप से food delivery, travel booking, e-commerce return के लिए।"
+        en="Fake customer care  -  Google search poisoning + AnyDesk"
+        hi="नकली customer care  -  Google search poisoning + AnyDesk"
+        how="You Google 'Swiggy customer care' / 'IRCTC refund' / 'Amazon support'. A sponsored or high-ranking result shows a fake number. The 'agent' is helpful at first, then says they need to help you via a 'bank verification app'  -  AnyDesk, TeamViewer or QuickSupport. Install + 9-digit code sharing = they see every OTP and empty your account."
+        howHi="आप Google पर 'Swiggy customer care' / 'IRCTC refund' / 'Amazon support' खोजते हैं। एक sponsored या ऊपर वाला result नकली नंबर दिखाता है। 'Agent' पहले मददगार लगता है, फिर कहता है 'bank verification app' से मदद करेंगे  -  AnyDesk, TeamViewer या QuickSupport। Install + 9-अंकीय code share = वे हर OTP देखते हैं और खाता खाली कर देते हैं।"
+        who="Anyone searching for support numbers  -  especially for food delivery, travel booking, e-commerce returns."
+        whoHi="कोई भी जो support नंबर खोजे  -  विशेष रूप से food delivery, travel booking, e-commerce return के लिए।"
         flags={[
           "You searched the number on Google instead of getting it from the official app.",
           "Any customer care asks you to install AnyDesk / TeamViewer / QuickSupport. ZERO legitimate company does this in India in 2026.",
@@ -226,14 +226,14 @@ export default function TopScams2026Lesson() {
           "install के बाद screen पर दिखने वाला 9-अंकीय code माँगें।",
           "&quot;Refund खाता confirm&quot; करने के लिए bank app खोलने को कहें।",
         ]}
-        action="Get support numbers ONLY from inside the official app (Swiggy / Amazon / IRCTC / bank). If you already installed a remote app, turn OFF data and Wi-Fi, uninstall the app, change your bank password, and call 1930. Switching OFF data is more important than deleting the app — do it first."
-        actionHi="Support नंबर सिर्फ़ आधिकारिक app के अंदर से लें (Swiggy / Amazon / IRCTC / बैंक)। remote app install कर लिया हो तो data और Wi-Fi OFF करें, app uninstall करें, bank password बदलें, 1930 पर call करें। data बंद करना app delete करने से ज़्यादा ज़रूरी है — पहले यह करें।"
+        action="Get support numbers ONLY from inside the official app (Swiggy / Amazon / IRCTC / bank). If you already installed a remote app, turn OFF data and Wi-Fi, uninstall the app, change your bank password, and call 1930. Switching OFF data is more important than deleting the app  -  do it first."
+        actionHi="Support नंबर सिर्फ़ आधिकारिक app के अंदर से लें (Swiggy / Amazon / IRCTC / बैंक)। remote app install कर लिया हो तो data और Wi-Fi OFF करें, app uninstall करें, bank password बदलें, 1930 पर call करें। data बंद करना app delete करने से ज़्यादा ज़रूरी है  -  पहले यह करें।"
       />
 
       <Scam
         n={4}
-        en="QR code scam — &quot;receive&quot; that actually sends"
-        hi="QR code scam — &quot;लेने&quot; वाला असल में &quot;भेजने&quot; का"
+        en="QR code scam  -  &quot;receive&quot; that actually sends"
+        hi="QR code scam  -  &quot;लेने&quot; वाला असल में &quot;भेजने&quot; का"
         how="A buyer on OLX/Facebook Marketplace/Quikr says they want your used item. They offer the full price upfront. They send a &quot;payment request&quot; QR or ask you to scan a UPI link &quot;to receive&quot;. Scanning + entering PIN pays THEM. Also seen on fake &quot;refund&quot; links, &quot;prize&quot; QRs on WhatsApp, &quot;scholarship&quot; scanners."
         howHi="OLX/Facebook Marketplace/Quikr पर खरीदार आपकी पुरानी चीज़ ख़रीदने को तैयार होता है। पूरा दाम पहले देता है। &quot;Payment request&quot; QR भेजता है या UPI link scan करने को कहता है &quot;लेने के लिए&quot;। Scan + PIN से उन्हें पैसा जाता है। यही नकली &quot;refund&quot; links, WhatsApp पर &quot;inam&quot; QR, &quot;scholarship&quot; scanner में भी होता है।"
         who="OLX / Facebook Marketplace / Quikr sellers, students waiting for scholarships, anyone expecting a refund."
@@ -250,46 +250,46 @@ export default function TopScams2026Lesson() {
           "वे सिर्फ़ UPI ID नहीं, &quot;collect request&quot; या link भेजते हैं।",
           "&quot;अभी, अभी, अभी&quot; scan पूरा करने को दबाव डालते हैं।",
         ]}
-        action="Do not scan. Do not enter PIN. UPI PIN is only for sending money, never for receiving. For sales, ask the buyer to send to your UPI ID; you do not need to do anything. See Lesson: Safe UPI — 7 Rules for the full walk-through."
-        actionHi="Scan न करें। PIN न डालें। UPI PIN सिर्फ़ पैसा भेजने के लिए — लेने के लिए कभी नहीं। बेचते समय खरीदार से अपनी UPI ID पर भेजने को कहें; आपको कुछ नहीं करना। पूरा समझने के लिए पाठ: सुरक्षित UPI — 7 नियम।"
+        action="Do not scan. Do not enter PIN. UPI PIN is only for sending money, never for receiving. For sales, ask the buyer to send to your UPI ID; you do not need to do anything. See Lesson: Safe UPI  -  7 Rules for the full walk-through."
+        actionHi="Scan न करें। PIN न डालें। UPI PIN सिर्फ़ पैसा भेजने के लिए  -  लेने के लिए कभी नहीं। बेचते समय खरीदार से अपनी UPI ID पर भेजने को कहें; आपको कुछ नहीं करना। पूरा समझने के लिए पाठ: सुरक्षित UPI  -  7 नियम।"
       />
 
       <Scam
         n={5}
         en="&quot;Easy job&quot; / Telegram task fraud / WFH investment scam"
         hi="&quot;आसान नौकरी&quot; / Telegram task fraud / WFH investment scam"
-        how="SMS or WhatsApp: &quot;Earn ₹5,000 per day from home — like/review videos&quot;. You are added to a Telegram group. First 3 small tasks pay real money (₹100, ₹200). Then bigger tasks require you to &quot;invest&quot; ₹5,000 to ₹50,000 to unlock higher commissions. The &quot;withdrawal&quot; is blocked until you add more. Then the group vanishes."
-        howHi="SMS या WhatsApp: &quot;घर बैठे रोज़ ₹5,000 कमाएँ — video like/review करें&quot;। आपको Telegram group में जोड़ा जाता है। पहले 3 छोटे task असली पैसा देते हैं (₹100, ₹200)। फिर बड़े task के लिए ₹5,000 से ₹50,000 तक &quot;invest&quot; करना पड़ता है ज़्यादा कमीशन खोलने के लिए। &quot;Withdrawal&quot; तब तक रुका रहता है जब तक और न डालें। फिर group ग़ायब।"
-        who="Students, unemployed youth, homemakers, people with time and little cash — especially those looking for part-time income."
-        whoHi="छात्र, बेरोज़गार युवा, गृहिणियाँ, समय और थोड़ी पूँजी वाले — विशेषकर part-time आय ढूँढते लोग।"
+        how="SMS or WhatsApp: &quot;Earn ₹5,000 per day from home  -  like/review videos&quot;. You are added to a Telegram group. First 3 small tasks pay real money (₹100, ₹200). Then bigger tasks require you to &quot;invest&quot; ₹5,000 to ₹50,000 to unlock higher commissions. The &quot;withdrawal&quot; is blocked until you add more. Then the group vanishes."
+        howHi="SMS या WhatsApp: &quot;घर बैठे रोज़ ₹5,000 कमाएँ  -  video like/review करें&quot;। आपको Telegram group में जोड़ा जाता है। पहले 3 छोटे task असली पैसा देते हैं (₹100, ₹200)। फिर बड़े task के लिए ₹5,000 से ₹50,000 तक &quot;invest&quot; करना पड़ता है ज़्यादा कमीशन खोलने के लिए। &quot;Withdrawal&quot; तब तक रुका रहता है जब तक और न डालें। फिर group ग़ायब।"
+        who="Students, unemployed youth, homemakers, people with time and little cash  -  especially those looking for part-time income."
+        whoHi="छात्र, बेरोज़गार युवा, गृहिणियाँ, समय और थोड़ी पूँजी वाले  -  विशेषकर part-time आय ढूँढते लोग।"
         flags={[
           "Unsolicited SMS/WhatsApp promising easy daily income.",
           "A task invites you to a Telegram group with hundreds of &quot;members&quot; (mostly fake).",
-          "First few tasks really pay — this is the hook.",
+          "First few tasks really pay  -  this is the hook.",
           "Any step asks you to deposit your own money to &quot;unlock&quot; or &quot;upgrade&quot;.",
           "&quot;Mentor&quot; or &quot;manager&quot; messages privately, uses female profile photo, adds emotional pressure.",
         ]}
         flagsHi={[
           "माँगे बिना SMS/WhatsApp जो आसान रोज़ कमाई का वादा करे।",
           "Task आपको Telegram group में जोड़े जहाँ सैकड़ों &quot;सदस्य&quot; (ज़्यादातर नकली)।",
-          "पहले 2-3 task में सच में पैसा मिलता है — यही फ़ंदा है।",
+          "पहले 2-3 task में सच में पैसा मिलता है  -  यही फ़ंदा है।",
           "कोई step &quot;unlock&quot; या &quot;upgrade&quot; के लिए आपके पैसे जमा कराए।",
           "&quot;Mentor&quot; या &quot;manager&quot; निजी message करे, महिला profile photo use करे, भावनात्मक दबाव डाले।",
         ]}
-        action="Leave the group. Block all numbers. Never send money to earn money — a real job pays YOU, not the other way around. If you have already paid, call 1930 within 24 hours — the first transaction can often be reversed. Report the Telegram group at cybercrime.gov.in; include screenshots of the group link, the &quot;mentor&quot; profile, and every UPI transaction."
-        actionHi="Group से निकलें। सभी नंबर block करें। कमाने के लिए पैसा भेजना असली नौकरी नहीं है — असली नौकरी आपको pay करती है, उल्टा नहीं। पैसा दे चुके हों तो 24 घंटे में 1930 पर call करें — पहला transaction अक्सर वापस हो सकता है। Telegram group की cybercrime.gov.in पर शिकायत करें; group link, &quot;mentor&quot; profile और हर UPI transaction के screenshot लगाएँ।"
+        action="Leave the group. Block all numbers. Never send money to earn money  -  a real job pays YOU, not the other way around. If you have already paid, call 1930 within 24 hours  -  the first transaction can often be reversed. Report the Telegram group at cybercrime.gov.in; include screenshots of the group link, the &quot;mentor&quot; profile, and every UPI transaction."
+        actionHi="Group से निकलें। सभी नंबर block करें। कमाने के लिए पैसा भेजना असली नौकरी नहीं है  -  असली नौकरी आपको pay करती है, उल्टा नहीं। पैसा दे चुके हों तो 24 घंटे में 1930 पर call करें  -  पहला transaction अक्सर वापस हो सकता है। Telegram group की cybercrime.gov.in पर शिकायत करें; group link, &quot;mentor&quot; profile और हर UPI transaction के screenshot लगाएँ।"
       />
 
-      <H2 en="First 24 hours — your rescue window" hi="पहले 24 घंटे — आपकी बचाव खिड़की" />
+      <H2 en="First 24 hours  -  your rescue window" hi="पहले 24 घंटे  -  आपकी बचाव खिड़की" />
       <P
-        en="If any scam just happened, the money is often recoverable — but only if you act in the first 24 hours. In order:"
-        hi="कोई scam अभी-अभी हुआ है तो अक्सर पैसा वापस मिल सकता है — पर सिर्फ़ पहले 24 घंटे में। क्रम से:"
+        en="If any scam just happened, the money is often recoverable  -  but only if you act in the first 24 hours. In order:"
+        hi="कोई scam अभी-अभी हुआ है तो अक्सर पैसा वापस मिल सकता है  -  पर सिर्फ़ पहले 24 घंटे में। क्रम से:"
       />
       <ol className="mt-3 space-y-2 list-decimal ml-6 text-base" style={{ color: "rgba(26,34,56,0.9)" }}>
         <li>
-          <strong>Call 1930</strong> — national cyber-crime helpline, free, 24×7. Say the word &quot;fraud&quot; immediately.
+          <strong>Call 1930</strong>  -  national cyber-crime helpline, free, 24×7. Say the word &quot;fraud&quot; immediately.
           <div style={{ color: "rgba(26,34,56,0.6)" }}>
-            1930 पर call करें — राष्ट्रीय साइबर-क्राइम helpline, मुफ़्त, 24×7। &quot;Fraud&quot; शब्द तुरंत कहें।
+            1930 पर call करें  -  राष्ट्रीय साइबर-क्राइम helpline, मुफ़्त, 24×7। &quot;Fraud&quot; शब्द तुरंत कहें।
           </div>
         </li>
         <li>
@@ -302,9 +302,9 @@ export default function TopScams2026Lesson() {
           </div>
         </li>
         <li>
-          <strong>Call your bank&apos;s fraud line</strong> — number on the back of your debit card, or inside the bank app under &quot;Report fraud&quot;.
+          <strong>Call your bank&apos;s fraud line</strong>  -  number on the back of your debit card, or inside the bank app under &quot;Report fraud&quot;.
           <div style={{ color: "rgba(26,34,56,0.6)" }}>
-            बैंक की fraud helpline पर call करें — नंबर debit card के पीछे, या bank app में &quot;Report fraud&quot; में।
+            बैंक की fraud helpline पर call करें  -  नंबर debit card के पीछे, या bank app में &quot;Report fraud&quot; में।
           </div>
         </li>
         <li>
@@ -320,9 +320,9 @@ export default function TopScams2026Lesson() {
           </div>
         </li>
         <li>
-          <strong>Screenshot everything</strong> — calls, chats, UPI transactions, WhatsApp forwards, URLs. You will need these for the FIR.
+          <strong>Screenshot everything</strong>  -  calls, chats, UPI transactions, WhatsApp forwards, URLs. You will need these for the FIR.
           <div style={{ color: "rgba(26,34,56,0.6)" }}>
-            सब कुछ screenshot करें — call, chat, UPI transaction, WhatsApp forward, URLs। FIR में काम आएँगे।
+            सब कुछ screenshot करें  -  call, chat, UPI transaction, WhatsApp forward, URLs। FIR में काम आएँगे।
           </div>
         </li>
         <li>
@@ -346,9 +346,9 @@ export default function TopScams2026Lesson() {
           </div>
         </li>
         <li>
-          <strong>Make a &quot;call me first&quot; promise.</strong> Any phone call from &quot;bank&quot;, &quot;police&quot;, &quot;child in trouble&quot;, or &quot;prize&quot; — they call you before doing anything. Write your number on a sticky note by the landline.
+          <strong>Make a &quot;call me first&quot; promise.</strong> Any phone call from &quot;bank&quot;, &quot;police&quot;, &quot;child in trouble&quot;, or &quot;prize&quot;  -  they call you before doing anything. Write your number on a sticky note by the landline.
           <div style={{ color: "rgba(26,34,56,0.6)" }}>
-            &quot;पहले मुझे call करो&quot; का वादा लें। &quot;बैंक&quot;, &quot;पुलिस&quot;, &quot;बच्चा मुसीबत में&quot; या &quot;इनाम&quot; का कोई भी phone — कुछ भी करने से पहले वे आपको call करें। landline के पास एक चिट पर अपना नंबर चिपकाएँ।
+            &quot;पहले मुझे call करो&quot; का वादा लें। &quot;बैंक&quot;, &quot;पुलिस&quot;, &quot;बच्चा मुसीबत में&quot; या &quot;इनाम&quot; का कोई भी phone  -  कुछ भी करने से पहले वे आपको call करें। landline के पास एक चिट पर अपना नंबर चिपकाएँ।
           </div>
         </li>
         <li>
@@ -380,7 +380,7 @@ export default function TopScams2026Lesson() {
         right now, and we will not pay a single rupee.&quot; Then stay on the
         line with her, dial 1930 yourself on another phone, and walk her
         through blocking the scammer&apos;s number. This script works because
-        it attacks the two levers every Digital Arrest scam depends on —
+        it attacks the two levers every Digital Arrest scam depends on  - 
         isolation and urgency.
         <div style={{ color: "rgba(26,34,56,0.65)" }}>
           <strong>जवाब:</strong> (1) &quot;माँ, रुको। अभी bank app बंद करो। 2
@@ -389,8 +389,8 @@ export default function TopScams2026Lesson() {
           (3) &quot;उनसे call काटो। हम अभी साथ 1930 पर call करेंगे, एक रुपया
           नहीं देंगे।&quot; फिर उनसे call पर बनी रहें, दूसरे phone से 1930
           dial करें, और scammer का नंबर block कराएँ। यह script इसलिए काम करता
-          है क्योंकि यह हर Digital Arrest scam के दो आधार — अकेलापन और
-          जल्दबाज़ी — पर वार करता है।
+          है क्योंकि यह हर Digital Arrest scam के दो आधार  -  अकेलापन और
+          जल्दबाज़ी  -  पर वार करता है।
         </div>
       </div>
     </div>

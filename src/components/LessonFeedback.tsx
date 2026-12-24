@@ -9,11 +9,11 @@ type Verdict = "up" | "down" | null;
  *
  * Stores the verdict in localStorage under `digitarth-feedback-<slug>` so
  * the same person isn't prompted again on the same device. Nothing leaves
- * the browser — no network request, no analytics call — matching the
+ * the browser  -  no network request, no analytics call  -  matching the
  * site's "no data collected" privacy promise.
  *
  * The signal is useful to the reader themselves (they can see they marked
- * the lesson) and — when we ever ship a server-backed version — the
+ * the lesson) and  -  when we ever ship a server-backed version  -  the
  * localStorage key lets us import existing votes without re-prompting.
  */
 export default function LessonFeedback({ slug }: { slug: string }) {
@@ -36,7 +36,7 @@ export default function LessonFeedback({ slug }: { slug: string }) {
       try {
         localStorage.setItem(`digitarth-feedback-${slug}`, v);
       } catch {
-        // Ignore — the in-memory state still updates this view.
+        // Ignore  -  the in-memory state still updates this view.
       }
     }
   };
@@ -56,13 +56,13 @@ export default function LessonFeedback({ slug }: { slug: string }) {
           <span style={{ color: "rgba(26,34,56,0.75)" }}>
             {verdict === "up" ? (
               <>
-                <span className="lang-en">👍 Thanks — glad this helped.</span>
-                <span className="lang-hi">👍 धन्यवाद — खुशी हुई यह उपयोगी रहा।</span>
+                <span className="lang-en">👍 Thanks  -  glad this helped.</span>
+                <span className="lang-hi">👍 धन्यवाद  -  खुशी हुई यह उपयोगी रहा।</span>
               </>
             ) : (
               <>
-                <span className="lang-en">👎 Noted — we&rsquo;ll keep improving it.</span>
-                <span className="lang-hi">👎 ठीक है — हम इसे बेहतर करते रहेंगे।</span>
+                <span className="lang-en">👎 Noted  -  we&rsquo;ll keep improving it.</span>
+                <span className="lang-hi">👎 ठीक है  -  हम इसे बेहतर करते रहेंगे।</span>
               </>
             )}
           </span>

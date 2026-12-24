@@ -332,7 +332,7 @@ export default async function LessonPage({
         </div>
       )}
 
-      {/* Teach one person — pre-filled WhatsApp share */}
+      {/* Teach one person  -  pre-filled WhatsApp share */}
       {article.status === "published" && (
         <div
           className="no-print mt-10 rounded-2xl border-2 p-5 md:p-6"
@@ -382,7 +382,7 @@ export default async function LessonPage({
       {/* Private, on-device lesson feedback */}
       {article.status === "published" && <LessonFeedback slug={article.slug} />}
 
-      {/* Keep learning — Next in this track + Pair this with */}
+      {/* Keep learning  -  Next in this track + Pair this with */}
       {(() => {
         const trackList = articlesByTrack(article.track).filter(
           (a) => a.status === "published" && a.slug !== article.slug
@@ -463,7 +463,7 @@ export default async function LessonPage({
         </span>
         <a
           href={`https://wa.me/?text=${encodeURIComponent(
-            `${article.title.en} · ${article.title.hi} — https://digitarth.in/learn/${article.slug}`
+            `${article.title.en} · ${article.title.hi}  -  https://digitarth.in/learn/${article.slug}`
           )}`}
           target="_blank"
           rel="noopener noreferrer"

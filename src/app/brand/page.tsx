@@ -8,21 +8,21 @@ export const metadata: Metadata = {
 const variants = [
   {
     key: "A",
-    name: "Option A — Wordmark only",
+    name: "Option A  -  Wordmark only",
     Comp: WordmarkOnly,
     note: "Just the word. Typographic, minimal. Works at any size with no icon.",
   },
   {
     key: "B",
-    name: "Option B — Devanagari lockup",
+    name: "Option B  -  Devanagari lockup",
     Comp: DevanagariLockup,
     note: "Hindi दि glyph in a coral tile + Latin wordmark + Devanagari sub-line. Bilingual, Indian.",
   },
   {
     key: "C",
-    name: "Option C — Diya mark",
+    name: "Option C  -  Diya mark",
     Comp: DiyaMark,
-    note: "A diya (lamp) — knowledge lighting up Bharat. Coral flame, teal bowl, mustard glow. Warm, memorable.",
+    note: "A diya (lamp)  -  knowledge lighting up Bharat. Coral flame, teal bowl, mustard glow. Warm, memorable.",
   },
 ];
 
@@ -75,7 +75,7 @@ export default function BrandPage() {
                   {v.key}
                 </div>
                 <div className="mt-2 font-bold text-lg" style={{ color: "var(--ink)" }}>
-                  {v.name.split("—")[1]?.trim()}
+                  {v.name.split(" - ")[1]?.trim()}
                 </div>
                 <div className="mt-2 text-sm" style={{ color: "rgba(26,34,56,0.7)" }}>
                   {v.note}

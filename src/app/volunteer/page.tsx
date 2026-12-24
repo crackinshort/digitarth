@@ -86,7 +86,7 @@ export default function VolunteerPage() {
           <a className="text-sky-700 underline" href="mailto:info@digitarth.in">
             info@digitarth.in
           </a>{" "}
-          with your interests and availability — or use our{" "}
+          with your interests and availability  -  or use our{" "}
           <Link href="/contact" className="text-sky-700 underline">contact form</Link>.
         </p>
         <p className="lang-hi mt-2 text-slate-700">
@@ -94,7 +94,7 @@ export default function VolunteerPage() {
           <a className="text-sky-700 underline" href="mailto:info@digitarth.in">
             info@digitarth.in
           </a>{" "}
-          — या हमारा{" "}
+           -  या हमारा{" "}
           <Link href="/contact" className="text-sky-700 underline">contact form</Link>{" "}
           भरिए।
         </p>

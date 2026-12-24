@@ -107,8 +107,8 @@ export default function DigiLockerLesson() {
   return (
     <div>
       <Lede
-        en="DigiLocker is the government's free digital wallet for every document a citizen typically needs — Driving Licence, RC, PAN, 10th/12th marksheet, Aadhaar, insurance, income certificate. Under IT Act Rule 9A, a DigiLocker document is legally EQUAL to the original — no attestation, no photocopy. Every traffic cop, airline check-in counter, university admission desk and bank branch in India has been required to accept it since 2023. This 7-minute lesson gets you set up, shows which documents fetch automatically, how to safely share one doc without opening your whole wallet, and the common mistake that makes a DigiLocker file useless."
-        hi="DigiLocker सरकार की मुफ़्त digital wallet है — नागरिक को जो भी document आमतौर पर चाहिए — Driving Licence, RC, PAN, 10वीं/12वीं marksheet, आधार, बीमा, आय प्रमाण पत्र। IT Act Rule 9A के तहत DigiLocker का document मूल के बराबर मान्य है — attestation नहीं, photocopy नहीं। 2023 से भारत के हर traffic पुलिस, airline check-in, विश्वविद्यालय admission desk और bank शाखा को इसे स्वीकार करना अनिवार्य है। यह 7 मिनट का पाठ आपका account सेट करता है, बताता है कौन-से document ख़ुद-ब-ख़ुद आ जाते हैं, एक doc कैसे सुरक्षित share करें बिना पूरी wallet खोले, और वह आम ग़लती जो DigiLocker file को बेकार बना देती है।"
+        en="DigiLocker is the government's free digital wallet for every document a citizen typically needs  -  Driving Licence, RC, PAN, 10th/12th marksheet, Aadhaar, insurance, income certificate. Under IT Act Rule 9A, a DigiLocker document is legally EQUAL to the original  -  no attestation, no photocopy. Every traffic cop, airline check-in counter, university admission desk and bank branch in India has been required to accept it since 2023. This 7-minute lesson gets you set up, shows which documents fetch automatically, how to safely share one doc without opening your whole wallet, and the common mistake that makes a DigiLocker file useless."
+        hi="DigiLocker सरकार की मुफ़्त digital wallet है  -  नागरिक को जो भी document आमतौर पर चाहिए  -  Driving Licence, RC, PAN, 10वीं/12वीं marksheet, आधार, बीमा, आय प्रमाण पत्र। IT Act Rule 9A के तहत DigiLocker का document मूल के बराबर मान्य है  -  attestation नहीं, photocopy नहीं। 2023 से भारत के हर traffic पुलिस, airline check-in, विश्वविद्यालय admission desk और bank शाखा को इसे स्वीकार करना अनिवार्य है। यह 7 मिनट का पाठ आपका account सेट करता है, बताता है कौन-से document ख़ुद-ब-ख़ुद आ जाते हैं, एक doc कैसे सुरक्षित share करें बिना पूरी wallet खोले, और वह आम ग़लती जो DigiLocker file को बेकार बना देती है।"
       />
 
       <Callout tone="info" title="The one rule that makes DigiLocker legal" titleHi="एक नियम जो DigiLocker को क़ानूनी बनाता है">
@@ -128,7 +128,7 @@ export default function DigiLockerLesson() {
         </span>
       </Callout>
 
-      <H2 en="Setup — 10 minutes, one-time" hi="Setup — 10 मिनट, एक बार" />
+      <H2 en="Setup  -  10 minutes, one-time" hi="Setup  -  10 मिनट, एक बार" />
 
       <Step
         n={1}
@@ -148,10 +148,10 @@ export default function DigiLockerLesson() {
 
       <Step
         n={3}
-        en="Fetch your documents — most are automatic."
-        hi="अपने document लाएँ — ज़्यादातर ख़ुद-ब-ख़ुद आते हैं।"
-        detail="Go to 'Issued Documents' tab → search or browse by issuer. Tap each one you want — PAN, Driving Licence, RC, 10th marksheet, 12th marksheet, Aadhaar, Policy document, Ration card. Each fetch takes a few seconds. For items that need a reference number (DL number, RC number, CBSE roll number), keep them handy."
-        detailHi="'Issued Documents' tab → जारीकर्ता से खोजें या ब्राउज़ करें। जो चाहिए उस पर tap करें — PAN, Driving Licence, RC, 10वीं marksheet, 12वीं marksheet, आधार, policy document, राशन कार्ड। हर एक कुछ सेकंड में आ जाता है। जिनमें reference number चाहिए (DL number, RC number, CBSE roll number) वे पास रखें।"
+        en="Fetch your documents  -  most are automatic."
+        hi="अपने document लाएँ  -  ज़्यादातर ख़ुद-ब-ख़ुद आते हैं।"
+        detail="Go to 'Issued Documents' tab → search or browse by issuer. Tap each one you want  -  PAN, Driving Licence, RC, 10th marksheet, 12th marksheet, Aadhaar, Policy document, Ration card. Each fetch takes a few seconds. For items that need a reference number (DL number, RC number, CBSE roll number), keep them handy."
+        detailHi="'Issued Documents' tab → जारीकर्ता से खोजें या ब्राउज़ करें। जो चाहिए उस पर tap करें  -  PAN, Driving Licence, RC, 10वीं marksheet, 12वीं marksheet, आधार, policy document, राशन कार्ड। हर एक कुछ सेकंड में आ जाता है। जिनमें reference number चाहिए (DL number, RC number, CBSE roll number) वे पास रखें।"
       />
 
       <Step
@@ -162,15 +162,15 @@ export default function DigiLockerLesson() {
         detailHi="Settings → Security Settings → fingerprint/face unlock चालू करें, 1 मिनट बाद auto-lock चालू करें। कोई आपका phone उठा भी ले, तो biometric या PIN के बिना DigiLocker नहीं खोल सकता।"
       />
 
-      <H2 en="What you can fetch today — top 10 for most Indians" hi="आज क्या ला सकते हैं — ज़्यादातर भारतीयों के लिए top 10" />
+      <H2 en="What you can fetch today  -  top 10 for most Indians" hi="आज क्या ला सकते हैं  -  ज़्यादातर भारतीयों के लिए top 10" />
 
       <DocCard
         title="Driving Licence (DL)"
         titleHi="Driving Licence (DL)"
         issuer="Issued by: Ministry of Road Transport & Highways (MoRTH)"
         issuerHi="जारी करने वाला: Ministry of Road Transport & Highways (MoRTH)"
-        useCase="Every traffic stop in India since 2018. Show the DigiLocker DL on your screen — the officer cannot legally ask for a physical card if you have the digital one from DigiLocker or mParivahan."
-        useCaseHi="2018 से भारत में हर traffic stop पर मान्य। screen पर DigiLocker का DL दिखाएँ — DigiLocker या mParivahan में digital DL हो तो officer क़ानूनन physical card नहीं माँग सकता।"
+        useCase="Every traffic stop in India since 2018. Show the DigiLocker DL on your screen  -  the officer cannot legally ask for a physical card if you have the digital one from DigiLocker or mParivahan."
+        useCaseHi="2018 से भारत में हर traffic stop पर मान्य। screen पर DigiLocker का DL दिखाएँ  -  DigiLocker या mParivahan में digital DL हो तो officer क़ानूनन physical card नहीं माँग सकता।"
       />
 
       <DocCard
@@ -250,8 +250,8 @@ export default function DigiLockerLesson() {
         titleHi="Property tax रसीद, बिजली / पानी का बिल"
         issuer="Issued by: Several municipal corporations and state utilities"
         issuerHi="जारी करने वाला: कई नगर निगम और राज्य utility"
-        useCase="Address proof — sometimes accepted where Aadhaar address is outdated."
-        useCaseHi="पता प्रमाण — कभी-कभी वहाँ स्वीकृत जहाँ आधार का पता पुराना हो।"
+        useCase="Address proof  -  sometimes accepted where Aadhaar address is outdated."
+        useCaseHi="पता प्रमाण  -  कभी-कभी वहाँ स्वीकृत जहाँ आधार का पता पुराना हो।"
       />
 
       <H2 en="How to share ONE document safely (without opening your wallet)" hi="एक document सुरक्षित कैसे share करें (बिना पूरी wallet खोले)" />
@@ -272,7 +272,7 @@ export default function DigiLockerLesson() {
         n={2}
         en="QR code (for in-person counters)"
         hi="QR code (in-person counter के लिए)"
-        detail="Open the document → 'Show QR'. The counter staff scans it with their own DigiLocker Verifier app. Verified in 2 seconds — their verification record is stored, your document stays on your phone only."
+        detail="Open the document → 'Show QR'. The counter staff scans it with their own DigiLocker Verifier app. Verified in 2 seconds  -  their verification record is stored, your document stays on your phone only."
         detailHi="Document खोलें → 'Show QR'। counter staff अपने DigiLocker Verifier app से scan करता है। 2 सेकंड में verify। उनका verification record रह जाता है, आपका document आपके phone में ही रहता है।"
       />
 
@@ -286,33 +286,33 @@ export default function DigiLockerLesson() {
 
       <H2 en="The common mistake that makes DigiLocker useless" hi="वो आम ग़लती जो DigiLocker को बेकार बना देती है" />
       <Callout tone="danger" title="Printing a DigiLocker document and handing in the printout" titleHi="DigiLocker का document print कर photocopy देना">
-        A printed DigiLocker PDF is a photocopy. The counter has every right to reject it, because they can&apos;t verify the signature on paper. ALWAYS show the live document on your phone, let them scan the QR, or share the link. If they insist on a printout, print it AND show the live app — ask them to scan the QR on the printout (every DigiLocker PDF has one).
+        A printed DigiLocker PDF is a photocopy. The counter has every right to reject it, because they can&apos;t verify the signature on paper. ALWAYS show the live document on your phone, let them scan the QR, or share the link. If they insist on a printout, print it AND show the live app  -  ask them to scan the QR on the printout (every DigiLocker PDF has one).
         <br />
         <span style={{ color: "rgba(26,34,56,0.6)" }}>
-          Print किया हुआ DigiLocker PDF photocopy है। counter को उसे अस्वीकार करने का पूरा अधिकार है क्योंकि कागज़ पर signature verify नहीं हो सकता। हमेशा phone पर live document दिखाएँ, उन्हें QR scan करने दें, या link share करें। printout पर ज़िद हो तो printout दें और साथ live app भी दिखाएँ — printout पर छपे QR को scan करने को कहें (हर DigiLocker PDF पर एक होता है)।
+          Print किया हुआ DigiLocker PDF photocopy है। counter को उसे अस्वीकार करने का पूरा अधिकार है क्योंकि कागज़ पर signature verify नहीं हो सकता। हमेशा phone पर live document दिखाएँ, उन्हें QR scan करने दें, या link share करें। printout पर ज़िद हो तो printout दें और साथ live app भी दिखाएँ  -  printout पर छपे QR को scan करने को कहें (हर DigiLocker PDF पर एक होता है)।
         </span>
       </Callout>
 
       <H2 en="If a counter refuses your DigiLocker document" hi="कोई counter DigiLocker document ना ले तो" />
       <P
         en="Since January 2016 (MeitY Rule 9A notification) and reinforced in 2023, every central and state government department, bank, insurance company, airline check-in, and most private employers are LEGALLY REQUIRED to accept DigiLocker Issued documents in place of originals or attested photocopies. If they refuse:"
-        hi="जनवरी 2016 (MeitY Rule 9A अधिसूचना) से और 2023 में फिर से — हर केंद्र/राज्य सरकारी विभाग, bank, insurance कंपनी, airline check-in, और ज़्यादातर निजी employer क़ानूनी रूप से DigiLocker Issued document को मूल या attested photocopy के बदले स्वीकार करने को बाध्य हैं। मना करें तो:"
+        hi="जनवरी 2016 (MeitY Rule 9A अधिसूचना) से और 2023 में फिर से  -  हर केंद्र/राज्य सरकारी विभाग, bank, insurance कंपनी, airline check-in, और ज़्यादातर निजी employer क़ानूनी रूप से DigiLocker Issued document को मूल या attested photocopy के बदले स्वीकार करने को बाध्य हैं। मना करें तो:"
       />
       <ol className="mt-3 space-y-2 list-decimal ml-6 text-base" style={{ color: "rgba(26,34,56,0.9)" }}>
         <li>
-          <strong>Show them the official notification</strong> — screenshot from{" "}
+          <strong>Show them the official notification</strong>  -  screenshot from{" "}
           <a href="https://www.digilocker.gov.in/" target="_blank" rel="noopener noreferrer" style={{ color: "var(--teal-700)", textDecoration: "underline" }}>
             digilocker.gov.in
           </a>{" "}
           &quot;Why DigiLocker&quot; → &quot;Government notification&quot;.
           <div style={{ color: "rgba(26,34,56,0.6)" }}>
-            उन्हें आधिकारिक अधिसूचना दिखाएँ — digilocker.gov.in → &quot;Why DigiLocker&quot; → &quot;Government notification&quot; का screenshot।
+            उन्हें आधिकारिक अधिसूचना दिखाएँ  -  digilocker.gov.in → &quot;Why DigiLocker&quot; → &quot;Government notification&quot; का screenshot।
           </div>
         </li>
         <li>
-          <strong>Ask them to scan the QR</strong> — their own DigiLocker Verifier app does it in 2 seconds.
+          <strong>Ask them to scan the QR</strong>  -  their own DigiLocker Verifier app does it in 2 seconds.
           <div style={{ color: "rgba(26,34,56,0.6)" }}>
-            उनसे QR scan करने को कहें — उनकी अपनी DigiLocker Verifier app 2 सेकंड में करती है।
+            उनसे QR scan करने को कहें  -  उनकी अपनी DigiLocker Verifier app 2 सेकंड में करती है।
           </div>
         </li>
         <li>
@@ -337,9 +337,9 @@ export default function DigiLockerLesson() {
         hi="Traffic signal पर रोके गए। constable आपकी Driving Licence माँगते हैं। आप DigiLocker खोलकर screen पर DL दिखाते हैं। constable कहते हैं 'मुझे original चाहिए, mobile वाला नहीं चलेगा।' क्या करेंगे, और क़ानून क्या कहता है?"
       />
       <div className="mt-3 rounded-xl p-4 text-sm" style={{ background: "rgba(13,148,136,0.08)", color: "rgba(26,34,56,0.9)" }}>
-        <strong>Answer:</strong> Politely stand your ground. MoRTH&apos;s Rule 139 of the Motor Vehicles Rules — notified again on 2 August 2018 — makes a DL (or RC, or PUC) shown on DigiLocker or mParivahan LEGALLY EQUAL to the physical card. You are NOT required to produce a plastic DL. Say: &quot;Sir/Madam, under Rule 139 and the MoRTH circular of August 2018, a DigiLocker DL is treated as the original. Please scan the QR using the mParivahan Verifier.&quot; Offer the QR. If they still refuse, note their name and badge number, and file a grievance on pgportal.gov.in — do not pay any &quot;fine&quot; in cash. Every challan for &quot;no DL&quot; issued over a valid DigiLocker DL has been struck down on appeal.
+        <strong>Answer:</strong> Politely stand your ground. MoRTH&apos;s Rule 139 of the Motor Vehicles Rules  -  notified again on 2 August 2018  -  makes a DL (or RC, or PUC) shown on DigiLocker or mParivahan LEGALLY EQUAL to the physical card. You are NOT required to produce a plastic DL. Say: &quot;Sir/Madam, under Rule 139 and the MoRTH circular of August 2018, a DigiLocker DL is treated as the original. Please scan the QR using the mParivahan Verifier.&quot; Offer the QR. If they still refuse, note their name and badge number, and file a grievance on pgportal.gov.in  -  do not pay any &quot;fine&quot; in cash. Every challan for &quot;no DL&quot; issued over a valid DigiLocker DL has been struck down on appeal.
         <div style={{ color: "rgba(26,34,56,0.65)" }}>
-          <strong>जवाब:</strong> विनम्रता से अडिग रहें। MoRTH के Motor Vehicles Rules के Rule 139 — जिसकी अधिसूचना 2 अगस्त 2018 को फिर से हुई — DigiLocker या mParivahan पर दिखाया DL (या RC, या PUC) physical card के बराबर क़ानूनन मान्य है। plastic DL देना ज़रूरी नहीं। कहें: &quot;Sir/Madam, Rule 139 और अगस्त 2018 के MoRTH circular के तहत DigiLocker DL मूल माना जाता है। कृपया mParivahan Verifier से QR scan कीजिए।&quot; QR दें। फिर भी मना करें तो उनका नाम और badge नंबर नोट करें, और pgportal.gov.in पर शिकायत करें — नक़द कोई &quot;जुर्माना&quot; न दें। DigiLocker में वैध DL होते हुए भी काटे गए हर challan को अपील में रद्द किया गया है।
+          <strong>जवाब:</strong> विनम्रता से अडिग रहें। MoRTH के Motor Vehicles Rules के Rule 139  -  जिसकी अधिसूचना 2 अगस्त 2018 को फिर से हुई  -  DigiLocker या mParivahan पर दिखाया DL (या RC, या PUC) physical card के बराबर क़ानूनन मान्य है। plastic DL देना ज़रूरी नहीं। कहें: &quot;Sir/Madam, Rule 139 और अगस्त 2018 के MoRTH circular के तहत DigiLocker DL मूल माना जाता है। कृपया mParivahan Verifier से QR scan कीजिए।&quot; QR दें। फिर भी मना करें तो उनका नाम और badge नंबर नोट करें, और pgportal.gov.in पर शिकायत करें  -  नक़द कोई &quot;जुर्माना&quot; न दें। DigiLocker में वैध DL होते हुए भी काटे गए हर challan को अपील में रद्द किया गया है।
         </div>
       </div>
     </div>

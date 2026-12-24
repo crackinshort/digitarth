@@ -9,7 +9,7 @@ type Heading = { id: string; text: string };
  * and as a collapsible block on mobile. Scans the article body for <h2>
  * elements on mount, auto-assigns ids where missing, and renders a jump list.
  *
- * Only shows when the lesson has 4+ H2 sections — shorter lessons don't
+ * Only shows when the lesson has 4+ H2 sections  -  shorter lessons don't
  * benefit from a TOC and it just adds clutter.
  */
 export default function LessonTOC() {

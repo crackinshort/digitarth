@@ -86,19 +86,19 @@ export default function AiForTeachersLesson() {
   return (
     <div>
       <Lede
-        en="AI can give a teacher back 5 to 7 hours a week — on lesson planning, differentiated worksheets, parent letters, and quick feedback. NEP 2020 and NCERT's AI curriculum both encourage classroom use. But school settings need their own rules. This starter kit gives you three practical teacher workflows, three activities you can run with students tomorrow, a ready 40-minute lesson plan, a parent handout, and the non-negotiable boundaries — all without needing prior AI experience."
-        hi="AI शिक्षक को हफ़्ते में 5 से 7 घंटे वापस दे सकती है — पाठ योजना, differentiated worksheet, अभिभावक पत्र और त्वरित feedback में। NEP 2020 और NCERT का AI पाठ्यक्रम दोनों कक्षा में इसके उपयोग को प्रोत्साहित करते हैं। पर स्कूल के अपने नियम चाहिए। यह starter kit तीन व्यावहारिक teacher workflow, तीन कक्षा गतिविधियाँ, एक 40-मिनट की तैयार पाठ योजना, एक अभिभावक हैंडआउट और वो सीमाएँ देती है जिन्हें कभी नहीं तोड़ना — किसी पूर्व AI अनुभव की ज़रूरत नहीं।"
+        en="AI can give a teacher back 5 to 7 hours a week  -  on lesson planning, differentiated worksheets, parent letters, and quick feedback. NEP 2020 and NCERT's AI curriculum both encourage classroom use. But school settings need their own rules. This starter kit gives you three practical teacher workflows, three activities you can run with students tomorrow, a ready 40-minute lesson plan, a parent handout, and the non-negotiable boundaries  -  all without needing prior AI experience."
+        hi="AI शिक्षक को हफ़्ते में 5 से 7 घंटे वापस दे सकती है  -  पाठ योजना, differentiated worksheet, अभिभावक पत्र और त्वरित feedback में। NEP 2020 और NCERT का AI पाठ्यक्रम दोनों कक्षा में इसके उपयोग को प्रोत्साहित करते हैं। पर स्कूल के अपने नियम चाहिए। यह starter kit तीन व्यावहारिक teacher workflow, तीन कक्षा गतिविधियाँ, एक 40-मिनट की तैयार पाठ योजना, एक अभिभावक हैंडआउट और वो सीमाएँ देती है जिन्हें कभी नहीं तोड़ना  -  किसी पूर्व AI अनुभव की ज़रूरत नहीं।"
       />
 
       <Callout tone="info" title="The teacher's golden rule" titleHi="शिक्षक का सुनहरा नियम">
         <strong>
-          AI is a teaching assistant — never the teacher. It drafts; you
+          AI is a teaching assistant  -  never the teacher. It drafts; you
           decide. It suggests; you verify. It generates; you choose what
           actually reaches the child.
         </strong>
         <br />
         <span style={{ color: "rgba(26,34,56,0.6)" }}>
-          AI सहायक है — शिक्षक नहीं। वह draft करती है; आप तय करते हैं। वह सुझाव देती है; आप जाँचते हैं। वह बनाती है; आप तय करते हैं कि बच्चे तक क्या पहुँचे।
+          AI सहायक है  -  शिक्षक नहीं। वह draft करती है; आप तय करते हैं। वह सुझाव देती है; आप जाँचते हैं। वह बनाती है; आप तय करते हैं कि बच्चे तक क्या पहुँचे।
         </span>
       </Callout>
 
@@ -106,13 +106,13 @@ export default function AiForTeachersLesson() {
 
       <Block tone="teal" tag="Workflow 1" tagHi="Workflow 1" title="Differentiated worksheet from one textbook chapter">
         <P
-          en="Give AI one chapter of your textbook, and ask for three versions of the same worksheet — one easier, one on-grade, one advanced. Review, edit, print."
-          hi="AI को textbook का एक chapter दें, और एक ही worksheet के तीन संस्करण माँगें — एक आसान, एक कक्षा के level पर, एक उन्नत। पढ़ें, संपादित करें, print करें।"
+          en="Give AI one chapter of your textbook, and ask for three versions of the same worksheet  -  one easier, one on-grade, one advanced. Review, edit, print."
+          hi="AI को textbook का एक chapter दें, और एक ही worksheet के तीन संस्करण माँगें  -  एक आसान, एक कक्षा के level पर, एक उन्नत। पढ़ें, संपादित करें, print करें।"
         />
         <PromptBox>
 {`Act as a CBSE Class 7 Science teacher with 10 years' experience.
 
-Task: Create THREE versions of a worksheet on the chapter below — same topic, three difficulty levels. Each worksheet has 8 questions: 3 MCQ, 3 short-answer, 2 one-mark diagrams.
+Task: Create THREE versions of a worksheet on the chapter below  -  same topic, three difficulty levels. Each worksheet has 8 questions: 3 MCQ, 3 short-answer, 2 one-mark diagrams.
 
 Level 1 (support): simple English, picture-first, one-word blanks, for students 1-2 years below grade level.
 Level 2 (grade): standard CBSE Class 7 level.
@@ -127,10 +127,10 @@ Do not invent any fact that is not in the chapter. If a question needs outside c
         </PromptBox>
       </Block>
 
-      <Block tone="teal" tag="Workflow 2" tagHi="Workflow 2" title="Parent–teacher letter in Hindi + English">
+      <Block tone="teal" tag="Workflow 2" tagHi="Workflow 2" title="Parent - teacher letter in Hindi + English">
         <P
-          en="One letter, two languages, polite and specific — for absence follow-ups, progress updates, PTM invitations, discipline notes."
-          hi="एक पत्र, दो भाषाएँ, विनम्र और स्पष्ट — अनुपस्थिति follow-up, प्रगति अपडेट, PTM आमंत्रण, अनुशासन note के लिए।"
+          en="One letter, two languages, polite and specific  -  for absence follow-ups, progress updates, PTM invitations, discipline notes."
+          hi="एक पत्र, दो भाषाएँ, विनम्र और स्पष्ट  -  अनुपस्थिति follow-up, प्रगति अपडेट, PTM आमंत्रण, अनुशासन note के लिए।"
         />
         <PromptBox>
 {`Act as a Class 5 class teacher at a Delhi CBSE school.
@@ -169,16 +169,16 @@ Task: Create a simple grading rubric for a Class 8 "my summer vacation" essay (1
 
 Format: plain markdown. Keep each template under 40 words. Hindi translation of each template below the English.
 
-The templates should not name the child or the mark — I will fill those in.`}
+The templates should not name the child or the mark  -  I will fill those in.`}
         </PromptBox>
       </Block>
 
       <H2 en="Three classroom activities (ready to run)" hi="तीन कक्षा गतिविधियाँ (चलाने के लिए तैयार)" />
 
-      <Block tone="coral" tag="Activity 1" tagHi="गतिविधि 1" title="&quot;AI vs me&quot; — spot the AI essay (Class 7+, 25 min)">
+      <Block tone="coral" tag="Activity 1" tagHi="गतिविधि 1" title="&quot;AI vs me&quot;  -  spot the AI essay (Class 7+, 25 min)">
         <P
-          en="Give students two short paragraphs on the same topic — one you wrote, one AI-generated. Ask them to identify which is which and list 3 clues. Then reveal, and discuss."
-          hi="छात्रों को एक ही विषय पर दो short paragraph दें — एक आपका, एक AI का। पहचानने को कहें और 3 सुराग लिखवाएँ। फिर उत्तर बताएँ, चर्चा करें।"
+          en="Give students two short paragraphs on the same topic  -  one you wrote, one AI-generated. Ask them to identify which is which and list 3 clues. Then reveal, and discuss."
+          hi="छात्रों को एक ही विषय पर दो short paragraph दें  -  एक आपका, एक AI का। पहचानने को कहें और 3 सुराग लिखवाएँ। फिर उत्तर बताएँ, चर्चा करें।"
         />
         <div className="mt-3 text-sm" style={{ color: "rgba(26,34,56,0.75)" }}>
           <strong>Why it works:</strong> Students learn AI's tells (over-formal, repetitive, generic examples, no local flavour) without being told. Outcome: critical reading, not blind trust.
@@ -190,8 +190,8 @@ The templates should not name the child or the mark — I will fill those in.`}
 
       <Block tone="coral" tag="Activity 2" tagHi="गतिविधि 2" title="&quot;Myth vs Fact&quot; cards (Class 6+, 40 min)">
         <P
-          en="Students work in pairs. Each pair is given one common AI myth (printed on a card). Their task: in 20 minutes, verify it using two sources — one AI chatbot, one official source (pib.gov.in, meity.gov.in, ncert.nic.in). Then a 2-minute presentation to class."
-          hi="जोड़ी में काम करें। हर जोड़ी को एक आम AI myth (card पर छपा) मिले। 20 मिनट में दो स्रोतों से verify करें — एक AI chatbot, एक आधिकारिक स्रोत (pib.gov.in, meity.gov.in, ncert.nic.in)। फिर कक्षा के सामने 2 मिनट की प्रस्तुति।"
+          en="Students work in pairs. Each pair is given one common AI myth (printed on a card). Their task: in 20 minutes, verify it using two sources  -  one AI chatbot, one official source (pib.gov.in, meity.gov.in, ncert.nic.in). Then a 2-minute presentation to class."
+          hi="जोड़ी में काम करें। हर जोड़ी को एक आम AI myth (card पर छपा) मिले। 20 मिनट में दो स्रोतों से verify करें  -  एक AI chatbot, एक आधिकारिक स्रोत (pib.gov.in, meity.gov.in, ncert.nic.in)। फिर कक्षा के सामने 2 मिनट की प्रस्तुति।"
         />
         <div className="mt-3 text-sm" style={{ color: "rgba(26,34,56,0.75)" }}>
           <strong>Myth examples to put on cards:</strong> &quot;AI reads your mind&quot;, &quot;AI is always right&quot;, &quot;AI will take all jobs by 2030&quot;, &quot;AI can predict exam questions&quot;, &quot;AI knows every answer because it reads the internet live&quot;, &quot;AI understands Hindi exactly like a Hindi teacher&quot;.
@@ -207,15 +207,15 @@ The templates should not name the child or the mark — I will fill those in.`}
           hi="हर छात्र (या एक phone वाली जोड़ी) को इस हफ़्ते के chapter से एक कठिन concept दें। काम: AI से इसे Class 3 बच्चे को समझाने के लिए तीन अलग prompt लिखें। जवाबों की तुलना करें। चर्चा: सबसे अच्छा prompt क्यों अच्छा था?"
         />
         <div className="mt-3 text-sm" style={{ color: "rgba(26,34,56,0.75)" }}>
-          <strong>Why it works:</strong> Students experience that AI is not a magic box — the quality of the output depends on them. This is the single most important AI-literacy habit.
+          <strong>Why it works:</strong> Students experience that AI is not a magic box  -  the quality of the output depends on them. This is the single most important AI-literacy habit.
           <div className="mt-1" style={{ color: "rgba(26,34,56,0.55)" }}>
-            <strong>क्यों काम करता है:</strong> छात्र अनुभव करते हैं कि AI जादू की पेटी नहीं है — जवाब की quality उन पर निर्भर है। यही सबसे ज़रूरी AI-literacy आदत है।
+            <strong>क्यों काम करता है:</strong> छात्र अनुभव करते हैं कि AI जादू की पेटी नहीं है  -  जवाब की quality उन पर निर्भर है। यही सबसे ज़रूरी AI-literacy आदत है।
           </div>
         </div>
       </Block>
 
-      <H2 en="A 40-minute lesson plan — ready to use" hi="40 मिनट की पाठ योजना — तैयार है" />
-      <Block tone="mustard" tag="Lesson plan" tagHi="पाठ योजना" title="&quot;What is AI and how do we use it responsibly?&quot; — Class 8 to 10">
+      <H2 en="A 40-minute lesson plan  -  ready to use" hi="40 मिनट की पाठ योजना  -  तैयार है" />
+      <Block tone="mustard" tag="Lesson plan" tagHi="पाठ योजना" title="&quot;What is AI and how do we use it responsibly?&quot;  -  Class 8 to 10">
         <H3>Objectives (students will be able to):</H3>
         <ul className="mt-2 space-y-1 list-disc ml-6 text-sm" style={{ color: "rgba(26,34,56,0.85)" }}>
           <li>Define AI in one sentence without jargon.</li>
@@ -234,12 +234,12 @@ The templates should not name the child or the mark — I will fill those in.`}
 
         <H3>Flow (40 minutes):</H3>
         <ol className="mt-2 space-y-2 list-decimal ml-6 text-sm" style={{ color: "rgba(26,34,56,0.9)" }}>
-          <li><strong>Hook — 5 min.</strong> Ask: &quot;Raise your hand if you used Google Maps today. YouTube? UPI? WhatsApp translate?&quot; Then: &quot;Congratulations — you all used AI today.&quot;</li>
-          <li><strong>One-sentence definition — 5 min.</strong> Write on board: <em>AI is a program that finds patterns in huge amounts of examples and uses those patterns to guess the answer to a new question.</em> Read aloud, ask students to repeat in their own words.</li>
-          <li><strong>Three kinds of AI — 10 min.</strong> Draw a 3-column table: Recommendation (YouTube Up Next), Recognition (Google Lens), Generation (ChatGPT). Students fill in one more example per column.</li>
-          <li><strong>Myth vs fact — 10 min.</strong> Pick 3 myths. For each, do a quick thumbs-up / thumbs-down vote. Reveal fact. Short discussion.</li>
-          <li><strong>R-T-C-F practice — 8 min.</strong> One class task: &quot;ask AI to draft a thank-you note to the school peon&quot;. In pairs, students write the 4 parts. Share two or three on the board.</li>
-          <li><strong>Close — 2 min.</strong> Three things we will never type into a chatbot: Aadhaar number, OTP, password. Stand, say it together.</li>
+          <li><strong>Hook  -  5 min.</strong> Ask: &quot;Raise your hand if you used Google Maps today. YouTube? UPI? WhatsApp translate?&quot; Then: &quot;Congratulations  -  you all used AI today.&quot;</li>
+          <li><strong>One-sentence definition  -  5 min.</strong> Write on board: <em>AI is a program that finds patterns in huge amounts of examples and uses those patterns to guess the answer to a new question.</em> Read aloud, ask students to repeat in their own words.</li>
+          <li><strong>Three kinds of AI  -  10 min.</strong> Draw a 3-column table: Recommendation (YouTube Up Next), Recognition (Google Lens), Generation (ChatGPT). Students fill in one more example per column.</li>
+          <li><strong>Myth vs fact  -  10 min.</strong> Pick 3 myths. For each, do a quick thumbs-up / thumbs-down vote. Reveal fact. Short discussion.</li>
+          <li><strong>R-T-C-F practice  -  8 min.</strong> One class task: &quot;ask AI to draft a thank-you note to the school peon&quot;. In pairs, students write the 4 parts. Share two or three on the board.</li>
+          <li><strong>Close  -  2 min.</strong> Three things we will never type into a chatbot: Aadhaar number, OTP, password. Stand, say it together.</li>
         </ol>
 
         <H3>Homework:</H3>
@@ -248,7 +248,7 @@ The templates should not name the child or the mark — I will fill those in.`}
         </p>
       </Block>
 
-      <H2 en="Academic integrity — what to tell students" hi="शैक्षणिक सत्यनिष्ठा — छात्रों को क्या बताएँ" />
+      <H2 en="Academic integrity  -  what to tell students" hi="शैक्षणिक सत्यनिष्ठा  -  छात्रों को क्या बताएँ" />
       <P
         en="Decide and share a clear classroom policy early. A workable default:"
         hi="एक स्पष्ट कक्षा नीति पहले से तय करें और साझा करें। एक काम करने लायक़ default:"
@@ -257,7 +257,7 @@ The templates should not name the child or the mark — I will fill those in.`}
         <li>
           <strong>Brainstorming, explaining, summarising:</strong> AI allowed, like a textbook or an elder.
           <div style={{ color: "rgba(26,34,56,0.6)" }}>
-            विचार खोजना, समझाना, संक्षेप: AI की अनुमति — पाठ्यपुस्तक या बड़े की तरह।
+            विचार खोजना, समझाना, संक्षेप: AI की अनुमति  -  पाठ्यपुस्तक या बड़े की तरह।
           </div>
         </li>
         <li>
@@ -269,7 +269,7 @@ The templates should not name the child or the mark — I will fill those in.`}
         <li>
           <strong>Exams, graded essays, projects:</strong> No AI, unless the teacher specifically allows and lists it as a source.
           <div style={{ color: "rgba(26,34,56,0.6)" }}>
-            परीक्षा, मूल्यांकित निबंध, projects: AI नहीं — जब तक शिक्षक अनुमति देकर स्रोत में न लिखवाएँ।
+            परीक्षा, मूल्यांकित निबंध, projects: AI नहीं  -  जब तक शिक्षक अनुमति देकर स्रोत में न लिखवाएँ।
           </div>
         </li>
         <li>
@@ -280,7 +280,7 @@ The templates should not name the child or the mark — I will fill those in.`}
         </li>
       </ul>
 
-      <H2 en="Non-negotiable boundaries" hi="कोई समझौता नहीं — सीमाएँ" />
+      <H2 en="Non-negotiable boundaries" hi="कोई समझौता नहीं  -  सीमाएँ" />
       <Callout tone="danger" title="AI must NEVER do these in school" titleHi="स्कूल में AI यह कभी न करे">
         Grade high-stakes exam work. Make decisions about discipline,
         promotion, or scholarships. Act as a counsellor or mental-health
@@ -294,7 +294,7 @@ The templates should not name the child or the mark — I will fill those in.`}
         </span>
       </Callout>
 
-      <H2 en="Parent handout — one page" hi="अभिभावक हैंडआउट — एक पन्ना" />
+      <H2 en="Parent handout  -  one page" hi="अभिभावक हैंडआउट  -  एक पन्ना" />
       <Block tone="mustard" tag="Send home" tagHi="घर भेजें" title="Dear parent, your child is learning about AI">
         <P
           en="This month we are teaching your child three things: what AI actually is, how to use it safely, and when NOT to use it. Please help us at home by:"
@@ -303,19 +303,19 @@ The templates should not name the child or the mark — I will fill those in.`}
         <ul className="mt-3 space-y-1 list-disc ml-6 text-sm" style={{ color: "rgba(26,34,56,0.9)" }}>
           <li>Letting them use a free AI chatbot on your phone for 10 minutes, with you sitting beside them.</li>
           <li>Reminding them NEVER to type Aadhaar, OTP, bank or medical details into any chatbot.</li>
-          <li>Asking them &quot;who told you?&quot; when they repeat a fact — &quot;AI said&quot; should always be followed by &quot;and I checked at ___&quot;.</li>
+          <li>Asking them &quot;who told you?&quot; when they repeat a fact  -  &quot;AI said&quot; should always be followed by &quot;and I checked at ___&quot;.</li>
           <li>Reading school updates about our AI policy and signing where asked.</li>
         </ul>
         <P
-          en="If you have any concern or question, please write to [school email] or come at the next PTM. Thank you — we are building digital literacy together."
-          hi="कोई शंका हो तो [स्कूल email] पर लिखें या अगली PTM में आएँ। धन्यवाद — हम साथ मिलकर डिजिटल साक्षरता बना रहे हैं।"
+          en="If you have any concern or question, please write to [school email] or come at the next PTM. Thank you  -  we are building digital literacy together."
+          hi="कोई शंका हो तो [स्कूल email] पर लिखें या अगली PTM में आएँ। धन्यवाद  -  हम साथ मिलकर डिजिटल साक्षरता बना रहे हैं।"
         />
       </Block>
 
       <H2 en="Try it yourself this week" hi="इस हफ़्ते ख़ुद try करें" />
       <P
-        en="Pick ONE of your weekly tasks — tomorrow&apos;s worksheet, Friday&apos;s parent letter, or next week&apos;s PTM invitation. Use the matching prompt above. Compare the time taken to your usual method, and the quality. Share your experience with one teacher-colleague."
-        hi="अपने हफ़्ते के एक काम को चुनें — कल की worksheet, शुक्रवार का parent letter, या अगले हफ़्ते का PTM invitation। ऊपर का मिलता prompt use करें। सामान्य तरीक़े से लगने वाले समय और quality की तुलना करें। एक teacher-सहकर्मी से अनुभव साझा करें।"
+        en="Pick ONE of your weekly tasks  -  tomorrow&apos;s worksheet, Friday&apos;s parent letter, or next week&apos;s PTM invitation. Use the matching prompt above. Compare the time taken to your usual method, and the quality. Share your experience with one teacher-colleague."
+        hi="अपने हफ़्ते के एक काम को चुनें  -  कल की worksheet, शुक्रवार का parent letter, या अगले हफ़्ते का PTM invitation। ऊपर का मिलता prompt use करें। सामान्य तरीक़े से लगने वाले समय और quality की तुलना करें। एक teacher-सहकर्मी से अनुभव साझा करें।"
       />
 
       <Callout tone="ok" title="Teach one teacher this week" titleHi="इस हफ़्ते एक शिक्षक को सिखाएँ">

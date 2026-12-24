@@ -30,7 +30,7 @@ export default function PrivacyPage() {
       <p className="lang-hi">
         Digitarth Foundation (&quot;हम&quot;) भारत में पंजीकृत Section 8
         non-profit कंपनी है। यह नीति बताती है कि हम व्यक्तिगत data का प्रसंस्करण
-        कैसे करते हैं —{" "}
+        कैसे करते हैं  - {" "}
         <strong>Digital Personal Data Protection Act, 2023</strong> (&quot;DPDP
         Act&quot;) और Information Technology Act, 2000 एवं उसके अंतर्गत बने
         नियमों के अनुसार।
@@ -75,7 +75,7 @@ export default function PrivacyPage() {
       </p>
       <p className="lang-hi">
         हम व्यक्तिगत data केवल निर्दिष्ट, वैधानिक उद्देश्यों के लिए process
-        करते हैं — आपकी सहमति से या DPDP Act की Section 7 के अंतर्गत अन्य
+        करते हैं  -  आपकी सहमति से या DPDP Act की Section 7 के अंतर्गत अन्य
         वैधानिक आधार पर: कार्यक्रम संचालन, receipts एवं certificates जारी
         करना, updates भेजना और statutory reporting।
       </p>
@@ -124,7 +124,7 @@ export default function PrivacyPage() {
         DPDP Act के अंतर्गत आप अपने data को access, correct, update या erase
         कर सकते हैं, सहमति वापस ले सकते हैं, और अपने बाद इन अधिकारों का
         प्रयोग करने हेतु किसी व्यक्ति को nominate कर सकते हैं। हमारे Data
-        Protection Officer को लिखें —{" "}
+        Protection Officer को लिखें  - {" "}
         <a href="mailto:dpo@digitarth.in">dpo@digitarth.in</a>।
       </p>
 

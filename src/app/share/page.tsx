@@ -3,7 +3,7 @@ import Link from "next/link";
 import CopyButton from "@/components/CopyButton";
 
 export const metadata: Metadata = {
-  title: "Share — WhatsApp-ready safety messages",
+  title: "Share  -  WhatsApp-ready safety messages",
   description:
     "Ready-to-forward WhatsApp messages (Hindi + English) on UPI safety, AI literacy, deepfakes and 2026 digital scams. Copy, paste, protect one family.",
 };
@@ -22,19 +22,19 @@ const templates: Template[] = [
   {
     id: "safe-upi",
     label: {
-      en: "UPI safety — 7 rules (for parents, seniors, household help)",
-      hi: "UPI सुरक्षा — 7 नियम (माता-पिता, बुज़ुर्गों, घरेलू सहायकों के लिए)",
+      en: "UPI safety  -  7 rules (for parents, seniors, household help)",
+      hi: "UPI सुरक्षा  -  7 नियम (माता-पिता, बुज़ुर्गों, घरेलू सहायकों के लिए)",
     },
     audience: "Parents · Grandparents · Household help",
     body:
       "A short, screenshot-worthy list of the 7 rules that stop 95% of UPI frauds. Paste into any WhatsApp chat or group.",
-    whatsappText: `🛡️ *UPI SAFETY — 7 नियम / 7 RULES*
+    whatsappText: `🛡️ *UPI SAFETY  -  7 नियम / 7 RULES*
 
 1. पैसा *लेने* के लिए PIN कभी न डालें
    Never enter UPI PIN to RECEIVE money.
 
-2. OTP किसी से share न करें — बैंक/customer care से भी नहीं
-   Never share OTP — not with bank, not with anyone.
+2. OTP किसी से share न करें  -  बैंक/customer care से भी नहीं
+   Never share OTP  -  not with bank, not with anyone.
 
 3. Pay करने से पहले UPI app पर नाम देखें
    Verify the name on the app before you pay.
@@ -48,27 +48,27 @@ const templates: Template[] = [
 6. शक हो तो app का Report / Block बटन दबाएँ
    Report suspicious requests in the app.
 
-7. धोखा हो तो *1930* पर 24 घंटे में call करें — पैसा वापस मिल सकता है
-   If scammed: call *1930* within 24 hours — money may be recovered.
+7. धोखा हो तो *1930* पर 24 घंटे में call करें  -  पैसा वापस मिल सकता है
+   If scammed: call *1930* within 24 hours  -  money may be recovered.
 
 🚨 Helpline: *1930* · Report: cybercrime.gov.in
 
 पूरा पाठ / Full lesson:
 ${SITE}/learn/safe-upi-7-rules
 
-— Digitarth Foundation (digitarth.in)
+ -  Digitarth Foundation (digitarth.in)
 Digital & AI literacy for every Bhartiya 🇮🇳`,
   },
   {
     id: "digital-arrest",
     label: {
-      en: "'Digital Arrest' scam — alert your parents today",
-      hi: "'Digital Arrest' scam — आज माता-पिता को बताएँ",
+      en: "'Digital Arrest' scam  -  alert your parents today",
+      hi: "'Digital Arrest' scam  -  आज माता-पिता को बताएँ",
     },
     audience: "Everyone with a family member above 50",
     body:
       "The single most expensive scam of 2024-26 in India. Share this before it reaches your family.",
-    whatsappText: `🚨 *DIGITAL ARREST — यह scam भारत में सबसे बड़ा धोखा है*
+    whatsappText: `🚨 *DIGITAL ARREST  -  यह scam भारत में सबसे बड़ा धोखा है*
 
 "पुलिस" / "CBI" / "ED" / "Customs" का कोई भी video call *नकली* है।
 
@@ -78,8 +78,8 @@ No such thing as "Digital Arrest" exists in India.
 अगर ऐसा call आए:
 If you get such a call:
 
-✅ *Call काटें* — बात मत करें
-   Hang up — do not engage.
+✅ *Call काटें*  -  बात मत करें
+   Hang up  -  do not engage.
 
 ✅ परिवार के सदस्य को बुलाएँ
    Call a family member immediately.
@@ -87,8 +87,8 @@ If you get such a call:
 ✅ *1930* पर call करें
    Call *1930*.
 
-❌ पैसा *कभी* मत भेजें — चाहे कितना ही डराएँ
-   NEVER send money — no matter how much they frighten you.
+❌ पैसा *कभी* मत भेजें  -  चाहे कितना ही डराएँ
+   NEVER send money  -  no matter how much they frighten you.
 
 ❌ Video call पर मत रहिए
    Do not stay on the video call.
@@ -102,7 +102,7 @@ ${SITE}/learn/top-scams-2026
 इसे अपने माता-पिता, दादा-दादी, पड़ोसी को भेजें।
 Forward this to your parents, grandparents, neighbours.
 
-— Digitarth Foundation (digitarth.in)`,
+ -  Digitarth Foundation (digitarth.in)`,
   },
   {
     id: "deepfake-check",
@@ -112,11 +112,11 @@ Forward this to your parents, grandparents, neighbours.
     },
     audience: "Everyone on WhatsApp / Instagram / Facebook",
     body:
-      "Quick 5-point checklist for any suspicious video — of a celebrity, a politician, even a family member.",
-    whatsappText: `🎭 *DEEPFAKE पहचानें — 30 सेकंड में*
+      "Quick 5-point checklist for any suspicious video  -  of a celebrity, a politician, even a family member.",
+    whatsappText: `🎭 *DEEPFAKE पहचानें  -  30 सेकंड में*
 
-कोई भी video जो आपको चौंकाए, डराए, या पैसा माँगे — पहले *नकली* मानें।
-Any video that shocks, scares or asks for money — assume FAKE first.
+कोई भी video जो आपको चौंकाए, डराए, या पैसा माँगे  -  पहले *नकली* मानें।
+Any video that shocks, scares or asks for money  -  assume FAKE first.
 
 *5 पहचान / 5 signs:*
 
@@ -132,11 +132,11 @@ Any video that shocks, scares or asks for money — assume FAKE first.
 4. 💡 परछाइयाँ और त्वचा का रंग दृश्य से मेल नहीं खाते
    Shadows and skin tone don't fit the scene.
 
-5. 🎙️ आवाज़ बहुत सपाट — साँस ग़लत जगह
-   Voice too flat — breaths in wrong places.
+5. 🎙️ आवाज़ बहुत सपाट  -  साँस ग़लत जगह
+   Voice too flat  -  breaths in wrong places.
 
 ⚠️ *2024-26 में भारत में देखे गए*:
-Rashmika Mandanna, Sachin Tendulkar, Mukesh Ambani, PM Modi — सबके deepfake scam में use हुए।
+Rashmika Mandanna, Sachin Tendulkar, Mukesh Ambani, PM Modi  -  सबके deepfake scam में use हुए।
 
 जाने हुए नंबर पर वापस call करके verify करें।
 Call back on a KNOWN number before you act.
@@ -146,18 +146,18 @@ ${SITE}/learn/spotting-deepfakes
 
 Report: cybercrime.gov.in · *1930*
 
-— Digitarth Foundation (digitarth.in)`,
+ -  Digitarth Foundation (digitarth.in)`,
   },
   {
     id: "ai-basics",
     label: {
-      en: "What is AI? — the one-sentence explainer",
-      hi: "AI क्या है? — एक वाक्य में समझ",
+      en: "What is AI?  -  the one-sentence explainer",
+      hi: "AI क्या है?  -  एक वाक्य में समझ",
     },
     audience: "Anyone confused by AI hype",
     body:
-      "A friendly, jargon-free intro — ideal for a parent, student or colleague who's heard of AI but doesn't know what it is.",
-    whatsappText: `🧠 *AI क्या है? — एक वाक्य में / What is AI?*
+      "A friendly, jargon-free intro  -  ideal for a parent, student or colleague who's heard of AI but doesn't know what it is.",
+    whatsappText: `🧠 *AI क्या है?  -  एक वाक्य में / What is AI?*
 
 AI एक computer program है जो *बहुत सारे उदाहरणों* में pattern ढूँढता है, और उसी pattern से नए सवाल का जवाब अंदाज़ा लगाता है।
 
@@ -175,11 +175,11 @@ That's it. Not magic. Not a thinking robot.
 
 *ज़रूरी नियम / Rules:*
 
-🔴 Aadhaar, PAN, OTP, बैंक details, password — AI chatbot में *कभी* न डालें
+🔴 Aadhaar, PAN, OTP, बैंक details, password  -  AI chatbot में *कभी* न डालें
    Never type sensitive data into any chatbot.
 
-🔴 AI confidently झूठ भी बोलती है — ज़रूरी बात आधिकारिक स्रोत से verify करें
-   AI confidently invents facts — verify important things officially.
+🔴 AI confidently झूठ भी बोलती है  -  ज़रूरी बात आधिकारिक स्रोत से verify करें
+   AI confidently invents facts  -  verify important things officially.
 
 🔴 "AI ने कहा" इसलिए सच नहीं होता
    "AI said" does not mean "true".
@@ -187,7 +187,7 @@ That's it. Not magic. Not a thinking robot.
 पूरा पाठ (5 मिनट) / Full lesson (5 min):
 ${SITE}/learn/what-is-ai
 
-— Digitarth Foundation (digitarth.in)
+ -  Digitarth Foundation (digitarth.in)
 Digital & AI literacy for every Bhartiya 🇮🇳`,
   },
   {
@@ -222,16 +222,16 @@ Do not invent any fact I didn't give you.
 30 सेकंड में दो तैयार letter मिलेंगे।
 In 30 seconds you get two polished letters.
 
-फिर NAME और RELATION बदलें, prescription attach करें — हो गया।
-Then swap NAME + RELATION, attach prescription — done.
+फिर NAME और RELATION बदलें, prescription attach करें  -  हो गया।
+Then swap NAME + RELATION, attach prescription  -  done.
 
-*ज़रूरी: Aadhaar, OTP, password, बैंक details — chatbot में कभी न डालें।*
+*ज़रूरी: Aadhaar, OTP, password, बैंक details  -  chatbot में कभी न डालें।*
 *IMPORTANT: Never type Aadhaar, OTP, password or bank details into any chatbot.*
 
 पूरा पाठ (10 मिनट) / Full lesson (10 min):
 ${SITE}/learn/first-chatgpt-prompt
 
-— Digitarth Foundation (digitarth.in)`,
+ -  Digitarth Foundation (digitarth.in)`,
   },
 ];
 
@@ -290,11 +290,11 @@ export default function SharePage() {
       >
         <span className="lang-en">
           <strong>Note:</strong> The message bodies below stay bilingual on
-          purpose — forward them as-is so recipients get both languages in one
+          purpose  -  forward them as-is so recipients get both languages in one
           message.
         </span>
         <span className="lang-hi">
-          <strong>नोट:</strong> नीचे दिए संदेश जान-बूझकर दो-भाषी रखे गए हैं —
+          <strong>नोट:</strong> नीचे दिए संदेश जान-बूझकर दो-भाषी रखे गए हैं  - 
           इन्हें वैसा ही forward करें ताकि प्राप्तकर्ता को एक ही संदेश में
           दोनों भाषाएँ मिलें।
         </span>

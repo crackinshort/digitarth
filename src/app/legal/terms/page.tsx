@@ -20,8 +20,8 @@ export default function TermsPage() {
       </p>
       <p className="lang-hi">
         इस website का उपयोग करके आप सहमत हैं कि इसे वैधानिक और सम्मानजनक ढंग
-        से उपयोग करेंगे। सामग्री Digitarth Foundation द्वारा — भारत में पंजीकृत
-        Section 8 non-profit कंपनी — शैक्षिक एवं सूचनात्मक उद्देश्यों से
+        से उपयोग करेंगे। सामग्री Digitarth Foundation द्वारा  -  भारत में पंजीकृत
+        Section 8 non-profit कंपनी  -  शैक्षिक एवं सूचनात्मक उद्देश्यों से
         प्रकाशित की गई है।
       </p>
       <p className="lang-en">

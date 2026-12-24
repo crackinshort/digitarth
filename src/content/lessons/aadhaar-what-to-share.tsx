@@ -116,61 +116,61 @@ export default function AadhaarWhatToShareLesson() {
   return (
     <div>
       <Lede
-        en="Aadhaar is the most-asked-for ID in India — and the most-misused one. The number itself is not a secret (it's printed on every KYC form), but the full 12-digit number PLUS your biometric or OTP lets someone open a loan, SIM, or bank account in your name. UIDAI gives you four powerful tools — masked Aadhaar, VID, mAadhaar app, and biometric lock — that almost nobody uses. This 8-minute lesson teaches all four, plus the exact rule for when to say &quot;no&quot;."
-        hi="भारत में सबसे ज़्यादा माँगी जाने वाली ID — और सबसे ज़्यादा दुरुपयोग होने वाली — आधार है। नंबर ख़ुद गुप्त नहीं है (हर KYC form पर छपा है), पर पूरे 12 अंक + आपका biometric या OTP से कोई आपके नाम पर loan, SIM, bank खाता खुलवा सकता है। UIDAI चार ताक़तवर tool देती है — masked आधार, VID, mAadhaar app, और biometric lock — जिनका लगभग कोई इस्तेमाल नहीं करता। यह 8 मिनट का पाठ चारों सिखाता है, और &quot;नहीं&quot; कहने का सही नियम बताता है।"
+        en="Aadhaar is the most-asked-for ID in India  -  and the most-misused one. The number itself is not a secret (it's printed on every KYC form), but the full 12-digit number PLUS your biometric or OTP lets someone open a loan, SIM, or bank account in your name. UIDAI gives you four powerful tools  -  masked Aadhaar, VID, mAadhaar app, and biometric lock  -  that almost nobody uses. This 8-minute lesson teaches all four, plus the exact rule for when to say &quot;no&quot;."
+        hi="भारत में सबसे ज़्यादा माँगी जाने वाली ID  -  और सबसे ज़्यादा दुरुपयोग होने वाली  -  आधार है। नंबर ख़ुद गुप्त नहीं है (हर KYC form पर छपा है), पर पूरे 12 अंक + आपका biometric या OTP से कोई आपके नाम पर loan, SIM, bank खाता खुलवा सकता है। UIDAI चार ताक़तवर tool देती है  -  masked आधार, VID, mAadhaar app, और biometric lock  -  जिनका लगभग कोई इस्तेमाल नहीं करता। यह 8 मिनट का पाठ चारों सिखाता है, और &quot;नहीं&quot; कहने का सही नियम बताता है।"
       />
 
       <Callout tone="info" title="The core rule" titleHi="मूल नियम">
         <strong>
           Share Aadhaar only when a law says they must collect it, and even
           then share the LEAST revealing form: masked Aadhaar, VID, or offline
-          XML — never the plain photocopy. Never share the OTP that arrives on
+          XML  -  never the plain photocopy. Never share the OTP that arrives on
           your phone when someone else is &quot;verifying&quot; you.
         </strong>
         <br />
         <span style={{ color: "rgba(26,34,56,0.6)" }}>
           आधार सिर्फ़ तब दें जब क़ानून उन्हें माँगने को कहता हो, और तब भी सबसे
-          कम उजागर करने वाला रूप दें: masked आधार, VID, या offline XML — plain
+          कम उजागर करने वाला रूप दें: masked आधार, VID, या offline XML  -  plain
           photocopy कभी नहीं। कोई आपको &quot;verify&quot; कर रहा हो और phone पर
           OTP आए तो वह OTP कभी किसी से share न करें।
         </span>
       </Callout>
 
-      <H2 en="Your 4 UIDAI tools — set up today" hi="UIDAI के 4 tool — आज सेट करें" />
+      <H2 en="Your 4 UIDAI tools  -  set up today" hi="UIDAI के 4 tool  -  आज सेट करें" />
 
       <Step
         n={1}
-        en="Masked Aadhaar — first 8 digits hidden"
-        hi="Masked आधार — पहले 8 अंक छिपे हुए"
-        detail="Go to myaadhaar.uidai.gov.in → Download Aadhaar → tick 'Do you want a masked Aadhaar?'. The PDF shows only the last 4 digits (xxxx-xxxx-1234). Legally equivalent to full Aadhaar as ID proof. Use this for hotel check-in, courier delivery, event registration, coaching class, library — any place that says 'Aadhaar photocopy' but doesn't legally need the full number."
-        detailHi="myaadhaar.uidai.gov.in → Download Aadhaar → 'Do you want a masked Aadhaar?' पर tick करें। PDF में सिर्फ़ अंतिम 4 अंक दिखते हैं (xxxx-xxxx-1234)। ID proof के रूप में पूरे आधार के बराबर मान्य। Hotel check-in, courier delivery, event registration, coaching class, library — हर उस जगह इस्तेमाल करें जो 'आधार photocopy' माँगती है पर क़ानूनी रूप से पूरे नंबर की ज़रूरत नहीं है।"
+        en="Masked Aadhaar  -  first 8 digits hidden"
+        hi="Masked आधार  -  पहले 8 अंक छिपे हुए"
+        detail="Go to myaadhaar.uidai.gov.in → Download Aadhaar → tick 'Do you want a masked Aadhaar?'. The PDF shows only the last 4 digits (xxxx-xxxx-1234). Legally equivalent to full Aadhaar as ID proof. Use this for hotel check-in, courier delivery, event registration, coaching class, library  -  any place that says 'Aadhaar photocopy' but doesn't legally need the full number."
+        detailHi="myaadhaar.uidai.gov.in → Download Aadhaar → 'Do you want a masked Aadhaar?' पर tick करें। PDF में सिर्फ़ अंतिम 4 अंक दिखते हैं (xxxx-xxxx-1234)। ID proof के रूप में पूरे आधार के बराबर मान्य। Hotel check-in, courier delivery, event registration, coaching class, library  -  हर उस जगह इस्तेमाल करें जो 'आधार photocopy' माँगती है पर क़ानूनी रूप से पूरे नंबर की ज़रूरत नहीं है।"
       />
 
       <Step
         n={2}
-        en="VID — 16-digit Virtual ID that replaces Aadhaar"
-        hi="VID — 16-अंकीय Virtual ID जो आधार की जगह काम करती है"
-        detail="A temporary 16-digit number that maps to your Aadhaar internally but reveals nothing. Generate at myaadhaar.uidai.gov.in → Virtual ID → Generate. Valid until you regenerate. Use it anywhere eKYC is done — new SIM, new bank account, mutual fund KYC. The bank/telecom gets the same verification, but your real Aadhaar never touches their database."
-        detailHi="एक अस्थायी 16-अंकीय नंबर जो अंदर से आपके आधार से जुड़ा है पर कुछ भी ज़ाहिर नहीं करता। myaadhaar.uidai.gov.in → Virtual ID → Generate करें। नया बनाने तक मान्य। जहाँ भी eKYC होती है — नया SIM, नया bank account, mutual fund KYC — वहाँ इस्तेमाल करें। Bank/telecom को वही verification मिलता है, पर आपका असली आधार उनके database में कभी नहीं जाता।"
+        en="VID  -  16-digit Virtual ID that replaces Aadhaar"
+        hi="VID  -  16-अंकीय Virtual ID जो आधार की जगह काम करती है"
+        detail="A temporary 16-digit number that maps to your Aadhaar internally but reveals nothing. Generate at myaadhaar.uidai.gov.in → Virtual ID → Generate. Valid until you regenerate. Use it anywhere eKYC is done  -  new SIM, new bank account, mutual fund KYC. The bank/telecom gets the same verification, but your real Aadhaar never touches their database."
+        detailHi="एक अस्थायी 16-अंकीय नंबर जो अंदर से आपके आधार से जुड़ा है पर कुछ भी ज़ाहिर नहीं करता। myaadhaar.uidai.gov.in → Virtual ID → Generate करें। नया बनाने तक मान्य। जहाँ भी eKYC होती है  -  नया SIM, नया bank account, mutual fund KYC  -  वहाँ इस्तेमाल करें। Bank/telecom को वही verification मिलता है, पर आपका असली आधार उनके database में कभी नहीं जाता।"
       />
 
       <Step
         n={3}
-        en="mAadhaar app — your Aadhaar on your phone"
-        hi="mAadhaar app — आपका आधार आपके phone में"
-        detail="Download 'mAadhaar' (publisher: Unique Identification Authority of India) from Play Store / App Store. Set a 4-digit app PIN. You can now show your Aadhaar on your phone at airports, railway stations, hotels — no carrying a photocopy. The app also generates offline XML, locks/unlocks biometrics, and shows your Aadhaar history (which agency verified you, when)."
-        detailHi="Play Store / App Store से 'mAadhaar' app (publisher: Unique Identification Authority of India) download करें। 4-अंकीय app PIN सेट करें। अब airport, रेलवे station, hotel पर phone में आधार दिखा सकते हैं — photocopy साथ ले जाने की ज़रूरत नहीं। App offline XML भी बनाती है, biometric lock/unlock करती है, और आधार history दिखाती है (किस agency ने कब verify किया)।"
+        en="mAadhaar app  -  your Aadhaar on your phone"
+        hi="mAadhaar app  -  आपका आधार आपके phone में"
+        detail="Download 'mAadhaar' (publisher: Unique Identification Authority of India) from Play Store / App Store. Set a 4-digit app PIN. You can now show your Aadhaar on your phone at airports, railway stations, hotels  -  no carrying a photocopy. The app also generates offline XML, locks/unlocks biometrics, and shows your Aadhaar history (which agency verified you, when)."
+        detailHi="Play Store / App Store से 'mAadhaar' app (publisher: Unique Identification Authority of India) download करें। 4-अंकीय app PIN सेट करें। अब airport, रेलवे station, hotel पर phone में आधार दिखा सकते हैं  -  photocopy साथ ले जाने की ज़रूरत नहीं। App offline XML भी बनाती है, biometric lock/unlock करती है, और आधार history दिखाती है (किस agency ने कब verify किया)।"
       />
 
       <Step
         n={4}
-        en="Lock your biometrics — unlock only when needed"
-        hi="Biometric lock करें — ज़रूरत पर ही खोलें"
-        detail="In mAadhaar app → More → Biometric Lock. Once locked, no one can use your fingerprint or iris to authenticate — even with a cloned fingerprint on a rubber sheet (a real reported attack on property registrations). Unlock only for 10 minutes when you need biometric eKYC done. Re-lock when done. This single setting stops Aadhaar-enabled Payment System (AePS) fraud dead."
-        detailHi="mAadhaar app → More → Biometric Lock। Lock के बाद कोई आपके fingerprint या iris से authenticate नहीं कर सकता — rubber sheet पर cloned fingerprint से भी नहीं (property registration पर असली हुआ हमला)। biometric eKYC की ज़रूरत पर सिर्फ़ 10 मिनट के लिए खोलें। काम हो जाए तो दोबारा lock करें। यह एक setting Aadhaar-enabled Payment System (AePS) fraud को पूरी तरह रोकती है।"
+        en="Lock your biometrics  -  unlock only when needed"
+        hi="Biometric lock करें  -  ज़रूरत पर ही खोलें"
+        detail="In mAadhaar app → More → Biometric Lock. Once locked, no one can use your fingerprint or iris to authenticate  -  even with a cloned fingerprint on a rubber sheet (a real reported attack on property registrations). Unlock only for 10 minutes when you need biometric eKYC done. Re-lock when done. This single setting stops Aadhaar-enabled Payment System (AePS) fraud dead."
+        detailHi="mAadhaar app → More → Biometric Lock। Lock के बाद कोई आपके fingerprint या iris से authenticate नहीं कर सकता  -  rubber sheet पर cloned fingerprint से भी नहीं (property registration पर असली हुआ हमला)। biometric eKYC की ज़रूरत पर सिर्फ़ 10 मिनट के लिए खोलें। काम हो जाए तो दोबारा lock करें। यह एक setting Aadhaar-enabled Payment System (AePS) fraud को पूरी तरह रोकती है।"
       />
 
-      <H2 en="Share or not? — 8 everyday situations" hi="दें या नहीं? — 8 रोज़मर्रा की स्थितियाँ" />
+      <H2 en="Share or not?  -  8 everyday situations" hi="दें या नहीं?  -  8 रोज़मर्रा की स्थितियाँ" />
 
       <VersusRow
         tone="give"
@@ -178,8 +178,8 @@ export default function AadhaarWhatToShareLesson() {
         leftHi="शाखा में नया bank account खोलना"
         right="Bank asks for Aadhaar for eKYC."
         rightHi="eKYC के लिए bank आधार माँगता है।"
-        verdict="PMLA and RBI require it. Prefer VID if offered. Ask the bank to NOT keep a photocopy in their file — eKYC through the biometric scanner is the right process."
-        verdictHi="PMLA और RBI इसे ज़रूरी कहते हैं। विकल्प मिले तो VID दें। Bank से कहें file में photocopy न रखे — biometric scanner से eKYC ही सही प्रक्रिया है।"
+        verdict="PMLA and RBI require it. Prefer VID if offered. Ask the bank to NOT keep a photocopy in their file  -  eKYC through the biometric scanner is the right process."
+        verdictHi="PMLA और RBI इसे ज़रूरी कहते हैं। विकल्प मिले तो VID दें। Bank से कहें file में photocopy न रखे  -  biometric scanner से eKYC ही सही प्रक्रिया है।"
       />
 
       <VersusRow
@@ -188,8 +188,8 @@ export default function AadhaarWhatToShareLesson() {
         leftHi="नया SIM, income-tax return (PAN linking), ration card"
         right="All three are statutorily linked to Aadhaar."
         rightHi="तीनों क़ानूनी रूप से आधार से जुड़े हैं।"
-        verdict="Use VID or masked Aadhaar where accepted. For SIM eKYC, biometric scanner is now standard — no photocopy needed."
-        verdictHi="जहाँ स्वीकार्य हो VID या masked आधार दें। SIM eKYC में अब biometric scanner मानक है — photocopy की ज़रूरत नहीं।"
+        verdict="Use VID or masked Aadhaar where accepted. For SIM eKYC, biometric scanner is now standard  -  no photocopy needed."
+        verdictHi="जहाँ स्वीकार्य हो VID या masked आधार दें। SIM eKYC में अब biometric scanner मानक है  -  photocopy की ज़रूरत नहीं।"
       />
 
       <VersusRow
@@ -208,8 +208,8 @@ export default function AadhaarWhatToShareLesson() {
         leftHi="Hotel check-in, PG, guest house, Airbnb host"
         right="They ask for a photocopy &quot;for record&quot;."
         rightHi="&quot;Record के लिए&quot; photocopy माँगते हैं।"
-        verdict="No law requires Aadhaar here. Any government-issued photo ID works — Driving Licence, Voter ID, Passport. If they insist, give masked Aadhaar PDF only. Never leave the full number at an unverified counter."
-        verdictHi="यहाँ आधार क़ानूनन ज़रूरी नहीं है। कोई भी सरकारी photo ID काम करती है — Driving Licence, Voter ID, Passport। वे ज़िद करें तो केवल masked आधार PDF दें। पूरा नंबर कभी भी बिना verify काउंटर पर न छोड़ें।"
+        verdict="No law requires Aadhaar here. Any government-issued photo ID works  -  Driving Licence, Voter ID, Passport. If they insist, give masked Aadhaar PDF only. Never leave the full number at an unverified counter."
+        verdictHi="यहाँ आधार क़ानूनन ज़रूरी नहीं है। कोई भी सरकारी photo ID काम करती है  -  Driving Licence, Voter ID, Passport। वे ज़िद करें तो केवल masked आधार PDF दें। पूरा नंबर कभी भी बिना verify काउंटर पर न छोड़ें।"
       />
 
       <VersusRow
@@ -218,8 +218,8 @@ export default function AadhaarWhatToShareLesson() {
         leftHi="Courier/delivery agent ID verify करने के लिए"
         right="&quot;Aadhaar दिखाइए / OTP बोलिए&quot;"
         rightHi="&quot;Aadhaar दिखाइए / OTP बोलिए&quot;"
-        verdict="They can see any ID, but NO company (Amazon, Flipkart, Blue Dart, India Post) requires an OTP to deliver a parcel. &quot;OTP for delivery&quot; is now one of the top fraud entries — the OTP is actually for a loan or SIM in your name."
-        verdictHi="वे कोई भी ID देख सकते हैं, पर कोई company (Amazon, Flipkart, Blue Dart, India Post) parcel देने के लिए OTP नहीं माँगती। &quot;Delivery का OTP&quot; अब top fraud entry है — वह OTP असल में आपके नाम पर loan या SIM का होता है।"
+        verdict="They can see any ID, but NO company (Amazon, Flipkart, Blue Dart, India Post) requires an OTP to deliver a parcel. &quot;OTP for delivery&quot; is now one of the top fraud entries  -  the OTP is actually for a loan or SIM in your name."
+        verdictHi="वे कोई भी ID देख सकते हैं, पर कोई company (Amazon, Flipkart, Blue Dart, India Post) parcel देने के लिए OTP नहीं माँगती। &quot;Delivery का OTP&quot; अब top fraud entry है  -  वह OTP असल में आपके नाम पर loan या SIM का होता है।"
       />
 
       <VersusRow
@@ -234,8 +234,8 @@ export default function AadhaarWhatToShareLesson() {
 
       <VersusRow
         tone="stop"
-        left="Property registration — fingerprint on a biometric scanner"
-        leftHi="Property registration — biometric scanner पर fingerprint"
+        left="Property registration  -  fingerprint on a biometric scanner"
+        leftHi="Property registration  -  biometric scanner पर fingerprint"
         right="Sub-registrar office scans your fingerprint on a visitor device."
         rightHi="Sub-registrar कार्यालय visitor device पर आपका fingerprint scan करता है।"
         verdict="This is the #1 route for AePS fraud: rogue agents clone the print from the scanner. Lock biometrics BEFORE visiting the office (via mAadhaar app). Unlock only for the exact moment of scan. Re-lock before leaving."
@@ -271,9 +271,9 @@ export default function AadhaarWhatToShareLesson() {
           </div>
         </li>
         <li>
-          <strong>Call UIDAI helpline 1947</strong> (free, 24×7) and report. They give a complaint reference number — save it.
+          <strong>Call UIDAI helpline 1947</strong> (free, 24×7) and report. They give a complaint reference number  -  save it.
           <div style={{ color: "rgba(26,34,56,0.6)" }}>
-            UIDAI helpline 1947 (मुफ़्त, 24×7) पर call कर report करें। वे complaint reference नंबर देते हैं — संभाल कर रखें।
+            UIDAI helpline 1947 (मुफ़्त, 24×7) पर call कर report करें। वे complaint reference नंबर देते हैं  -  संभाल कर रखें।
           </div>
         </li>
         <li>
@@ -300,22 +300,22 @@ export default function AadhaarWhatToShareLesson() {
       </ol>
 
       <Callout tone="ok" title="Teach one person this week" titleHi="इस हफ़्ते एक को सिखाएँ">
-        Pick one elder in your family. Install mAadhaar on their phone. Download their masked Aadhaar PDF. Lock their biometrics. Save it all on their home screen. 15 minutes once, and the single biggest attack surface in India — their full Aadhaar — becomes practically unusable to a scammer.
+        Pick one elder in your family. Install mAadhaar on their phone. Download their masked Aadhaar PDF. Lock their biometrics. Save it all on their home screen. 15 minutes once, and the single biggest attack surface in India  -  their full Aadhaar  -  becomes practically unusable to a scammer.
         <br />
         <span style={{ color: "rgba(26,34,56,0.6)" }}>
-          परिवार के एक बुज़ुर्ग को चुनें। उनके phone पर mAadhaar install करें। उनका masked आधार PDF download करें। biometric lock करें। सब home screen पर रखें। एक बार के 15 मिनट, और भारत का सबसे बड़ा attack surface — उनका पूरा आधार — scammer के लिए लगभग बेकार हो जाता है।
+          परिवार के एक बुज़ुर्ग को चुनें। उनके phone पर mAadhaar install करें। उनका masked आधार PDF download करें। biometric lock करें। सब home screen पर रखें। एक बार के 15 मिनट, और भारत का सबसे बड़ा attack surface  -  उनका पूरा आधार  -  scammer के लिए लगभग बेकार हो जाता है।
         </span>
       </Callout>
 
       <H2 en="Quick quiz" hi="छोटा सवाल" />
       <P
-        en="A courier agent arrives with your parcel and says: 'Please read out the 6-digit OTP that just came on your phone — it's for delivery confirmation.' You check and the OTP really did just arrive. What do you do, and what is actually happening?"
-        hi="एक courier agent आपका parcel लेकर आता है और कहता है: 'अपने phone पर अभी-अभी आया 6-अंकीय OTP बोलिए — delivery confirmation के लिए है।' आप देखते हैं कि OTP सच में अभी आया है। आप क्या करेंगे, और असल में क्या हो रहा है?"
+        en="A courier agent arrives with your parcel and says: 'Please read out the 6-digit OTP that just came on your phone  -  it's for delivery confirmation.' You check and the OTP really did just arrive. What do you do, and what is actually happening?"
+        hi="एक courier agent आपका parcel लेकर आता है और कहता है: 'अपने phone पर अभी-अभी आया 6-अंकीय OTP बोलिए  -  delivery confirmation के लिए है।' आप देखते हैं कि OTP सच में अभी आया है। आप क्या करेंगे, और असल में क्या हो रहा है?"
       />
       <div className="mt-3 rounded-xl p-4 text-sm" style={{ background: "rgba(13,148,136,0.08)", color: "rgba(26,34,56,0.9)" }}>
-        <strong>Answer:</strong> Do NOT share the OTP. No courier company in India uses an OTP to confirm delivery. What is actually happening: a scammer with your Aadhaar number has started an Aadhaar-OTP based eKYC — for a new SIM, instant loan or wallet — in your name. The OTP that arrived is on YOUR Aadhaar-linked mobile. If you read it out, the eKYC completes and the loan/SIM is issued to the scammer. Refuse the OTP. Accept the parcel against signature only (or refuse the parcel). Then open mAadhaar and check Authentication History — if any new agency appears, follow the recovery steps above.
+        <strong>Answer:</strong> Do NOT share the OTP. No courier company in India uses an OTP to confirm delivery. What is actually happening: a scammer with your Aadhaar number has started an Aadhaar-OTP based eKYC  -  for a new SIM, instant loan or wallet  -  in your name. The OTP that arrived is on YOUR Aadhaar-linked mobile. If you read it out, the eKYC completes and the loan/SIM is issued to the scammer. Refuse the OTP. Accept the parcel against signature only (or refuse the parcel). Then open mAadhaar and check Authentication History  -  if any new agency appears, follow the recovery steps above.
         <div style={{ color: "rgba(26,34,56,0.65)" }}>
-          <strong>जवाब:</strong> OTP मत बताइए। भारत की कोई courier company delivery confirm करने के लिए OTP इस्तेमाल नहीं करती। असल में हो यह रहा है: आपके आधार नंबर वाला scammer आपके नाम पर Aadhaar-OTP आधारित eKYC शुरू कर चुका है — नए SIM, instant loan या wallet के लिए। जो OTP आया है वह आपके आधार-जुड़े mobile पर है। बोल दिया तो eKYC पूरी होगी और loan/SIM scammer को मिल जाएगा। OTP मना करें। parcel सिर्फ़ signature पर लें (या मना करें)। फिर mAadhaar खोलकर Authentication History देखें — कोई नई agency दिखे तो ऊपर दिए recovery क़दम उठाएँ।
+          <strong>जवाब:</strong> OTP मत बताइए। भारत की कोई courier company delivery confirm करने के लिए OTP इस्तेमाल नहीं करती। असल में हो यह रहा है: आपके आधार नंबर वाला scammer आपके नाम पर Aadhaar-OTP आधारित eKYC शुरू कर चुका है  -  नए SIM, instant loan या wallet के लिए। जो OTP आया है वह आपके आधार-जुड़े mobile पर है। बोल दिया तो eKYC पूरी होगी और loan/SIM scammer को मिल जाएगा। OTP मना करें। parcel सिर्फ़ signature पर लें (या मना करें)। फिर mAadhaar खोलकर Authentication History देखें  -  कोई नई agency दिखे तो ऊपर दिए recovery क़दम उठाएँ।
         </div>
       </div>
     </div>

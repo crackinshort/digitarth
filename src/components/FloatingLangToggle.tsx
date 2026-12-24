@@ -11,7 +11,7 @@ type Lang = "en" | "hi";
  * so toggling here persists across pages and stays in sync with the header.
  *
  * Shown only on viewports <= 1536px where the header toggle may not be
- * visible while reading — rendered always but with pointer-events: none
+ * visible while reading  -  rendered always but with pointer-events: none
  * behind a 44px tap target. Hidden on print via a @media print rule.
  */
 export default function FloatingLangToggle() {

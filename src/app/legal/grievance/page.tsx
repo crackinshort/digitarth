@@ -30,9 +30,9 @@ export default function GrievancePage() {
           <strong>Email:</strong>{" "}
           <a href="mailto:grievance@digitarth.in">grievance@digitarth.in</a>
           <br />
-          <strong>Postal:</strong> Digitarth Foundation, Shahdara, Delhi – 110032
+          <strong>Postal:</strong> Digitarth Foundation, Shahdara, Delhi  -  110032
           <br />
-          <strong>Working hours:</strong> Mon–Fri, 10:00–18:00 IST
+          <strong>Working hours:</strong> Mon - Fri, 10:00 - 18:00 IST
         </p>
       </div>
       <div className="lang-hi">
@@ -42,9 +42,9 @@ export default function GrievancePage() {
           <strong>Email:</strong>{" "}
           <a href="mailto:grievance@digitarth.in">grievance@digitarth.in</a>
           <br />
-          <strong>डाक पता:</strong> Digitarth Foundation, शाहदरा, दिल्ली – 110032
+          <strong>डाक पता:</strong> Digitarth Foundation, शाहदरा, दिल्ली  -  110032
           <br />
-          <strong>कार्य समय:</strong> सोम–शुक्र, 10:00–18:00 IST
+          <strong>कार्य समय:</strong> सोम - शुक्र, 10:00 - 18:00 IST
         </p>
       </div>
       <p className="lang-en">

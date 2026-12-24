@@ -4,7 +4,7 @@ import PrintButton from "@/components/PrintButton";
 import PrintDocHeader from "@/components/PrintDocHeader";
 
 export const metadata: Metadata = {
-  title: "Myth vs Fact cards — print at home",
+  title: "Myth vs Fact cards  -  print at home",
   description:
     "Print-ready Myth-vs-Fact cards on AI for classrooms, anganwadi and community sessions. Bilingual Hindi + English, A4.",
 };
@@ -34,8 +34,8 @@ const cards: Card[] = [
       hi: "अगर AI ने कहा है, तो सच ही होगा।",
     },
     fact: {
-      en: "AI confidently invents facts, dates, laws and quotes — called 'hallucination'. For anything medical, legal, financial or news — verify at an official source.",
-      hi: "AI पूरे आत्मविश्वास से झूठे तथ्य, तारीख़ें, क़ानून और quotes बना देती है — इसे 'hallucination' कहते हैं। कोई भी medical, legal, financial या news बात — आधिकारिक स्रोत से verify करें।",
+      en: "AI confidently invents facts, dates, laws and quotes  -  called 'hallucination'. For anything medical, legal, financial or news  -  verify at an official source.",
+      hi: "AI पूरे आत्मविश्वास से झूठे तथ्य, तारीख़ें, क़ानून और quotes बना देती है  -  इसे 'hallucination' कहते हैं। कोई भी medical, legal, financial या news बात  -  आधिकारिक स्रोत से verify करें।",
     },
   },
   {
@@ -45,15 +45,15 @@ const cards: Card[] = [
       hi: "AI कल ही सारी नौकरियाँ ले लेगी।",
     },
     fact: {
-      en: "AI is a tool, not a replacement — the way Excel didn't end accountants and calculators didn't end teachers. The person who learns to use AI well will out-perform the person who refuses to touch it.",
-      hi: "AI एक tool है, replacement नहीं — जैसे Excel ने accountants को नहीं हटाया। जो AI अच्छे से इस्तेमाल करना सीखेगा, वह इसे न छूने वाले से आगे निकलेगा।",
+      en: "AI is a tool, not a replacement  -  the way Excel didn't end accountants and calculators didn't end teachers. The person who learns to use AI well will out-perform the person who refuses to touch it.",
+      hi: "AI एक tool है, replacement नहीं  -  जैसे Excel ने accountants को नहीं हटाया। जो AI अच्छे से इस्तेमाल करना सीखेगा, वह इसे न छूने वाले से आगे निकलेगा।",
     },
   },
   {
     n: 4,
     myth: {
-      en: "AI is free — there's no cost or risk.",
-      hi: "AI मुफ़्त है — कोई लागत या ख़तरा नहीं।",
+      en: "AI is free  -  there's no cost or risk.",
+      hi: "AI मुफ़्त है  -  कोई लागत या ख़तरा नहीं।",
     },
     fact: {
       en: "Free AI tools pay for themselves with your data. Whatever you type can be used to train the next model. Never paste Aadhaar, bank details, OTPs, passwords, medical reports or private company data.",
@@ -67,8 +67,8 @@ const cards: Card[] = [
       hi: "AI एक ही बहुत होशियार चीज़ है।",
     },
     fact: {
-      en: "There is no single 'AI'. Each tool is trained for a specific job — a chatbot, a photo editor, a fraud detector, a translator. Mixing them up is like calling every medicine 'dawai' — true in words, dangerous in practice.",
-      hi: "कोई एक 'AI' नहीं होती। हर tool किसी ख़ास काम के लिए trained है — chatbot, photo editor, fraud detector, translator। इन्हें एक समझना हर दवा को 'दवाई' कहने जैसा है — शब्दों में सही, practice में ख़तरनाक।",
+      en: "There is no single 'AI'. Each tool is trained for a specific job  -  a chatbot, a photo editor, a fraud detector, a translator. Mixing them up is like calling every medicine 'dawai'  -  true in words, dangerous in practice.",
+      hi: "कोई एक 'AI' नहीं होती। हर tool किसी ख़ास काम के लिए trained है  -  chatbot, photo editor, fraud detector, translator। इन्हें एक समझना हर दवा को 'दवाई' कहने जैसा है  -  शब्दों में सही, practice में ख़तरनाक।",
     },
   },
 ];
@@ -82,7 +82,7 @@ export default function MythCardsPage() {
         tag="Printable · Myth vs Fact"
       />
 
-      {/* Screen header — hidden on print via .no-print rules on our chrome */}
+      {/* Screen header  -  hidden on print via .no-print rules on our chrome */}
       <div className="no-print">
         <Link href="/share" className="text-sm" style={{ color: "var(--teal-700)" }}>
           <span className="lang-en">← Back to Share</span>
@@ -106,8 +106,8 @@ export default function MythCardsPage() {
           className="mt-4 text-4xl md:text-5xl font-bold tracking-tight"
           style={{ color: "var(--ink)" }}
         >
-          <span className="lang-en">Myth vs Fact — AI cards</span>
-          <span className="lang-hi">Myth vs Fact — AI cards</span>
+          <span className="lang-en">Myth vs Fact  -  AI cards</span>
+          <span className="lang-hi">Myth vs Fact  -  AI cards</span>
         </h1>
         <p className="lang-en mt-2 text-lg" style={{ color: "rgba(26,34,56,0.75)" }}>
           For classrooms, anganwadi sessions, youth clubs, SHG meetings.
@@ -133,7 +133,7 @@ export default function MythCardsPage() {
           <div className="lang-hi">
             <strong style={{ color: "var(--ink)" }}>प्रिंट कैसे करें:</strong>{" "}
             नीचे <em>Print / Save as PDF</em> दबाएँ। हर card A4 के आधे पर
-            प्रिंट होगा। डॉट वाली लकीर पर मोड़ें या काटें — एक sheet पर दो
+            प्रिंट होगा। डॉट वाली लकीर पर मोड़ें या काटें  -  एक sheet पर दो
             cards। प्रिंट होने वाले cards जान-बूझकर दो-भाषी रहते हैं।
           </div>
         </div>

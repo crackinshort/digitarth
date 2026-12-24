@@ -19,7 +19,7 @@ export default function CopyButton({
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);
     } catch {
-      // Older browsers / restricted contexts — fall back to a textarea trick.
+      // Older browsers / restricted contexts  -  fall back to a textarea trick.
       const ta = document.createElement("textarea");
       ta.value = text;
       ta.style.position = "fixed";
@@ -31,7 +31,7 @@ export default function CopyButton({
         setCopied(true);
         setTimeout(() => setCopied(false), 2000);
       } catch {
-        // Give up silently — the raw text is still visible to the user
+        // Give up silently  -  the raw text is still visible to the user
       }
       document.body.removeChild(ta);
     }

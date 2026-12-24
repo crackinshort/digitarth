@@ -122,26 +122,26 @@ export default function FirstChatGptPromptLesson() {
   return (
     <div>
       <Lede
-        en="A 'prompt' is just the message you type to a chatbot. The quality of your prompt almost completely decides the quality of the answer. In 10 minutes, this lesson gives you the simple 4-part formula every expert uses, three ready-to-copy prompts for real Indian daily tasks, and the one trick that gets dramatically better answers from any free AI — ChatGPT, Claude, Gemini, Meta AI in WhatsApp, or Copilot."
-        hi="'Prompt' वो सन्देश है जो आप chatbot को type करते हैं। आपके prompt की quality लगभग पूरी तरह जवाब की quality तय करती है। 10 मिनट में यह पाठ आपको देगा: हर expert का सरल 4-भाग formula, तीन असली रोज़मर्रा के भारतीय कामों के लिए copy-ready prompt, और एक trick जो किसी भी मुफ़्त AI — ChatGPT, Claude, Gemini, WhatsApp में Meta AI या Copilot — से बहुत बेहतर जवाब देती है।"
+        en="A 'prompt' is just the message you type to a chatbot. The quality of your prompt almost completely decides the quality of the answer. In 10 minutes, this lesson gives you the simple 4-part formula every expert uses, three ready-to-copy prompts for real Indian daily tasks, and the one trick that gets dramatically better answers from any free AI  -  ChatGPT, Claude, Gemini, Meta AI in WhatsApp, or Copilot."
+        hi="'Prompt' वो सन्देश है जो आप chatbot को type करते हैं। आपके prompt की quality लगभग पूरी तरह जवाब की quality तय करती है। 10 मिनट में यह पाठ आपको देगा: हर expert का सरल 4-भाग formula, तीन असली रोज़मर्रा के भारतीय कामों के लिए copy-ready prompt, और एक trick जो किसी भी मुफ़्त AI  -  ChatGPT, Claude, Gemini, WhatsApp में Meta AI या Copilot  -  से बहुत बेहतर जवाब देती है।"
       />
 
       <Callout tone="info" title="The core idea" titleHi="मूल बात">
         <strong>
           Treat the chatbot like a very fast but very literal assistant who
-          just joined today. The more you spell out — who it is, what it
-          should do, what context, what format — the better it works.
+          just joined today. The more you spell out  -  who it is, what it
+          should do, what context, what format  -  the better it works.
         </strong>
         <br />
         <span style={{ color: "rgba(26,34,56,0.6)" }}>
-          Chatbot को ऐसा सहायक मानिए जो आज ही आया — बहुत तेज़ पर बहुत literal। जितना साफ़ बताएँगे — कौन है, क्या करना है, किस context में, किस format में — उतना बेहतर काम करेगा।
+          Chatbot को ऐसा सहायक मानिए जो आज ही आया  -  बहुत तेज़ पर बहुत literal। जितना साफ़ बताएँगे  -  कौन है, क्या करना है, किस context में, किस format में  -  उतना बेहतर काम करेगा।
         </span>
       </Callout>
 
       <H2 en="The 4-part prompt formula" hi="4-भाग का prompt formula" />
       <P
-        en="Every great prompt — even if you write it in 3 lines — has these four parts. Remember as R-T-C-F: Role, Task, Context, Format."
-        hi="हर अच्छे prompt में — चाहे 3 lines में हो — ये चार हिस्से होते हैं। R-T-C-F याद रखें: Role (भूमिका), Task (काम), Context (परिप्रेक्ष्य), Format (रूप)।"
+        en="Every great prompt  -  even if you write it in 3 lines  -  has these four parts. Remember as R-T-C-F: Role, Task, Context, Format."
+        hi="हर अच्छे prompt में  -  चाहे 3 lines में हो  -  ये चार हिस्से होते हैं। R-T-C-F याद रखें: Role (भूमिका), Task (काम), Context (परिप्रेक्ष्य), Format (रूप)।"
       />
 
       <Part
@@ -214,7 +214,7 @@ Task: Write a polite but firm [RTI application / consumer complaint / leave appl
 Context:
 - Who I am: [your name, city, role or occupation]
 - What happened: [2 to 4 lines, plain facts, dates, amounts]
-- What I want: [specific outcome — refund, reply within 30 days, action taken, etc.]
+- What I want: [specific outcome  -  refund, reply within 30 days, action taken, etc.]
 - Tone: polite, respectful, non-emotional. Use formal English.
 
 Format:
@@ -224,8 +224,8 @@ Format:
 - End with my name and a line for signature.
 
 Do NOT invent any fact, date, amount or reference number. If anything is missing, ask me first.`}
-        tip="'Do NOT invent' is the critical line — it stops the AI from putting a fake complaint number or made-up date into your letter. This single sentence turns a chatbot into a careful draftsman."
-        tipHi="'Do NOT invent' सबसे ज़रूरी line है — यह AI को आपके letter में नकली complaint नंबर या बनाई हुई तारीख़ डालने से रोकती है। यह एक वाक्य chatbot को ध्यानी draftsman बना देता है।"
+        tip="'Do NOT invent' is the critical line  -  it stops the AI from putting a fake complaint number or made-up date into your letter. This single sentence turns a chatbot into a careful draftsman."
+        tipHi="'Do NOT invent' सबसे ज़रूरी line है  -  यह AI को आपके letter में नकली complaint नंबर या बनाई हुई तारीख़ डालने से रोकती है। यह एक वाक्य chatbot को ध्यानी draftsman बना देता है।"
       />
 
       <Prompt
@@ -249,14 +249,14 @@ Format:
 - 1 line at the end: &quot;what I should double-check with a human expert&quot;.
 
 Give me the plan first. Ask follow-up questions only after the plan is written.`}
-        tip="Asking for 'assumptions in brackets' catches the AI's guesses before they become your plan. Asking for 'what to double-check with a human' trains the AI to show its limits — this is how experts actually use AI."
-        tipHi="'Assumptions in brackets' माँगना AI के अंदाज़ों को आपकी plan बनने से पहले पकड़ लेता है। 'What to double-check with a human' माँगना AI को अपनी सीमा दिखाना सिखाता है — इसी तरह experts AI का असली use करते हैं।"
+        tip="Asking for 'assumptions in brackets' catches the AI's guesses before they become your plan. Asking for 'what to double-check with a human' trains the AI to show its limits  -  this is how experts actually use AI."
+        tipHi="'Assumptions in brackets' माँगना AI के अंदाज़ों को आपकी plan बनने से पहले पकड़ लेता है। 'What to double-check with a human' माँगना AI को अपनी सीमा दिखाना सिखाता है  -  इसी तरह experts AI का असली use करते हैं।"
       />
 
-      <H2 en="Hindi, Hinglish, Devanagari — all work" hi="हिन्दी, Hinglish, देवनागरी — सब चलते हैं" />
+      <H2 en="Hindi, Hinglish, Devanagari  -  all work" hi="हिन्दी, Hinglish, देवनागरी  -  सब चलते हैं" />
       <P
         en="You do not need English to use AI well. Every major chatbot now understands Hindi in both Devanagari (हिन्दी में टाइप) and Hinglish (Hindi written in Roman letters). Three practical tips:"
-        hi="AI का सही इस्तेमाल करने के लिए English ज़रूरी नहीं। हर बड़ा chatbot अब हिन्दी समझता है — देवनागरी (हिन्दी में टाइप) और Hinglish (Roman letters में हिन्दी) दोनों में। तीन व्यावहारिक सुझाव:"
+        hi="AI का सही इस्तेमाल करने के लिए English ज़रूरी नहीं। हर बड़ा chatbot अब हिन्दी समझता है  -  देवनागरी (हिन्दी में टाइप) और Hinglish (Roman letters में हिन्दी) दोनों में। तीन व्यावहारिक सुझाव:"
       />
       <ul className="mt-3 space-y-2 list-disc ml-6 text-base" style={{ color: "rgba(26,34,56,0.9)" }}>
         <li>
@@ -268,17 +268,17 @@ Give me the plan first. Ask follow-up questions only after the plan is written.`
           </div>
         </li>
         <li>
-          <strong>Numbers, dates, amounts — write them as digits</strong>, not words.
+          <strong>Numbers, dates, amounts  -  write them as digits</strong>, not words.
           AI handles &quot;₹5,000&quot; and &quot;12 Jan 2026&quot; better than
           &quot;पाँच हज़ार&quot; and &quot;बारह जनवरी&quot;.
           <div style={{ color: "rgba(26,34,56,0.6)" }}>
-            संख्या, तारीख़, रक़म — शब्दों की जगह अंकों में लिखें। &quot;₹5,000&quot; और &quot;12 Jan 2026&quot; को AI &quot;पाँच हज़ार&quot; और &quot;बारह जनवरी&quot; से बेहतर समझती है।
+            संख्या, तारीख़, रक़म  -  शब्दों की जगह अंकों में लिखें। &quot;₹5,000&quot; और &quot;12 Jan 2026&quot; को AI &quot;पाँच हज़ार&quot; और &quot;बारह जनवरी&quot; से बेहतर समझती है।
           </div>
         </li>
         <li>
-          <strong>If the answer sounds too foreign</strong> (American examples, dollars, US law), add: &quot;explain in the Indian context only — rupees, Indian laws, Indian banks.&quot;
+          <strong>If the answer sounds too foreign</strong> (American examples, dollars, US law), add: &quot;explain in the Indian context only  -  rupees, Indian laws, Indian banks.&quot;
           <div style={{ color: "rgba(26,34,56,0.6)" }}>
-            जवाब बहुत पराया लगे (अमेरिकी उदाहरण, dollar, US क़ानून) तो जोड़ें: &quot;explain in the Indian context only — rupees, Indian laws, Indian banks।&quot;
+            जवाब बहुत पराया लगे (अमेरिकी उदाहरण, dollar, US क़ानून) तो जोड़ें: &quot;explain in the Indian context only  -  rupees, Indian laws, Indian banks।&quot;
           </div>
         </li>
       </ul>
@@ -315,7 +315,7 @@ Give me the plan first. Ask follow-up questions only after the plan is written.`
         </span>
       </Callout>
 
-      <H2 en="Try it yourself — right now" hi="ख़ुद try करें — अभी" />
+      <H2 en="Try it yourself  -  right now" hi="ख़ुद try करें  -  अभी" />
       <P
         en="Open any free AI chatbot and copy-paste this exactly:"
         hi="कोई मुफ़्त AI chatbot खोलें और यह बिल्कुल ऐसा paste करें:"
@@ -333,22 +333,22 @@ Format: standard Indian letter format with To / Subject / Date, polite tone, und
 Do not invent any fact I didn't give you.`}
       </div>
       <P
-        en="Within 30 seconds you'll have two polished letters. Read them, edit NAME and RELATION, attach the prescription — done. That's the full AI-literacy workflow in one task."
-        hi="30 सेकंड में दो तैयार letter मिलेंगे। पढ़िए, NAME और RELATION edit कीजिए, prescription attach कीजिए — हो गया। यही एक काम में पूरा AI-literacy workflow है।"
+        en="Within 30 seconds you'll have two polished letters. Read them, edit NAME and RELATION, attach the prescription  -  done. That's the full AI-literacy workflow in one task."
+        hi="30 सेकंड में दो तैयार letter मिलेंगे। पढ़िए, NAME और RELATION edit कीजिए, prescription attach कीजिए  -  हो गया। यही एक काम में पूरा AI-literacy workflow है।"
       />
 
       <Callout tone="ok" title="Teach one person this week" titleHi="इस हफ़्ते एक को सिखाएँ">
-        Pick a parent, spouse, or senior colleague who has never used an AI chatbot. Show them the R-T-C-F formula and sit with them for one real task — a bank letter, a complaint, a trip plan. 20 minutes once. They&apos;ll remember it for years.
+        Pick a parent, spouse, or senior colleague who has never used an AI chatbot. Show them the R-T-C-F formula and sit with them for one real task  -  a bank letter, a complaint, a trip plan. 20 minutes once. They&apos;ll remember it for years.
         <br />
         <span style={{ color: "rgba(26,34,56,0.6)" }}>
-          माता-पिता, जीवनसाथी या वरिष्ठ सहकर्मी चुनें जिन्होंने कभी AI chatbot इस्तेमाल न किया हो। R-T-C-F formula दिखाएँ और एक असली काम में उनके साथ बैठें — बैंक letter, शिकायत, trip plan। एक बार के 20 मिनट। वो सालों याद रखेंगे।
+          माता-पिता, जीवनसाथी या वरिष्ठ सहकर्मी चुनें जिन्होंने कभी AI chatbot इस्तेमाल न किया हो। R-T-C-F formula दिखाएँ और एक असली काम में उनके साथ बैठें  -  बैंक letter, शिकायत, trip plan। एक बार के 20 मिनट। वो सालों याद रखेंगे।
         </span>
       </Callout>
 
       <H2 en="Quick quiz" hi="छोटा सवाल" />
       <P
         en="A friend sends you this prompt: 'write me a leave letter'. The AI gives a generic American-style letter with no name, dates or reason. Which of the four R-T-C-F parts were missing?"
-        hi="एक दोस्त यह prompt भेजता है: 'write me a leave letter'। AI एक generic American style letter देती है — बिना नाम, तारीख़ या कारण। R-T-C-F के कौन-से हिस्से छूट गए?"
+        hi="एक दोस्त यह prompt भेजता है: 'write me a leave letter'। AI एक generic American style letter देती है  -  बिना नाम, तारीख़ या कारण। R-T-C-F के कौन-से हिस्से छूट गए?"
       />
       <div className="mt-3 rounded-xl p-4 text-sm" style={{ background: "rgba(13,148,136,0.08)", color: "rgba(26,34,56,0.9)" }}>
         <strong>Answer:</strong> All three of Context (who, from where, for
@@ -357,7 +357,7 @@ Do not invent any fact I didn't give you.`}
         given. Rebuild with all four parts and the next answer will be
         usable.
         <div style={{ color: "rgba(26,34,56,0.65)" }}>
-          <strong>जवाब:</strong> तीनों — Context (कौन, कहाँ से, किसलिए, कौन-सी
+          <strong>जवाब:</strong> तीनों  -  Context (कौन, कहाँ से, किसलिए, कौन-सी
           तारीख़ें), Format (भारतीय letter style, लम्बाई, भाषा), और Role का एक
           हिस्सा (teacher को या manager को?)। सिर्फ़ &quot;Task&quot; दिया गया
           था। चारों हिस्से जोड़ें, अगला जवाब काम का होगा।

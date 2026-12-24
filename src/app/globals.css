@@ -87,7 +87,7 @@ html[data-lang="hi"] p.lang-hi {
 
 
 /* ============================================================
- * PRINT & "Save as PDF" STYLES — CBSE/NCERT exam-paper design
+ * PRINT & "Save as PDF" STYLES  -  CBSE/NCERT exam-paper design
  * ============================================================
  * Transforms the screen UI into a formal exam-paper style PDF
  * when the user triggers Print (or window.print() via the
@@ -157,7 +157,7 @@ html[data-lang="hi"] p.lang-hi {
   }
 
   /* Force fills/borders to print regardless of browser's
-     'Background graphics' checkbox — matters for black section
+     'Background graphics' checkbox  -  matters for black section
      bars, OMR bubbles and inst. masthead. Supported in Chrome,
      Edge, Firefox, Safari (webkit prefix). */
   html,
@@ -460,7 +460,7 @@ html[data-lang="hi"] p.lang-hi {
   }
 
   /* Student particulars (4 fields across the top of a
-     worksheet) — put .print-particulars on the inner grid wrapper
+     worksheet)  -  put .print-particulars on the inner grid wrapper
      so cells become columns. */
   .print-particulars {
     display: grid !important;

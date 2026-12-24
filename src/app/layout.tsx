@@ -10,7 +10,7 @@ const geistSans = Geist({
 });
 
 // Primary English UI/body font. Self-hosted by next/font so no runtime
-// request to fonts.googleapis.com — works offline and avoids FOUC.
+// request to fonts.googleapis.com  -  works offline and avoids FOUC.
 const inter = Inter({
   variable: "--font-inter",
   subsets: ["latin"],
@@ -29,7 +29,7 @@ const notoDeva = Noto_Serif_Devanagari({
 export const metadata: Metadata = {
   metadataBase: new URL("https://digitarth.in"),
   title: {
-    default: "Digitarth Foundation — Digital & AI literacy for every Bhartiya.",
+    default: "Digitarth Foundation  -  Digital & AI literacy for every Bhartiya.",
     template: "%s | Digitarth Foundation",
   },
   description:
@@ -51,7 +51,7 @@ export const metadata: Metadata = {
     type: "website",
     url: "https://digitarth.in",
     siteName: "Digitarth Foundation",
-    title: "Digitarth Foundation — Digital & AI literacy for every Bhartiya.",
+    title: "Digitarth Foundation  -  Digital & AI literacy for every Bhartiya.",
     description:
       "Free bilingual lessons, printable worksheets and WhatsApp-ready safety messages. A Section 8 non-profit aligned with Digital India, NEP 2020 and the IndiaAI Mission.",
     locale: "en_IN",
@@ -59,7 +59,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Digitarth Foundation — Digital & AI literacy for every Bhartiya.",
+    title: "Digitarth Foundation  -  Digital & AI literacy for every Bhartiya.",
     description:
       "Free bilingual lessons, printable worksheets and WhatsApp-ready safety messages. A Section 8 non-profit aligned with Digital India, NEP 2020 and the IndiaAI Mission.",
   },

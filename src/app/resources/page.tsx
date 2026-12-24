@@ -32,7 +32,7 @@ const sections: Section[] = [
       {
         title: "Digital India",
         org: "MeitY",
-        what: "Umbrella programme for a digitally empowered society — services, infrastructure, literacy.",
+        what: "Umbrella programme for a digitally empowered society  -  services, infrastructure, literacy.",
         url: "https://www.digitalindia.gov.in/",
         audience: "All citizens",
         free: true,
@@ -40,15 +40,15 @@ const sections: Section[] = [
       {
         title: "IndiaAI Mission",
         org: "MeitY",
-        what: "National AI mission — datasets, compute, skilling, safe AI.",
+        what: "National AI mission  -  datasets, compute, skilling, safe AI.",
         url: "https://indiaai.gov.in/",
         audience: "Students, developers, educators",
         free: true,
       },
       {
-        title: "PMGDISHA — Pradhan Mantri Gramin Digital Saksharta Abhiyaan",
+        title: "PMGDISHA  -  Pradhan Mantri Gramin Digital Saksharta Abhiyaan",
         org: "MeitY / CSC",
-        what: "Rural digital literacy — 6 crore households trained. Free courses via CSC.",
+        what: "Rural digital literacy  -  6 crore households trained. Free courses via CSC.",
         url: "https://www.pmgdisha.in/",
         audience: "Rural adults",
         free: true,
@@ -56,7 +56,7 @@ const sections: Section[] = [
       {
         title: "DIKSHA",
         org: "NCERT / MoE",
-        what: "National platform for school education — teachers, students, parents. Content in 30+ languages.",
+        what: "National platform for school education  -  teachers, students, parents. Content in 30+ languages.",
         url: "https://diksha.gov.in/",
         audience: "K-12 teachers and students",
         free: true,
@@ -64,7 +64,7 @@ const sections: Section[] = [
       {
         title: "SWAYAM",
         org: "Ministry of Education",
-        what: "Free online courses from IITs, IIMs, IGNOU — school to PhD.",
+        what: "Free online courses from IITs, IIMs, IGNOU  -  school to PhD.",
         url: "https://swayam.gov.in/",
         audience: "Students, adult learners",
         free: true,
@@ -72,13 +72,13 @@ const sections: Section[] = [
       {
         title: "NIELIT courses",
         org: "NIELIT (MeitY)",
-        what: "Digital skills certifications — CCC, O Level, AI, cyber-security. Many free or subsidised.",
+        what: "Digital skills certifications  -  CCC, O Level, AI, cyber-security. Many free or subsidised.",
         url: "https://nielit.gov.in/",
         audience: "Adults, jobseekers",
         free: true,
       },
       {
-        title: "National Cyber Crime Portal — cybercrime.gov.in",
+        title: "National Cyber Crime Portal  -  cybercrime.gov.in",
         org: "I4C, MHA",
         what: "Report cybercrime (financial fraud, deepfakes, online abuse). Helpline 1930.",
         url: "https://cybercrime.gov.in/",
@@ -88,13 +88,13 @@ const sections: Section[] = [
       {
         title: "Cyber Dost",
         org: "MHA",
-        what: "Daily cyber-safety tips on X, Facebook, Instagram — in Hindi and English.",
+        what: "Daily cyber-safety tips on X, Facebook, Instagram  -  in Hindi and English.",
         url: "https://x.com/CyberDost",
         audience: "All citizens",
         free: true,
       },
       {
-        title: "Safe Banking — RBI Kehta Hai",
+        title: "Safe Banking  -  RBI Kehta Hai",
         org: "Reserve Bank of India",
         what: "Public awareness on UPI safety, digital payments, loan apps.",
         url: "https://www.rbi.org.in/commonperson/english/scripts/aboutus.aspx",
@@ -105,7 +105,7 @@ const sections: Section[] = [
   },
   {
     id: "ai-learning",
-    name: { en: "Learn AI — free courses", hi: "AI सीखें — मुफ़्त कोर्स" },
+    name: { en: "Learn AI  -  free courses", hi: "AI सीखें  -  मुफ़्त कोर्स" },
     intro:
       "Trusted beginner-friendly AI courses from Indian and global institutions.",
     items: [
@@ -120,7 +120,7 @@ const sections: Section[] = [
       {
         title: "Elements of AI",
         org: "University of Helsinki",
-        what: "Globally respected free intro to AI — no code needed.",
+        what: "Globally respected free intro to AI  -  no code needed.",
         url: "https://www.elementsofai.com/",
         audience: "Beginners",
         free: true,
@@ -128,13 +128,13 @@ const sections: Section[] = [
       {
         title: "Google AI Essentials",
         org: "Google (via Coursera)",
-        what: "Beginner AI course — uses Gemini. Free to audit.",
+        what: "Beginner AI course  -  uses Gemini. Free to audit.",
         url: "https://grow.google/ai-essentials/",
         audience: "Working adults",
         free: true,
       },
       {
-        title: "NPTEL — Introduction to AI",
+        title: "NPTEL  -  Introduction to AI",
         org: "IIT Madras",
         what: "Free university-grade course. Certificate available.",
         url: "https://nptel.ac.in/",
@@ -149,7 +149,7 @@ const sections: Section[] = [
     intro: "Classroom-ready AI and digital literacy material.",
     items: [
       {
-        title: "AI Curriculum — CBSE (Classes 6–12)",
+        title: "AI Curriculum  -  CBSE (Classes 6 - 12)",
         org: "CBSE",
         what: "Official AI textbooks and teacher handbooks, downloadable PDFs.",
         url: "https://cbseacademic.nic.in/ai.html",
@@ -157,7 +157,7 @@ const sections: Section[] = [
         free: true,
       },
       {
-        title: "NEP 2020 — National Education Policy",
+        title: "NEP 2020  -  National Education Policy",
         org: "Ministry of Education",
         what: "The policy document that frames NEP-aligned learning design.",
         url: "https://www.education.gov.in/nep/about-nep",
@@ -165,7 +165,7 @@ const sections: Section[] = [
         free: true,
       },
       {
-        title: "UNESCO — AI in Education",
+        title: "UNESCO  -  AI in Education",
         org: "UNESCO",
         what: "Global guidance on AI for teaching and learning.",
         url: "https://www.unesco.org/en/digital-education/artificial-intelligence",
@@ -175,7 +175,7 @@ const sections: Section[] = [
       {
         title: "Google Teacher Center",
         org: "Google for Education",
-        what: "Classroom tech training — free, India-specific tracks available.",
+        what: "Classroom tech training  -  free, India-specific tracks available.",
         url: "https://edu.google.com/for-educators/",
         audience: "Teachers",
         free: true,
@@ -188,7 +188,7 @@ const sections: Section[] = [
     intro: "Help lines, reporting, and safety guides.",
     items: [
       {
-        title: "1930 — National Cyber Crime Helpline",
+        title: "1930  -  National Cyber Crime Helpline",
         org: "I4C, MHA",
         what: "Call 1930 within 24 hours of financial fraud to freeze transactions.",
         url: "https://cybercrime.gov.in/Webform/Helpline.aspx",
@@ -204,7 +204,7 @@ const sections: Section[] = [
         free: true,
       },
       {
-        title: "Chakshu — report suspected fraud communications",
+        title: "Chakshu  -  report suspected fraud communications",
         org: "DoT",
         what: "Report suspicious calls / SMS / WhatsApp. Part of Sanchar Saathi.",
         url: "https://sancharsaathi.gov.in/sfc/",
@@ -212,7 +212,7 @@ const sections: Section[] = [
         free: true,
       },
       {
-        title: "ISEA — Information Security Education & Awareness",
+        title: "ISEA  -  Information Security Education & Awareness",
         org: "MeitY",
         what: "Posters, videos, courses on online safety in multiple Indian languages.",
         url: "https://www.isea.gov.in/",
@@ -242,7 +242,7 @@ export default function ResourcesPage() {
         style={{ color: "var(--ink)" }}
       >
         <span className="lang-en">Everything we trust, in one place.</span>
-        <span className="lang-hi">हम जिन पर भरोसा करते हैं — एक जगह।</span>
+        <span className="lang-hi">हम जिन पर भरोसा करते हैं  -  एक जगह।</span>
       </h1>
       <p className="lang-en mt-3 max-w-2xl" style={{ color: "rgba(26,34,56,0.75)" }}>
         Curated, free, from Government of India, UGC-trusted institutions and global bodies.
@@ -343,11 +343,11 @@ export default function ResourcesPage() {
       >
         <div className="lang-en">
           <strong style={{ color: "var(--ink)" }}>Found a broken link or know a resource we should add?</strong>{" "}
-          Tell us at info@digitarth.in — we update this page monthly.
+          Tell us at info@digitarth.in  -  we update this page monthly.
         </div>
         <div className="lang-hi">
           <strong style={{ color: "var(--ink)" }}>कोई link काम नहीं कर रहा, या कोई resource जोड़ना चाहिए?</strong>{" "}
-          हमें info@digitarth.in पर बताइए — यह पृष्ठ हर महीने update होता है।
+          हमें info@digitarth.in पर बताइए  -  यह पृष्ठ हर महीने update होता है।
         </div>
       </div>
     </div>

@@ -20,7 +20,7 @@ export default function ContactForm() {
     const form = e.currentTarget;
     const formData = new FormData(form);
 
-    // Honeypot — real users leave this empty; bots fill every field
+    // Honeypot  -  real users leave this empty; bots fill every field
     if ((formData.get("website") as string)?.length > 0) {
       setStatus("success"); // pretend success to the bot
       return;
@@ -96,7 +96,7 @@ export default function ContactForm() {
       className="rounded-2xl border p-6"
       style={{ borderColor: "rgba(26,34,56,0.1)", background: "#fff" }}
     >
-      {/* Honeypot — hidden from humans, visible to bots */}
+      {/* Honeypot  -  hidden from humans, visible to bots */}
       <input
         type="text"
         name="website"

@@ -14,7 +14,7 @@ type Lang = "en" | "hi";
  *
  * CSS in globals.css reads `html[data-lang="..."]` and shows / hides
  * .lang-en and .lang-hi spans accordingly, so no re-render is needed
- * for the content switch itself — only the active-pill UI updates.
+ * for the content switch itself  -  only the active-pill UI updates.
  *
  * A legacy "both" value saved by earlier versions is migrated to "en"
  * on first load.

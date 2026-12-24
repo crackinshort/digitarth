@@ -20,7 +20,7 @@ export default function SiteFooter() {
             and AI literacy for every Indian.
           </p>
           <p className="lang-hi mt-2 text-white/70">
-            एक Section 8 non-profit कंपनी (Companies Act, 2013) — हर भारतीय के लिए
+            एक Section 8 non-profit कंपनी (Companies Act, 2013)  -  हर भारतीय के लिए
             डिजिटल और AI साक्षरता।
           </p>
           <p className="mt-3 text-xs text-white/50">

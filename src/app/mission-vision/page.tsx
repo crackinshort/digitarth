@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Mission & Vision",
   description:
-    "Our mission, vision and guiding principles — aligned with the Constitution of India, Digital India, NEP 2020 and the IndiaAI Mission.",
+    "Our mission, vision and guiding principles  -  aligned with the Constitution of India, Digital India, NEP 2020 and the IndiaAI Mission.",
 };
 
 export default function MissionVisionPage() {
@@ -24,12 +24,12 @@ export default function MissionVisionPage() {
           <span className="lang-hi">दृष्टि</span>
         </h2>
         <p className="lang-en mt-3 text-lg text-slate-800">
-          A Bharat where every citizen — regardless of age, gender, income or
-          geography — can confidently use digital tools and artificial
+          A Bharat where every citizen  -  regardless of age, gender, income or
+          geography  -  can confidently use digital tools and artificial
           intelligence to improve their life, livelihood and community.
         </p>
         <p className="lang-hi mt-3 text-lg text-slate-800">
-          एक ऐसा भारत जहाँ हर नागरिक — चाहे उम्र, लिंग, आय या भूगोल कुछ भी हो —
+          एक ऐसा भारत जहाँ हर नागरिक  -  चाहे उम्र, लिंग, आय या भूगोल कुछ भी हो  - 
           आत्मविश्वास से digital tools और artificial intelligence का उपयोग करके
           अपने जीवन, आजीविका और समुदाय को बेहतर बना सके।
         </p>
@@ -43,13 +43,13 @@ export default function MissionVisionPage() {
         <p className="lang-en mt-3 text-lg text-slate-800">
           To deliver free, high-quality digital- and AI-literacy programs to
           underserved learners across India, in partnership with government,
-          schools, panchayats and self-help groups — and to certify a cadre of
+          schools, panchayats and self-help groups  -  and to certify a cadre of
           local trainers who sustain the work in their own communities.
         </p>
         <p className="lang-hi mt-3 text-lg text-slate-800">
           भारत भर के वंचित learners को मुफ़्त, उच्च-गुणवत्ता वाले digital और
-          AI-साक्षरता कार्यक्रम देना — सरकार, स्कूलों, पंचायतों और self-help
-          groups की साझेदारी में — और स्थानीय trainers का एक समूह तैयार करना जो
+          AI-साक्षरता कार्यक्रम देना  -  सरकार, स्कूलों, पंचायतों और self-help
+          groups की साझेदारी में  -  और स्थानीय trainers का एक समूह तैयार करना जो
           यह काम अपने समुदायों में स्वयं आगे बढ़ाए।
         </p>
       </section>
@@ -61,12 +61,12 @@ export default function MissionVisionPage() {
         </h2>
         <p className="lang-en mt-3 text-slate-700">
           In accordance with Section 8(1) of the Companies Act, 2013, Digitarth Foundation
-          is formed for the following charitable objects (illustrative — final
+          is formed for the following charitable objects (illustrative  -  final
           text per the Memorandum of Association):
         </p>
         <p className="lang-hi mt-3 text-slate-700">
           Companies Act, 2013 की Section 8(1) के अनुसार, Digitarth Foundation
-          निम्नलिखित charitable उद्देश्यों के लिए गठित है (illustrative — अंतिम
+          निम्नलिखित charitable उद्देश्यों के लिए गठित है (illustrative  -  अंतिम
           पाठ Memorandum of Association के अनुसार):
         </p>
         <ol className="mt-3 list-decimal list-inside space-y-2 text-slate-700">
@@ -171,9 +171,9 @@ export default function MissionVisionPage() {
         <p className="lang-hi mt-3 text-slate-700">
           Digitarth Foundation किसी भी राजनीतिक गतिविधि में शामिल नहीं होता,
           धर्म, जाति, लिंग, भाषा या क्षेत्र के आधार पर भेदभाव नहीं करता, और
-          सभी लागू भारतीय कानूनों — Income Tax Act, 1961; Foreign Contribution
+          सभी लागू भारतीय कानूनों  -  Income Tax Act, 1961; Foreign Contribution
           (Regulation) Act, 2010; POSH Act, 2013; और Digital Personal Data
-          Protection Act, 2023 — का पालन करता है।
+          Protection Act, 2023  -  का पालन करता है।
         </p>
       </section>
     </div>
