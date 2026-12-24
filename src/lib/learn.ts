@@ -417,6 +417,36 @@ export const articles: Article[] = [
     outcome: { en: "5 scams defeated", hi: "5 scam रोकें" },
     pairs: ["safe-upi-7-rules", "protect-your-whatsapp"],
   },
+  {
+    slug: "passwords-and-2fa",
+    track: "digital-basics",
+    title: {
+      en: "Strong passwords + 2FA — the 15-minute account rescue",
+      hi: "मज़बूत password + 2FA — 15 मिनट में account सुरक्षित",
+      roman: "Mazboot password + 2FA",
+    },
+    summary: {
+      en: "Why one leaked password breaks your whole digital life, how passphrases beat complex passwords, and the five accounts to protect first with 2FA tonight.",
+      hi: "एक leak हुआ password आपकी पूरी digital ज़िन्दगी क्यों तोड़ देता है, passphrase क्यों complex password से बेहतर है, और आज रात किन पाँच accounts में सबसे पहले 2FA लगाएँ।",
+    },
+    readingMinutes: 10,
+    tags: ["passwords", "2FA", "safety", "security"],
+    publishedISO: "2026-12-25",
+    updatedISO: "2026-12-25",
+    sources: [
+      { label: "CERT-In — Cyber hygiene advisory", url: "https://www.cert-in.org.in/" },
+      { label: "Google — 2-Step Verification", url: "https://support.google.com/accounts/answer/185839" },
+      { label: "Microsoft — Enable 2FA on your account", url: "https://support.microsoft.com/en-us/account-billing/how-to-use-two-step-verification-with-your-microsoft-account-c7910146-672f-01e9-50a0-93b4585e7eb4" },
+      { label: "RBI — Safe digital banking", url: "https://rbi.org.in/" },
+      { label: "I4C — Report compromised accounts", url: "https://cybercrime.gov.in/" },
+    ],
+    status: "published",
+    level: "starter",
+    audiences: ["Everyone", "Students"],
+    topics: ["Safety"],
+    outcome: { en: "5 accounts locked down", hi: "5 account सुरक्षित" },
+    pairs: ["protect-your-whatsapp", "top-scams-2026"],
+  },
 ];
 
 export function articlesByTrack(track: Track) {
@@ -447,7 +477,7 @@ export const levelMeta: Record<
  * same commit that publishes a new lesson so the badge window is
  * calculated from the ship date.
  */
-export const BUILD_DATE_ISO = "2026-12-24";
+export const BUILD_DATE_ISO = "2026-12-25";
 
 /**
  * Days between an ISO date string and the build-time today snapshot.
