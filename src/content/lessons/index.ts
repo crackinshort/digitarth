@@ -5,6 +5,7 @@ import SpottingDeepfakesLesson from "./spotting-deepfakes";
 import FirstChatGptPromptLesson from "./first-chatgpt-prompt";
 import AiForTeachersLesson from "./ai-for-teachers";
 import TopScams2026Lesson from "./top-scams-2026";
+import ProtectYourWhatsappLesson from "./protect-your-whatsapp";
 
 export const lessonBodies: Record<string, ComponentType> = {
   "safe-upi-7-rules": SafeUpiLesson,
@@ -13,6 +14,7 @@ export const lessonBodies: Record<string, ComponentType> = {
   "first-chatgpt-prompt": FirstChatGptPromptLesson,
   "ai-for-teachers": AiForTeachersLesson,
   "top-scams-2026": TopScams2026Lesson,
+  "protect-your-whatsapp": ProtectYourWhatsappLesson,
 };
 
 export function getLessonBody(slug: string): ComponentType | null {

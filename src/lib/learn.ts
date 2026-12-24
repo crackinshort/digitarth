@@ -177,6 +177,30 @@ export const articles: Article[] = [
     status: "published",
   },
   {
+    slug: "protect-your-whatsapp",
+    track: "digital-basics",
+    title: {
+      en: "Protect your WhatsApp",
+      hi: "अपना WhatsApp सुरक्षित करें",
+      roman: "Apna WhatsApp surakshit karein",
+    },
+    summary: {
+      en: "Nine settings that stop account takeover, hide you from strangers, and block the scams that start inside WhatsApp itself.",
+      hi: "नौ setting जो account hijack रोकें, आपको अजनबियों से छिपाएँ, और WhatsApp के भीतर शुरू होने वाले scam block करें।",
+    },
+    readingMinutes: 7,
+    tags: ["WhatsApp", "safety", "privacy"],
+    publishedISO: "2026-12-24",
+    updatedISO: "2026-12-24",
+    sources: [
+      { label: "WhatsApp — Two-step verification", url: "https://faq.whatsapp.com/1920866721452534" },
+      { label: "WhatsApp — Account safety", url: "https://faq.whatsapp.com/1131652977717250" },
+      { label: "I4C — National Cyber Crime Portal", url: "https://cybercrime.gov.in/" },
+      { label: "MeitY — IT Rules 2021", url: "https://www.meity.gov.in/" },
+    ],
+    status: "published",
+  },
+  {
     slug: "top-scams-2026",
     track: "digital-basics",
     title: {
