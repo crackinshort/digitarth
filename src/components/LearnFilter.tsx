@@ -10,6 +10,8 @@ import {
   type Audience,
   type Topic,
   levelMeta,
+  daysSince,
+  NEW_WINDOW_DAYS,
 } from "@/lib/learn";
 
 type Props = {
@@ -228,10 +230,21 @@ function FilteredList({
                   <span className="lang-en">{t.name.en}</span>
                   <span className="lang-hi">{t.name.hi}</span>
                 </div>
-                <h3 className="mt-2 font-semibold text-lg leading-snug" style={{ color: "var(--ink)" }}>
-                  <span className="lang-en">{a.title.en}</span>
-                  <span className="lang-hi">{a.title.hi}</span>
-                </h3>
+                <div className="mt-2 flex items-start justify-between gap-2">
+                  <h3 className="font-semibold text-lg leading-snug" style={{ color: "var(--ink)" }}>
+                    <span className="lang-en">{a.title.en}</span>
+                    <span className="lang-hi">{a.title.hi}</span>
+                  </h3>
+                  {a.status === "published" && daysSince(a.publishedISO) <= NEW_WINDOW_DAYS && (
+                    <span
+                      className="shrink-0 text-[10px] px-2 py-0.5 rounded-full font-bold uppercase tracking-wider"
+                      style={{ background: "var(--coral)", color: "#fff" }}
+                    >
+                      <span className="lang-en">New</span>
+                      <span className="lang-hi">नया</span>
+                    </span>
+                  )}
+                </div>
                 <p className="lang-en mt-2 text-sm" style={{ color: "rgba(26,34,56,0.7)" }}>
                   {a.summary.en}
                 </p>
@@ -248,8 +261,17 @@ function FilteredList({
                   </span>
                   <span>·</span>
                   <span>
-                    <span className="lang-en">⏱ {a.readingMinutes} min</span>
-                    <span className="lang-hi">⏱ {a.readingMinutes} मिनट</span>
+                    {a.outcome ? (
+                      <>
+                        <span className="lang-en">⏱ {a.readingMinutes} min · {a.outcome.en}</span>
+                        <span className="lang-hi">⏱ {a.readingMinutes} मिनट · {a.outcome.hi}</span>
+                      </>
+                    ) : (
+                      <>
+                        <span className="lang-en">⏱ {a.readingMinutes} min</span>
+                        <span className="lang-hi">⏱ {a.readingMinutes} मिनट</span>
+                      </>
+                    )}
                   </span>
                 </div>
               </Link>

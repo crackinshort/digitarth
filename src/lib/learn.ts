@@ -48,6 +48,8 @@ export type Article = {
   audiences: Audience[];
   topics: Topic[];
   prerequisite?: string; // slug of a prerequisite lesson
+  outcome?: { en: string; hi: string }; // concrete outcome, e.g. "9 settings fixed"
+  pairs?: string[]; // slugs of semantically linked lessons for cross-promotion
 };
 
 export const tracks: {
@@ -119,6 +121,8 @@ export const articles: Article[] = [
     level: "starter",
     audiences: ["Everyone", "Students"],
     topics: ["AI"],
+    outcome: { en: "AI defined in one line", hi: "AI एक line में समझ आएगा" },
+    pairs: ["first-chatgpt-prompt", "spotting-deepfakes"],
   },
   {
     slug: "safe-upi-7-rules",
@@ -146,6 +150,8 @@ export const articles: Article[] = [
     level: "starter",
     audiences: ["Everyone", "Seniors"],
     topics: ["Safety", "Money"],
+    outcome: { en: "7 rules learned", hi: "7 नियम सीखें" },
+    pairs: ["top-scams-2026", "protect-your-whatsapp"],
   },
   {
     slug: "spotting-deepfakes",
@@ -174,6 +180,8 @@ export const articles: Article[] = [
     audiences: ["Everyone", "Students"],
     topics: ["AI", "Safety"],
     prerequisite: "what-is-ai",
+    outcome: { en: "5 deepfake tells spotted", hi: "5 deepfake पहचान" },
+    pairs: ["top-scams-2026", "protect-your-whatsapp"],
   },
   {
     slug: "first-chatgpt-prompt",
@@ -201,6 +209,8 @@ export const articles: Article[] = [
     audiences: ["Students", "Everyone"],
     topics: ["AI"],
     prerequisite: "what-is-ai",
+    outcome: { en: "R-T-C-F formula mastered", hi: "R-T-C-F formula सीखें" },
+    pairs: ["what-is-ai", "ai-for-teachers"],
   },
   {
     slug: "ai-for-teachers",
@@ -229,6 +239,8 @@ export const articles: Article[] = [
     audiences: ["Teachers"],
     topics: ["AI"],
     prerequisite: "first-chatgpt-prompt",
+    outcome: { en: "40-min lesson plan + 3 activities", hi: "40-मिनट योजना + 3 गतिविधियाँ" },
+    pairs: ["first-chatgpt-prompt", "what-is-ai"],
   },
   {
     slug: "protect-your-whatsapp",
@@ -256,6 +268,8 @@ export const articles: Article[] = [
     level: "starter",
     audiences: ["Everyone", "Seniors"],
     topics: ["Safety"],
+    outcome: { en: "9 settings fixed", hi: "9 setting ठीक" },
+    pairs: ["top-scams-2026", "aadhaar-what-to-share"],
   },
   {
     slug: "dpdp-your-data-rights",
@@ -284,6 +298,8 @@ export const articles: Article[] = [
     audiences: ["Everyone"],
     topics: ["Rights"],
     prerequisite: "aadhaar-what-to-share",
+    outcome: { en: "4 rights + 2 email templates", hi: "4 अधिकार + 2 email template" },
+    pairs: ["aadhaar-what-to-share", "protect-your-whatsapp"],
   },
   {
     slug: "smartphone-basics-for-seniors",
@@ -311,6 +327,8 @@ export const articles: Article[] = [
     level: "starter",
     audiences: ["Seniors"],
     topics: ["Safety"],
+    outcome: { en: "10 settings for independence", hi: "आज़ादी के लिए 10 setting" },
+    pairs: ["top-scams-2026", "safe-upi-7-rules"],
   },
   {
     slug: "digilocker-one-app-every-doc",
@@ -338,6 +356,8 @@ export const articles: Article[] = [
     level: "starter",
     audiences: ["Everyone", "Students"],
     topics: ["Government"],
+    outcome: { en: "Every govt doc on your phone", hi: "हर सरकारी doc phone में" },
+    pairs: ["aadhaar-what-to-share"],
   },
   {
     slug: "aadhaar-what-to-share",
@@ -365,6 +385,8 @@ export const articles: Article[] = [
     level: "core",
     audiences: ["Everyone"],
     topics: ["Safety", "Government"],
+    outcome: { en: "4 UIDAI tools set up", hi: "4 UIDAI tool सेट" },
+    pairs: ["digilocker-one-app-every-doc", "dpdp-your-data-rights"],
   },
   {
     slug: "top-scams-2026",
@@ -392,6 +414,8 @@ export const articles: Article[] = [
     level: "starter",
     audiences: ["Everyone", "Seniors"],
     topics: ["Safety", "Money"],
+    outcome: { en: "5 scams defeated", hi: "5 scam रोकें" },
+    pairs: ["safe-upi-7-rules", "protect-your-whatsapp"],
   },
 ];
 
@@ -415,6 +439,29 @@ export const levelMeta: Record<
   core: { label: { en: "Core", hi: "मुख्य" }, color: "coral" },
   advanced: { label: { en: "Advanced", hi: "उन्नत" }, color: "mustard" },
 };
+
+/**
+ * Build-time "today" snapshot used for NEW badges and recency dots.
+ * Next.js 16 refuses Date.now() during prerender, and this value only
+ * needs to advance when we ship new lessons anyway — bump it in the
+ * same commit that publishes a new lesson so the badge window is
+ * calculated from the ship date.
+ */
+export const BUILD_DATE_ISO = "2026-12-24";
+
+/**
+ * Days between an ISO date string and the build-time today snapshot.
+ * Returns a non-negative integer (0 if the date is in the future).
+ */
+export function daysSince(iso: string): number {
+  const then = new Date(iso + "T00:00:00Z").getTime();
+  const now = new Date(BUILD_DATE_ISO + "T00:00:00Z").getTime();
+  const diff = Math.floor((now - then) / (1000 * 60 * 60 * 24));
+  return diff < 0 ? 0 : diff;
+}
+
+export const NEW_WINDOW_DAYS = 14;
+export const RECENTLY_UPDATED_WINDOW_DAYS = 30;
 
 // Curated "Start with these 3" picks, one per common first-visitor intent.
 export const startHerePicks: {

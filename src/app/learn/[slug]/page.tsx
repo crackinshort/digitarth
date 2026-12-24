@@ -1,11 +1,20 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { articles, getArticle, trackMeta, levelMeta } from "@/lib/learn";
+import {
+  articles,
+  getArticle,
+  trackMeta,
+  levelMeta,
+  articlesByTrack,
+  daysSince,
+  RECENTLY_UPDATED_WINDOW_DAYS,
+} from "@/lib/learn";
 import { getLessonBody } from "@/content/lessons";
 import { getWorksheet } from "@/content/worksheets";
 import PrintButton from "@/components/PrintButton";
 import PrintDocHeader from "@/components/PrintDocHeader";
+import FloatingLangToggle from "@/components/FloatingLangToggle";
 
 export function generateStaticParams() {
   return articles.map((a) => ({ slug: a.slug }));
@@ -126,7 +135,15 @@ export default async function LessonPage({
             <span className="lang-hi">⏱ {article.readingMinutes} मिनट</span>
           </span>
           <span>·</span>
-          <span>
+          <span className="inline-flex items-center gap-1.5">
+            {daysSince(article.updatedISO) <= RECENTLY_UPDATED_WINDOW_DAYS && (
+              <span
+                aria-hidden
+                className="inline-block h-2 w-2 rounded-full"
+                style={{ background: "#2ecc71" }}
+                title="Recently updated"
+              />
+            )}
             <span className="lang-en">Updated {article.updatedISO}</span>
             <span className="lang-hi">अद्यतन {article.updatedISO}</span>
           </span>
@@ -310,6 +327,79 @@ export default async function LessonPage({
         </div>
       )}
 
+      {/* Keep learning — Next in this track + Pair this with */}
+      {(() => {
+        const trackList = articlesByTrack(article.track).filter(
+          (a) => a.status === "published" && a.slug !== article.slug
+        );
+        const idx = trackList.findIndex(
+          (a) => a.slug === article.slug
+        );
+        // Prefer the next published article in the same track;
+        // fall back to the first other article in that track.
+        const next = trackList[idx + 1] ?? trackList[0] ?? null;
+        const pairSlugs = (article.pairs ?? []).filter(
+          (s) => s !== article.slug && s !== next?.slug
+        );
+        const pair = pairSlugs
+          .map((s) => getArticle(s))
+          .find((a) => a && a.status === "published") ?? null;
+        if (!next && !pair) return null;
+        return (
+          <div className="no-print mt-12 border-t pt-8" style={{ borderColor: "rgba(26,34,56,0.1)" }}>
+            <div
+              className="text-xs font-bold uppercase tracking-wider"
+              style={{ color: "var(--teal-700)" }}
+            >
+              <span className="lang-en">Keep learning</span>
+              <span className="lang-hi">सीखते रहें</span>
+            </div>
+            <div className="mt-4 grid gap-4 md:grid-cols-2">
+              {next && (
+                <Link
+                  href={`/learn/${next.slug}`}
+                  className="group rounded-2xl border p-5 bg-white transition hover:-translate-y-0.5 hover:shadow-sm"
+                  style={{ borderColor: "rgba(26,34,56,0.1)" }}
+                >
+                  <div className="text-xs font-semibold uppercase tracking-wider" style={{ color: "var(--teal-700)" }}>
+                    <span className="lang-en">Next in this track →</span>
+                    <span className="lang-hi">इस track में अगला →</span>
+                  </div>
+                  <h3 className="mt-2 font-bold text-lg leading-snug" style={{ color: "var(--ink)" }}>
+                    <span className="lang-en">{next.title.en}</span>
+                    <span className="lang-hi">{next.title.hi}</span>
+                  </h3>
+                  <p className="mt-1 text-sm" style={{ color: "rgba(26,34,56,0.65)" }}>
+                    <span className="lang-en">⏱ {next.readingMinutes} min{next.outcome ? ` · ${next.outcome.en}` : ""}</span>
+                    <span className="lang-hi">⏱ {next.readingMinutes} मिनट{next.outcome ? ` · ${next.outcome.hi}` : ""}</span>
+                  </p>
+                </Link>
+              )}
+              {pair && (
+                <Link
+                  href={`/learn/${pair.slug}`}
+                  className="group rounded-2xl border p-5 bg-white transition hover:-translate-y-0.5 hover:shadow-sm"
+                  style={{ borderColor: "rgba(26,34,56,0.1)" }}
+                >
+                  <div className="text-xs font-semibold uppercase tracking-wider" style={{ color: "var(--coral)" }}>
+                    <span className="lang-en">Pair this with →</span>
+                    <span className="lang-hi">इसके साथ पढ़ें →</span>
+                  </div>
+                  <h3 className="mt-2 font-bold text-lg leading-snug" style={{ color: "var(--ink)" }}>
+                    <span className="lang-en">{pair.title.en}</span>
+                    <span className="lang-hi">{pair.title.hi}</span>
+                  </h3>
+                  <p className="mt-1 text-sm" style={{ color: "rgba(26,34,56,0.65)" }}>
+                    <span className="lang-en">⏱ {pair.readingMinutes} min{pair.outcome ? ` · ${pair.outcome.en}` : ""}</span>
+                    <span className="lang-hi">⏱ {pair.readingMinutes} मिनट{pair.outcome ? ` · ${pair.outcome.hi}` : ""}</span>
+                  </p>
+                </Link>
+              )}
+            </div>
+          </div>
+        );
+      })()}
+
       {/* Share (screen only) */}
       <div className="no-print mt-8 flex flex-wrap items-center gap-3">
         <span className="text-sm" style={{ color: "rgba(26,34,56,0.6)" }}>
@@ -353,6 +443,7 @@ export default async function LessonPage({
         info@digitarth.in · Free for personal, classroom and community use. Please
         attribute Digitarth Foundation when sharing.
       </div>
+      <FloatingLangToggle />
     </article>
   );
 }

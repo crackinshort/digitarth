@@ -7,6 +7,8 @@ import {
   startHerePicks,
   getArticle,
   levelMeta,
+  daysSince,
+  NEW_WINDOW_DAYS,
 } from "@/lib/learn";
 import { worksheets } from "@/content/worksheets";
 import LearnFilter from "@/components/LearnFilter";
@@ -161,15 +163,26 @@ export default function LearnPage() {
                       <span className="lang-en">{a.title.en}</span>
                       <span className="lang-hi">{a.title.hi}</span>
                     </h3>
-                    {a.status === "coming-soon" && (
-                      <span
-                        className="shrink-0 text-xs px-2 py-0.5 rounded-full font-semibold"
-                        style={{ background: "rgba(244,201,93,0.25)", color: "#8a6a10" }}
-                      >
-                        <span className="lang-en">Coming soon</span>
-                        <span className="lang-hi">जल्द आ रहा</span>
-                      </span>
-                    )}
+                    <div className="shrink-0 flex items-center gap-1">
+                      {a.status === "published" && daysSince(a.publishedISO) <= NEW_WINDOW_DAYS && (
+                        <span
+                          className="text-[10px] px-2 py-0.5 rounded-full font-bold uppercase tracking-wider"
+                          style={{ background: "var(--coral)", color: "#fff" }}
+                        >
+                          <span className="lang-en">New</span>
+                          <span className="lang-hi">नया</span>
+                        </span>
+                      )}
+                      {a.status === "coming-soon" && (
+                        <span
+                          className="text-xs px-2 py-0.5 rounded-full font-semibold"
+                          style={{ background: "rgba(244,201,93,0.25)", color: "#8a6a10" }}
+                        >
+                          <span className="lang-en">Coming soon</span>
+                          <span className="lang-hi">जल्द आ रहा</span>
+                        </span>
+                      )}
+                    </div>
                   </div>
                   <p className="lang-en mt-2 text-sm" style={{ color: "rgba(26,34,56,0.7)" }}>
                     {a.summary.en}
@@ -204,8 +217,17 @@ export default function LearnPage() {
                     })()}
                     <span>·</span>
                     <span>
-                      <span className="lang-en">⏱ {a.readingMinutes} min read</span>
-                      <span className="lang-hi">⏱ {a.readingMinutes} मिनट</span>
+                      {a.outcome ? (
+                        <>
+                          <span className="lang-en">⏱ {a.readingMinutes} min · {a.outcome.en}</span>
+                          <span className="lang-hi">⏱ {a.readingMinutes} मिनट · {a.outcome.hi}</span>
+                        </>
+                      ) : (
+                        <>
+                          <span className="lang-en">⏱ {a.readingMinutes} min read</span>
+                          <span className="lang-hi">⏱ {a.readingMinutes} मिनट</span>
+                        </>
+                      )}
                     </span>
                     {a.prerequisite && (
                       <>
@@ -373,103 +395,70 @@ function EducatorsResources() {
         </div>
       </div>
 
-      <div className="mt-5 grid gap-4 md:grid-cols-2">
+      <div className="mt-5 grid gap-3 sm:grid-cols-2 md:grid-cols-3">
         {worksheetList.map((w) => (
           <Link
             key={w.slug}
             href={`/share/worksheets/${w.slug}`}
-            className="group rounded-2xl border-2 p-5 transition hover:shadow-sm bg-white flex flex-col"
-            style={{
-              borderColor: "rgba(244,201,93,0.5)",
-              background: "rgba(244,201,93,0.06)",
-            }}
+            className="group rounded-xl border p-3.5 transition hover:shadow-sm bg-white flex flex-col"
+            style={{ borderColor: "rgba(244,201,93,0.5)" }}
           >
-            <div className="flex items-start justify-between gap-3">
-              <h4 className="font-semibold text-lg leading-snug" style={{ color: "var(--ink)" }}>
+            <div className="flex items-start justify-between gap-2">
+              <h4 className="font-semibold text-sm leading-snug" style={{ color: "var(--ink)" }}>
                 <span className="lang-en">{w.title.en}</span>
                 <span className="lang-hi">{w.title.hi}</span>
               </h4>
               <span
-                className="shrink-0 text-xs px-2 py-0.5 rounded-full font-semibold"
+                className="shrink-0 text-[10px] px-1.5 py-0.5 rounded font-semibold"
                 style={{ background: "rgba(13,148,136,0.1)", color: "var(--teal-700)" }}
               >
                 🖨 PDF
               </span>
             </div>
             <div
-              className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs"
-              style={{ color: "rgba(26,34,56,0.6)" }}
+              className="mt-1.5 text-[11px]"
+              style={{ color: "rgba(26,34,56,0.55)" }}
             >
-              <span>🎓 {w.classLevel}</span>
-              <span>·</span>
-              <span>⏱ {w.duration}</span>
-              <span>·</span>
-              <span>
-                <span className="lang-en">
-                  {w.blanks.length} blanks · {w.mcq.length} MCQ · {w.short.length} short-answer
-                </span>
-                <span className="lang-hi">
-                  {w.blanks.length} खाली · {w.mcq.length} MCQ · {w.short.length} लघु-उत्तर
-                </span>
-              </span>
-            </div>
-            <div
-              className="mt-3 text-sm font-semibold inline-flex items-center gap-1"
-              style={{ color: "var(--teal-700)" }}
-            >
-              <span className="lang-en">Open worksheet →</span>
-              <span className="lang-hi">Worksheet खोलें →</span>
+              🎓 {w.classLevel} · ⏱ {w.duration}
             </div>
           </Link>
         ))}
       </div>
 
-      <div className="mt-6 grid gap-4 md:grid-cols-2">
+      <div className="mt-4 grid gap-3 md:grid-cols-2">
         <Link
           href="/share/myth-cards"
-          className="group rounded-2xl border p-5 bg-white"
+          className="group rounded-xl border p-3.5 bg-white flex items-center justify-between"
           style={{ borderColor: "rgba(26,34,56,0.1)" }}
         >
-          <h4 className="font-semibold text-base" style={{ color: "var(--ink)" }}>
-            <span className="lang-en">Myth-vs-Fact cards (A4, 2-up)</span>
-            <span className="lang-hi">मिथक बनाम सच कार्ड (A4, 2-up)</span>
-          </h4>
-          <p className="lang-en mt-1 text-sm" style={{ color: "rgba(26,34,56,0.7)" }}>
-            Five classroom cards to debunk common AI myths. Print, cut, and hand out.
-          </p>
-          <p className="lang-hi mt-1 text-sm" style={{ color: "rgba(26,34,56,0.7)" }}>
-            सामान्य AI मिथकों को तोड़ने के लिए पाँच कक्षा कार्ड। Print करें, काटें, बाँटें।
-          </p>
-          <div
-            className="mt-2 text-sm font-semibold"
-            style={{ color: "var(--teal-700)" }}
-          >
-            <span className="lang-en">Open printable →</span>
-            <span className="lang-hi">Printable खोलें →</span>
+          <div className="min-w-0">
+            <h4 className="font-semibold text-sm" style={{ color: "var(--ink)" }}>
+              <span className="lang-en">🖨 Myth-vs-Fact cards (A4)</span>
+              <span className="lang-hi">🖨 मिथक बनाम सच कार्ड (A4)</span>
+            </h4>
+            <p className="text-xs mt-0.5" style={{ color: "rgba(26,34,56,0.6)" }}>
+              <span className="lang-en">5 cards · print &amp; cut</span>
+              <span className="lang-hi">5 कार्ड · print और काटें</span>
+            </p>
           </div>
+          <div className="text-sm font-semibold shrink-0" style={{ color: "var(--teal-700)" }}>→</div>
         </Link>
         <Link
           href="/share"
-          className="group rounded-2xl border p-5 bg-white"
+          className="group rounded-xl border p-3.5 bg-white flex items-center justify-between"
           style={{ borderColor: "rgba(26,34,56,0.1)" }}
         >
-          <h4 className="font-semibold text-base" style={{ color: "var(--ink)" }}>
-            <span className="lang-en">WhatsApp-ready safety messages</span>
-            <span className="lang-hi">WhatsApp के लिए तैयार सुरक्षा संदेश</span>
-          </h4>
-          <p className="lang-en mt-1 text-sm" style={{ color: "rgba(26,34,56,0.7)" }}>
-            Five bilingual messages (UPI, digital arrest, deepfakes, AI basics, prompts) — copy &amp; forward.
-          </p>
-          <p className="lang-hi mt-1 text-sm" style={{ color: "rgba(26,34,56,0.7)" }}>
-            पाँच द्विभाषी संदेश (UPI, digital arrest, deepfake, AI basics, prompts) — copy और forward करें।
-          </p>
-          <div
-            className="mt-2 text-sm font-semibold"
-            style={{ color: "var(--teal-700)" }}
-          >
-            <span className="lang-en">Open templates →</span>
-            <span className="lang-hi">Templates खोलें →</span>
+          <div className="min-w-0">
+            <h4 className="font-semibold text-sm" style={{ color: "var(--ink)" }}>
+              <span className="lang-en">💬 WhatsApp-ready safety messages</span>
+              <span className="lang-hi">💬 WhatsApp के लिए तैयार संदेश</span>
+            </h4>
+            <p className="text-xs mt-0.5" style={{ color: "rgba(26,34,56,0.6)" }}>
+              <span className="lang-en">5 bilingual messages · copy &amp; forward</span>
+              <span className="lang-hi">5 द्विभाषी संदेश · copy और forward</span>
+            </p>
           </div>
+          <div className="text-sm font-semibold shrink-0" style={{ color: "var(--teal-700)" }}>→</div>
         </Link>
       </div>
 
