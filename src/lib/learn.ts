@@ -201,6 +201,30 @@ export const articles: Article[] = [
     status: "published",
   },
   {
+    slug: "smartphone-basics-for-seniors",
+    track: "digital-basics",
+    title: {
+      en: "Smartphone basics for seniors",
+      hi: "वरिष्ठ नागरिकों के लिए smartphone की बुनियाद",
+      roman: "Varishtha nagarikon ke liye smartphone ki buniyad",
+    },
+    summary: {
+      en: "Ten setup steps — big text, SOS, emergency contact, call-only mode, Hindi voice typing — so the phone works FOR the senior, not against them.",
+      hi: "दस setup क़दम — बड़ा text, SOS, आपात संपर्क, सिर्फ़-call mode, हिन्दी voice typing — ताकि phone बुज़ुर्ग के साथ काम करे, उनके ख़िलाफ़ नहीं।",
+    },
+    readingMinutes: 9,
+    tags: ["seniors", "basics", "accessibility", "setup"],
+    publishedISO: "2026-12-24",
+    updatedISO: "2026-12-24",
+    sources: [
+      { label: "Google — Accessibility on Android", url: "https://support.google.com/accessibility/android" },
+      { label: "Apple — Accessibility on iPhone", url: "https://support.apple.com/accessibility" },
+      { label: "MeitY — Cyber Jaagrookta Divas", url: "https://www.csk.gov.in/" },
+      { label: "I4C — National Cyber Crime Portal", url: "https://cybercrime.gov.in/" },
+    ],
+    status: "published",
+  },
+  {
     slug: "digilocker-one-app-every-doc",
     track: "digital-basics",
     title: {
