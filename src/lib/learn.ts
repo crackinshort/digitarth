@@ -201,6 +201,30 @@ export const articles: Article[] = [
     status: "published",
   },
   {
+    slug: "dpdp-your-data-rights",
+    track: "digital-basics",
+    title: {
+      en: "DPDP Act 2023 — your data rights, in plain Hindi + English",
+      hi: "DPDP Act 2023 — आपके data के अधिकार, सरल हिन्दी + English में",
+      roman: "DPDP Act 2023 — aapke data ke adhikar",
+    },
+    summary: {
+      en: "The four rights every Indian now has over their personal data, what to ask any company, and how to complain to the Data Protection Board — with ready templates.",
+      hi: "हर भारतीय के पास अब अपने निजी data पर चार अधिकार, किसी भी company से क्या माँगें, और Data Protection Board को शिकायत कैसे करें — तैयार template के साथ।",
+    },
+    readingMinutes: 12,
+    tags: ["DPDP", "privacy", "rights", "law"],
+    publishedISO: "2026-12-24",
+    updatedISO: "2026-12-24",
+    sources: [
+      { label: "MeitY — DPDP Act 2023 (official text)", url: "https://www.meity.gov.in/data-protection-framework" },
+      { label: "MeitY — DPDP Rules 2025", url: "https://www.meity.gov.in/" },
+      { label: "PRS India — DPDP Bill explainer", url: "https://prsindia.org/billtrack/the-digital-personal-data-protection-bill-2023" },
+      { label: "I4C — National Cyber Crime Portal", url: "https://cybercrime.gov.in/" },
+    ],
+    status: "published",
+  },
+  {
     slug: "smartphone-basics-for-seniors",
     track: "digital-basics",
     title: {

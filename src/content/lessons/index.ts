@@ -9,6 +9,7 @@ import ProtectYourWhatsappLesson from "./protect-your-whatsapp";
 import AadhaarWhatToShareLesson from "./aadhaar-what-to-share";
 import DigiLockerLesson from "./digilocker-one-app-every-doc";
 import SmartphoneBasicsForSeniorsLesson from "./smartphone-basics-for-seniors";
+import DpdpYourDataRightsLesson from "./dpdp-your-data-rights";
 
 export const lessonBodies: Record<string, ComponentType> = {
   "safe-upi-7-rules": SafeUpiLesson,
@@ -21,6 +22,7 @@ export const lessonBodies: Record<string, ComponentType> = {
   "aadhaar-what-to-share": AadhaarWhatToShareLesson,
   "digilocker-one-app-every-doc": DigiLockerLesson,
   "smartphone-basics-for-seniors": SmartphoneBasicsForSeniorsLesson,
+  "dpdp-your-data-rights": DpdpYourDataRightsLesson,
 };
 
 export function getLessonBody(slug: string): ComponentType | null {
