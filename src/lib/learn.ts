@@ -1,5 +1,37 @@
 export type Track = "digital-basics" | "ai-literacy" | "educators";
 
+export type Level = "starter" | "core" | "advanced";
+
+export type Audience =
+  | "Everyone"
+  | "Seniors"
+  | "Students"
+  | "Teachers"
+  | "Small business";
+
+export type Topic =
+  | "Safety"
+  | "AI"
+  | "Government"
+  | "Rights"
+  | "Money";
+
+export const ALL_AUDIENCES: Audience[] = [
+  "Everyone",
+  "Seniors",
+  "Students",
+  "Teachers",
+  "Small business",
+];
+
+export const ALL_TOPICS: Topic[] = [
+  "Safety",
+  "AI",
+  "Government",
+  "Rights",
+  "Money",
+];
+
 export type Article = {
   slug: string;
   track: Track;
@@ -12,6 +44,10 @@ export type Article = {
   sources: { label: string; url: string }[];
   reviewedBy?: string;
   status: "published" | "coming-soon";
+  level: Level;
+  audiences: Audience[];
+  topics: Topic[];
+  prerequisite?: string; // slug of a prerequisite lesson
 };
 
 export const tracks: {
@@ -80,6 +116,9 @@ export const articles: Article[] = [
       { label: "NITI Aayog — National Strategy for AI", url: "https://www.niti.gov.in/national-strategy-artificial-intelligence" },
     ],
     status: "published",
+    level: "starter",
+    audiences: ["Everyone", "Students"],
+    topics: ["AI"],
   },
   {
     slug: "safe-upi-7-rules",
@@ -104,6 +143,9 @@ export const articles: Article[] = [
       { label: "MeitY — Cyber Jaagrookta", url: "https://www.csk.gov.in/" },
     ],
     status: "published",
+    level: "starter",
+    audiences: ["Everyone", "Seniors"],
+    topics: ["Safety", "Money"],
   },
   {
     slug: "spotting-deepfakes",
@@ -128,6 +170,10 @@ export const articles: Article[] = [
       { label: "StopNCII — intimate-image removal", url: "https://stopncii.org/" },
     ],
     status: "published",
+    level: "core",
+    audiences: ["Everyone", "Students"],
+    topics: ["AI", "Safety"],
+    prerequisite: "what-is-ai",
   },
   {
     slug: "first-chatgpt-prompt",
@@ -151,6 +197,10 @@ export const articles: Article[] = [
       { label: "Anthropic — Prompt engineering overview", url: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview" },
     ],
     status: "published",
+    level: "starter",
+    audiences: ["Students", "Everyone"],
+    topics: ["AI"],
+    prerequisite: "what-is-ai",
   },
   {
     slug: "ai-for-teachers",
@@ -175,6 +225,10 @@ export const articles: Article[] = [
       { label: "UNESCO — AI competency framework for teachers", url: "https://www.unesco.org/en/digital-education/artificial-intelligence" },
     ],
     status: "published",
+    level: "core",
+    audiences: ["Teachers"],
+    topics: ["AI"],
+    prerequisite: "first-chatgpt-prompt",
   },
   {
     slug: "protect-your-whatsapp",
@@ -199,6 +253,9 @@ export const articles: Article[] = [
       { label: "MeitY — IT Rules 2021", url: "https://www.meity.gov.in/" },
     ],
     status: "published",
+    level: "starter",
+    audiences: ["Everyone", "Seniors"],
+    topics: ["Safety"],
   },
   {
     slug: "dpdp-your-data-rights",
@@ -223,6 +280,10 @@ export const articles: Article[] = [
       { label: "I4C — National Cyber Crime Portal", url: "https://cybercrime.gov.in/" },
     ],
     status: "published",
+    level: "core",
+    audiences: ["Everyone"],
+    topics: ["Rights"],
+    prerequisite: "aadhaar-what-to-share",
   },
   {
     slug: "smartphone-basics-for-seniors",
@@ -247,6 +308,9 @@ export const articles: Article[] = [
       { label: "I4C — National Cyber Crime Portal", url: "https://cybercrime.gov.in/" },
     ],
     status: "published",
+    level: "starter",
+    audiences: ["Seniors"],
+    topics: ["Safety"],
   },
   {
     slug: "digilocker-one-app-every-doc",
@@ -271,6 +335,9 @@ export const articles: Article[] = [
       { label: "CBSE — Marksheets on DigiLocker", url: "https://cbse.gov.in/" },
     ],
     status: "published",
+    level: "starter",
+    audiences: ["Everyone", "Students"],
+    topics: ["Government"],
   },
   {
     slug: "aadhaar-what-to-share",
@@ -295,6 +362,9 @@ export const articles: Article[] = [
       { label: "I4C — Report cyber fraud", url: "https://cybercrime.gov.in/" },
     ],
     status: "published",
+    level: "core",
+    audiences: ["Everyone"],
+    topics: ["Safety", "Government"],
   },
   {
     slug: "top-scams-2026",
@@ -319,6 +389,9 @@ export const articles: Article[] = [
       { label: "RBI — Beware of frauds", url: "https://rbi.org.in/" },
     ],
     status: "published",
+    level: "starter",
+    audiences: ["Everyone", "Seniors"],
+    topics: ["Safety", "Money"],
   },
 ];
 
@@ -333,3 +406,31 @@ export function getArticle(slug: string) {
 export function trackMeta(key: Track) {
   return tracks.find((t) => t.key === key)!;
 }
+
+export const levelMeta: Record<
+  Level,
+  { label: { en: string; hi: string }; color: "teal" | "coral" | "mustard" }
+> = {
+  starter: { label: { en: "Starter", hi: "शुरुआती" }, color: "teal" },
+  core: { label: { en: "Core", hi: "मुख्य" }, color: "coral" },
+  advanced: { label: { en: "Advanced", hi: "उन्नत" }, color: "mustard" },
+};
+
+// Curated "Start with these 3" picks, one per common first-visitor intent.
+export const startHerePicks: {
+  slug: string;
+  intent: { en: string; hi: string };
+}[] = [
+  {
+    slug: "top-scams-2026",
+    intent: { en: "Worried about scams?", hi: "Scam से चिंतित?" },
+  },
+  {
+    slug: "smartphone-basics-for-seniors",
+    intent: { en: "New to smartphones?", hi: "Smartphone में नए?" },
+  },
+  {
+    slug: "what-is-ai",
+    intent: { en: "Curious about AI?", hi: "AI के बारे में जानना है?" },
+  },
+];

@@ -1,7 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { tracks, articlesByTrack } from "@/lib/learn";
+import {
+  tracks,
+  articlesByTrack,
+  articles as allArticles,
+  startHerePicks,
+  getArticle,
+  levelMeta,
+} from "@/lib/learn";
 import { worksheets } from "@/content/worksheets";
+import LearnFilter from "@/components/LearnFilter";
 
 export const metadata: Metadata = {
   title: "Learn",
@@ -55,6 +63,10 @@ export default function LearnPage() {
         छोटे पाठ, डाउनलोड करने योग्य PDF, WhatsApp पर शेयर करने योग्य। कोई लॉगिन नहीं, कोई विज्ञापन नहीं, कोई data नहीं जमा होता।
       </p>
 
+      {/* Start with these 3 */}
+      <StartHereStrip />
+
+      <LearnFilter articles={allArticles}>
       {/* Three tracks */}
       <div className="mt-12 grid gap-6 md:grid-cols-3">
         {tracks.map((t) => {
@@ -165,13 +177,45 @@ export default function LearnPage() {
                   <p className="lang-hi mt-2 text-sm" style={{ color: "rgba(26,34,56,0.7)" }}>
                     {a.summary.hi}
                   </p>
-                  <div className="mt-3 flex items-center gap-3 text-xs" style={{ color: "rgba(26,34,56,0.55)" }}>
+                  <div className="mt-3 flex flex-wrap items-center gap-2 text-xs" style={{ color: "rgba(26,34,56,0.55)" }}>
+                    {(() => {
+                      const lv = levelMeta[a.level];
+                      const lvSoft =
+                        lv.color === "teal"
+                          ? "rgba(13,148,136,0.1)"
+                          : lv.color === "coral"
+                            ? "rgba(249,112,98,0.1)"
+                            : "rgba(244,201,93,0.2)";
+                      const lvFg =
+                        lv.color === "teal"
+                          ? "var(--teal-700)"
+                          : lv.color === "coral"
+                            ? "var(--coral)"
+                            : "#8a6a10";
+                      return (
+                        <span
+                          className="inline-flex items-center rounded-full px-2 py-0.5 font-semibold"
+                          style={{ background: lvSoft, color: lvFg }}
+                        >
+                          <span className="lang-en">{lv.label.en}</span>
+                          <span className="lang-hi">{lv.label.hi}</span>
+                        </span>
+                      );
+                    })()}
+                    <span>·</span>
                     <span>
                       <span className="lang-en">⏱ {a.readingMinutes} min read</span>
                       <span className="lang-hi">⏱ {a.readingMinutes} मिनट</span>
                     </span>
-                    <span>·</span>
-                    <span>{a.tags.slice(0, 2).join(" · ")}</span>
+                    {a.prerequisite && (
+                      <>
+                        <span>·</span>
+                        <span>
+                          <span className="lang-en">After: {getArticle(a.prerequisite)?.title.en}</span>
+                          <span className="lang-hi">पहले: {getArticle(a.prerequisite)?.title.hi}</span>
+                        </span>
+                      </>
+                    )}
                   </div>
                 </Link>
               ))}
@@ -184,6 +228,7 @@ export default function LearnPage() {
           </section>
         );
       })}
+      </LearnFilter>
 
       {/* Footer note */}
       <div
@@ -215,6 +260,81 @@ export default function LearnPage() {
         </p>
       </div>
     </div>
+  );
+}
+
+/**
+ * "Start with these 3" strip: curated first-step picks for common first-visitor intents.
+ */
+function StartHereStrip() {
+  return (
+    <section
+      className="mt-10 rounded-3xl p-5 md:p-6"
+      style={{
+        background:
+          "linear-gradient(180deg, rgba(13,148,136,0.06) 0%, rgba(249,112,98,0.04) 100%)",
+      }}
+    >
+      <div className="flex items-baseline justify-between gap-3 flex-wrap">
+        <div>
+          <div
+            className="text-xs font-bold uppercase tracking-wider"
+            style={{ color: "var(--teal-700)" }}
+          >
+            <span className="lang-en">✨ Start with these 3</span>
+            <span className="lang-hi">✨ इन 3 से शुरू करें</span>
+          </div>
+          <h2
+            className="mt-1 text-2xl md:text-3xl font-bold"
+            style={{ color: "var(--ink)" }}
+          >
+            <span className="lang-en">New here? Pick the one that fits you.</span>
+            <span className="lang-hi">नए हैं? जो आप पर लागू हो वो चुनें।</span>
+          </h2>
+        </div>
+      </div>
+
+      <div className="mt-5 grid gap-4 md:grid-cols-3">
+        {startHerePicks.map((pick) => {
+          const a = getArticle(pick.slug);
+          if (!a) return null;
+          return (
+            <Link
+              key={pick.slug}
+              href={`/learn/${a.slug}`}
+              className="group rounded-2xl border p-5 bg-white transition hover:-translate-y-0.5 hover:shadow-sm"
+              style={{ borderColor: "rgba(26,34,56,0.1)" }}
+            >
+              <div className="text-xs font-bold uppercase tracking-wider" style={{ color: "var(--coral)" }}>
+                <span className="lang-en">{pick.intent.en}</span>
+                <span className="lang-hi">{pick.intent.hi}</span>
+              </div>
+              <h3
+                className="mt-2 font-bold text-lg leading-snug"
+                style={{ color: "var(--ink)" }}
+              >
+                <span className="lang-en">{a.title.en}</span>
+                <span className="lang-hi">{a.title.hi}</span>
+              </h3>
+              <p
+                className="mt-2 text-sm"
+                style={{ color: "rgba(26,34,56,0.65)" }}
+              >
+                <span className="lang-en">⏱ {a.readingMinutes} min read · free</span>
+                <span className="lang-hi">⏱ {a.readingMinutes} मिनट · मुफ़्त</span>
+              </p>
+              <div
+                className="mt-3 text-sm font-semibold"
+                style={{ color: "var(--teal-700)" }}
+              >
+                <span className="lang-en">Start →</span>
+                <span className="lang-hi">शुरू करें →</span>
+              </div>
+            </Link>
+          );
+        })}
+      </div>
+    </section>
   );
 }
 

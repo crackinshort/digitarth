@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { articles, getArticle, trackMeta } from "@/lib/learn";
+import { articles, getArticle, trackMeta, levelMeta } from "@/lib/learn";
 import { getLessonBody } from "@/content/lessons";
 import { getWorksheet } from "@/content/worksheets";
 import PrintButton from "@/components/PrintButton";
@@ -97,6 +97,30 @@ export default async function LessonPage({
         <div className="mt-4 flex flex-wrap items-center gap-3 text-xs"
           style={{ color: "rgba(26,34,56,0.6)" }}
         >
+          {(() => {
+            const lv = levelMeta[article.level];
+            const lvSoft =
+              lv.color === "teal"
+                ? "rgba(13,148,136,0.1)"
+                : lv.color === "coral"
+                  ? "rgba(249,112,98,0.1)"
+                  : "rgba(244,201,93,0.2)";
+            const lvFg =
+              lv.color === "teal"
+                ? "var(--teal-700)"
+                : lv.color === "coral"
+                  ? "var(--coral)"
+                  : "#8a6a10";
+            return (
+              <span
+                className="inline-flex items-center rounded-full px-2 py-0.5 font-semibold"
+                style={{ background: lvSoft, color: lvFg }}
+              >
+                <span className="lang-en">{lv.label.en}</span>
+                <span className="lang-hi">{lv.label.hi}</span>
+              </span>
+            );
+          })()}
           <span>
             <span className="lang-en">⏱ {article.readingMinutes} min read</span>
             <span className="lang-hi">⏱ {article.readingMinutes} मिनट</span>
@@ -116,6 +140,28 @@ export default async function LessonPage({
             </>
           )}
         </div>
+
+        {article.prerequisite && (() => {
+          const pre = getArticle(article.prerequisite);
+          if (!pre) return null;
+          return (
+            <div
+              className="mt-4 rounded-xl border-l-4 px-4 py-3 text-sm"
+              style={{
+                background: "rgba(13,148,136,0.06)",
+                borderColor: "var(--teal)",
+                color: "rgba(26,34,56,0.85)",
+              }}
+            >
+              <span className="lang-en">
+                📘 Read first: <Link href={`/learn/${pre.slug}`} className="font-semibold underline" style={{ color: "var(--teal-700)" }}>{pre.title.en}</Link>
+              </span>
+              <span className="lang-hi">
+                📘 पहले पढ़ें: <Link href={`/learn/${pre.slug}`} className="font-semibold underline" style={{ color: "var(--teal-700)" }}>{pre.title.hi}</Link>
+              </span>
+            </div>
+          );
+        })()}
 
         {article.status === "published" && (
           <div className="mt-4">
